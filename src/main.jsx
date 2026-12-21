@@ -1,178 +1,227 @@
-import React, {useCallback,useEffect,useRef,useState} from 'react';
+import React,{useCallback,useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2} from 'lucide-react';
+import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2,Eye,SkipForward,ExternalLink,RefreshCw} from 'lucide-react';
 import {DURATION,createDemoBuffer} from './demoAudio.js';
+import {tracks,shuffle,loadSources} from './catalog.js';
 import './styles.css';
 
 const bars=[16,28,44,24,57,38,70,48,78,58,39,66,88,56,74,40,62,28,46,68,50,31,42,20];
 const time=s=>'0:'+String(Math.floor(s)).padStart(2,'0');
 function App(){
-  const engine=useRef({context:null,buffer:null,source:null,offset:0,startedAt:0,playing:false});
+  const [queue,setQueue]=useState(()=>shuffle(tracks));
+  const [index,setIndex]=useState(0);
+  const [sources,setSources]=useState({});
+  const [configured,setConfigured]=useState(false);
+  const [demo,setDemo]=useState(true);
   const [elapsed,setElapsed]=useState(0);
+  const [duration,setDuration]=useState(DURATION);
   const [playing,setPlaying]=useState(false);
+  const [loading,setLoading]=useState(false);
   const [motion,setMotion]=useState('idle');
   const [pose,setPose]=useState('unknown');
-  const [message,setMessage]=useState('Enable flip mode, or press play.');
-  const [finished,setFinished]=useState(false);
-  const lock=useRef(null);
-  const face=useRef(false);
-  const debounce=useRef(null);
-  const seen=useRef(false);
-  const permissionInProgress=useRef(false);
-  const finishedRef=useRef(false);
+  const [message,setMessage]=useState('Loading pilot…');
+  const [revealed,setRevealed]=useState(false);
+  const [done,setDone]=useState(false);
+  const [skipped,setSkipped]=useState(0);
+  const e=useRef({context:null,buffer:null,source:null,offset:0,startedAt:0,playing:false,duration:DURATION,token:0,controller:null});
+  const current=useRef(null),settings=useRef({demo:true,sources:{}}),finished=useRef(false);
+  const busy=useRef(false),face=useRef(false),debounce=useRef(null),seen=useRef(false),lock=useRef(null),audioGesture=useRef(false);
+  current.current=done?null:queue[index];
+  settings.current={demo,sources};
 
-  const prepareAudio=useCallback(()=>{
-    const e=engine.current;
-    if(!e.context){
+  const stop=useCallback(()=>{
+    const x=e.current;
+    if(x.playing&&x.context)x.offset=Math.min(x.duration,x.offset+x.context.currentTime-x.startedAt);
+    if(x.source){const node=x.source;x.source=null;node.onended=null;try{node.stop();}catch{}node.disconnect();}
+    x.playing=false;setPlaying(false);setElapsed(x.offset);
+  },[]);
+  const clearRound=useCallback(()=>{
+    const x=e.current;
+    x.token++;x.controller?.abort();x.controller=null;
+    stop();x.buffer=null;x.offset=0;x.duration=DURATION;finished.current=false;busy.current=false;
+    clearTimeout(debounce.current);debounce.current=null;
+    setLoading(false);setElapsed(0);setDuration(DURATION);setRevealed(false);
+  },[stop]);
+
+  useEffect(()=>{
+    let active=true;
+    loadSources().then(next=>{
+      if(!active)return;
+      const valid=tracks.filter(t=>next[t.id]);
+      setSources(next);setDemo(!valid.length);setQueue(shuffle(valid.length?valid:tracks));setConfigured(true);
+      setMessage(valid.length?'Enable Flip Mode or press Play.':'Demo ready · no song audio connected.');
+    }).catch(()=>{
+      if(active){setConfigured(true);setMessage('Audio configuration unavailable · demo only.');}
+    });
+    return ()=>{active=false;};
+  },[]);
+
+  const unlock=useCallback(()=>{
+    const x=e.current;
+    if(!x.context){
       const Audio=window.AudioContext||window.webkitAudioContext;
-      if(!Audio) throw new Error('Audio unavailable');
-      e.context=new Audio();
-      // Resume synchronously in the tap handler, before awaiting sensor permission.
+      if(!Audio)throw new Error('Audio unavailable');
+      x.context=new Audio();
     }
-    const resume=e.context.resume();
-    return resume.then(()=>{
-      if(e.context.state!=='running') throw new Error('Audio suspended');
-      if(!e.buffer)e.buffer=createDemoBuffer(e.context);
+    // Called from a real user interaction before awaiting motion permission.
+    return x.context.resume().then(()=>{
+      if(x.context.state!=='running')throw new Error('Audio suspended');
+      audioGesture.current=true;
     });
   },[]);
 
-  const start=useCallback(()=>{
-    const e=engine.current;
-    if(e.playing)return;
-    if(!e.context||e.context.state!=='running'||!e.buffer){
-      setMessage('Tap Play to unlock audio.');
-      return;
+  const nextRound=useCallback((failed=false)=>{
+    clearRound();
+    if(failed)setSkipped(n=>n+1);
+    if(index+1>=queue.length){setDone(true);setMessage('Session complete.');}
+    else{setIndex(i=>i+1);setMessage(failed?'Audio unavailable · skipped.':'Next song ready.');}
+  },[clearRound,index,queue.length]);
+
+  const preload=useCallback(async()=>{
+    const x=e.current,t=current.current;
+    if(!t)throw new Error('No song');
+    if(x.buffer)return;
+    if(!x.context||x.context.state!=='running')throw new Error('Tap Play to unlock audio');
+    if(settings.current.demo){
+      x.buffer=createDemoBuffer(x.context);x.duration=DURATION;setDuration(DURATION);return;
     }
-    if(e.offset>=DURATION)e.offset=0;
-    const source=e.context.createBufferSource();
-    source.buffer=e.buffer;source.connect(e.context.destination);
-    e.source=source;e.startedAt=e.context.currentTime;e.playing=true;
-    finishedRef.current=false;setFinished(false);setPlaying(true);setMessage('Playing test sound');
-    source.onended=()=>{
-      if(e.source!==source)return;
-      e.source=null;e.playing=false;e.offset=DURATION;
-      setElapsed(DURATION);setPlaying(false);setFinished(true);finishedRef.current=true;
-      setMessage('Preview finished. Reset to play again.');
-    };
-    source.start(0,e.offset,DURATION-e.offset);
+    const source=settings.current.sources[t.id];
+    if(!source)throw new Error('No configured source');
+    const token=x.token;
+    const ctrl=new AbortController();x.controller=ctrl;
+    const timeout=setTimeout(()=>ctrl.abort(),12000);
+    try{
+      const response=await fetch(source.url,{signal:ctrl.signal,cache:'no-store',credentials:'omit',mode:'cors'});
+      // This adapter only accepts short, authorized, externally hosted previews. No persistence.
+      if(!response.ok)throw new Error('Audio HTTP '+response.status);
+      const mime=response.headers.get('content-type')||'';
+      if(!mime.startsWith('audio/')&&!mime.includes('octet-stream'))throw new Error('Invalid audio type');
+      const length=Number(response.headers.get('content-length')||0);
+      if(length>5*1024*1024)throw new Error('Preview exceeds size limit');
+      // Bound download even if the server omits Content-Length.
+      const reader=response.body?.getReader();
+      if(!reader)throw new Error('Streaming response unavailable');
+      let total=0;const chunks=[];
+      while(true){const {done,value}=await reader.read();if(done)break;total+=value.length;
+        if(total>5*1024*1024){await reader.cancel();throw new Error('Preview exceeds size limit');}chunks.push(value);}
+      const bytes=new Uint8Array(total);let position=0;for(const chunk of chunks){bytes.set(chunk,position);position+=chunk.length;}
+      const buffer=await x.context.decodeAudioData(bytes.buffer);
+      if(x.token!==token)throw new Error('Round changed');
+      if(buffer.duration<=0||buffer.duration>35)throw new Error('Source must be a short authorized excerpt');
+      x.buffer=buffer;x.duration=Math.min(DURATION,buffer.duration);setDuration(x.duration);
+    }finally{clearTimeout(timeout);if(x.controller===ctrl)x.controller=null;}
   },[]);
 
-  function pause(){
-    const e=engine.current;
-    if(!e.playing)return;
-    e.offset=Math.min(DURATION,e.offset+e.context.currentTime-e.startedAt);
-    const source=e.source;e.source=null;e.playing=false;
-    if(source){source.onended=null;source.stop();source.disconnect();}
-    setPlaying(false);setElapsed(e.offset);setMessage('Paused');
-  }
-  function reset(){
-    pause();engine.current.offset=0;finishedRef.current=false;
-    setElapsed(0);setFinished(false);
-    setMessage(motion==='active'?'Ready · flip screen-down':'Ready');
-  }
+  const start=useCallback(async()=>{
+    const x=e.current;
+    if(!current.current||x.playing||busy.current)return;
+    if(!audioGesture.current||x.context?.state!=='running'){setMessage('Tap Play once to unlock audio.');return;}
+    const token=x.token;busy.current=true;setLoading(true);
+    try{
+      await preload();
+      if(x.token!==token||!current.current||document.hidden)return;
+      if(x.offset>=x.duration)x.offset=0;
+      const node=x.context.createBufferSource();node.buffer=x.buffer;node.connect(x.context.destination);
+      x.source=node;x.startedAt=x.context.currentTime;x.playing=true;
+      finished.current=false;setPlaying(true);setMessage(settings.current.demo?'Playing demo sound':'Playing preview');
+      node.onended=()=>{
+        if(x.source!==node)return;
+        x.source=null;x.playing=false;x.offset=x.duration;node.disconnect();
+        setElapsed(x.duration);setPlaying(false);finished.current=true;setMessage('Preview finished. Reveal or play again.');
+      };
+      node.start(0,x.offset,x.duration-x.offset);
+    }catch(err){
+      if(x.token===token){
+        if(settings.current.demo)setMessage('Audio unavailable. Tap Play to retry.');
+        else if(x.context?.state!=='running')setMessage('Tap Play to unlock audio.');
+        else nextRound(true);
+      }
+    }finally{if(x.token===token){busy.current=false;setLoading(false);}}
+  },[preload,nextRound]);
+
+  function reset(){stop();e.current.offset=0;finished.current=false;setElapsed(0);setMessage('Ready to replay.');}
   async function manual(){
-    if(engine.current.playing){pause();return;}
-    try{await prepareAudio();start();}catch{setMessage('Audio unavailable. Tap Play to retry.');}
+    if(loading)return;
+    if(e.current.playing){stop();setMessage('Paused');return;}
+    try{await unlock();await start();}catch{setMessage('Audio unavailable. Tap Play to retry.');}
+  }
+  function restart(){
+    clearRound();setIndex(0);setDone(false);setSkipped(0);
+    setQueue(shuffle(demo?tracks:tracks.filter(t=>sources[t.id])));setMessage('New session ready.');
   }
   async function enableFlip(){
-    if(permissionInProgress.current)return;
-    if(motion==='active'){
-      setMotion('idle');setPose('unknown');setMessage('Flip mode off');return;
-    }
-    permissionInProgress.current=true;
+    if(motion==='active'){setMotion('idle');setPose('unknown');setMessage('Flip Mode off');return;}
     try{
-      const audioPromise=prepareAudio();
-      // Attach handlers immediately so a declined sensor prompt cannot leave an unhandled rejection.
-      const sensorPromise=typeof window.DeviceOrientationEvent==='undefined'
-        ?Promise.resolve('unavailable')
-        :typeof window.DeviceOrientationEvent.requestPermission==='function'
-          ?window.DeviceOrientationEvent.requestPermission()
-          :Promise.resolve('granted');
-      const [audioResult,sensorResult]=await Promise.allSettled([audioPromise,sensorPromise]);
-      if(audioResult.status==='rejected'){setMessage('Audio could not be unlocked. Use Play to retry.');setMotion('idle');return;}
-      if(sensorResult.status==='rejected'||sensorResult.value!=='granted'){
-        setMotion('unavailable');setMessage('Motion access unavailable. Use Play.');return;
+      const audio=unlock();
+      const motionResult=typeof window.DeviceOrientationEvent==='undefined'?Promise.resolve('unavailable'):
+        typeof window.DeviceOrientationEvent.requestPermission==='function'?window.DeviceOrientationEvent.requestPermission():Promise.resolve('granted');
+      const [a,s]=await Promise.allSettled([audio,motionResult]);
+      if(a.status==='rejected'||s.status==='rejected'||s.value!=='granted'){
+        setMotion('unavailable');setMessage('Motion or audio access unavailable. Use Play.');return;
       }
       seen.current=false;face.current=false;setMotion('active');setMessage('Place your phone screen-down.');
-      if(navigator.wakeLock && !document.hidden){
-        navigator.wakeLock.request('screen').then(l=>{lock.current=l;}).catch(()=>{});
-      }
+      navigator.wakeLock?.request('screen').then(l=>{lock.current=l;}).catch(()=>{});
     }catch{setMotion('unavailable');setMessage('Motion access unavailable. Use Play.');}
-    finally{permissionInProgress.current=false;}
   }
-
+  const startRef=useRef(start);startRef.current=start;
   useEffect(()=>{
-    if(motion!=='active'){
-      if(lock.current){lock.current.release().catch(()=>{});lock.current=null;}
-      return;
-    }
+    if(motion!=='active'){if(lock.current){lock.current.release().catch(()=>{});lock.current=null;}return;}
     function onOrientation(event){
       const {beta,gamma}=event;
       if(!Number.isFinite(beta)||!Number.isFinite(gamma))return;
       seen.current=true;
-      // The sign of the device Z-axis relative to up: near -1 = face down.
       const normal=Math.cos(beta*Math.PI/180)*Math.cos(gamma*Math.PI/180);
       if(normal<-0.91){
         if(face.current||debounce.current!==null)return;
-        debounce.current=window.setTimeout(()=>{
+        debounce.current=setTimeout(()=>{
           debounce.current=null;face.current=true;setPose('down');
-          if(!finishedRef.current)start();
+          if(!finished.current&&!document.hidden)startRef.current();
         },450);
-      }else if(normal>-.70){
+      }else{
         if(debounce.current!==null){clearTimeout(debounce.current);debounce.current=null;}
-        if(face.current){face.current=false;}
-        setPose(normal>.75?'up':'tilted');
+        if(normal>-.70){face.current=false;setPose(normal>.75?'up':'tilted');}
       }
     }
     window.addEventListener('deviceorientation',onOrientation);
-    const watchdog=setTimeout(()=>{
-      if(!seen.current){setMessage('No motion readings. Check Safari permissions or use Play.');}
-    },4500);
-    return ()=>{
-      window.removeEventListener('deviceorientation',onOrientation);
-      clearTimeout(watchdog);clearTimeout(debounce.current);debounce.current=null;face.current=false;
-    };
-  },[motion,start]);
-
+    const watchdog=setTimeout(()=>{if(!seen.current)setMessage('No motion readings. Check Safari or use Play.');},4500);
+    return ()=>{window.removeEventListener('deviceorientation',onOrientation);clearTimeout(watchdog);clearTimeout(debounce.current);debounce.current=null;face.current=false;};
+  },[motion]);
   useEffect(()=>{
     if(!playing)return;
-    const timer=setInterval(()=>{
-      const e=engine.current;
-      if(e.playing)setElapsed(Math.min(DURATION,e.offset+e.context.currentTime-e.startedAt));
-    },80);
+    const timer=setInterval(()=>{const x=e.current;if(x.playing)setElapsed(Math.min(x.duration,x.offset+x.context.currentTime-x.startedAt));},80);
     return ()=>clearInterval(timer);
   },[playing]);
-
   useEffect(()=>{
-    const visibility=()=>{
-      if(document.hidden&&engine.current.playing){pause();setMessage('Paused · return to the app to resume.');}
-    };
+    const visibility=()=>{if(document.hidden){if(e.current.playing){stop();setMessage('Paused · return to resume.');}else if(busy.current){e.current.token++;e.current.controller?.abort();busy.current=false;setLoading(false);}}};
     document.addEventListener('visibilitychange',visibility);
     return ()=>document.removeEventListener('visibilitychange',visibility);
-  },[]);
+  },[stop]);
 
+  const track=queue[index], ratio=duration?elapsed/duration:0;
   return <div className="shell">
-    <header><div className="brand"><span className="brand-mark"><AudioLines size={23}/></span>la<span>rokola.</span></div><div className="demo"><span/> Demo</div></header>
+    <header><div className="brand"><span className="brand-mark"><AudioLines size={23}/></span>la<span>rokola.</span></div><div className="demo"><span/> {demo?'Pilot demo':'Pilot'}</div></header>
     <main>
+      {done?<section className="player finished-panel"><Disc3 size={48}/><h1>Session complete</h1><p>{queue.length-skipped} of {queue.length} rounds available</p><button className="reveal primary" onClick={restart}><RefreshCw size={18}/> New session</button></section>:<>
       <section className="player" aria-label="Music player">
-        <div className="player-top"><span><Volume2 size={17}/> Preview</span><span>30 sec</span></div>
+        <div className="player-top"><span><Volume2 size={17}/> {demo?'Demo sound':'Mystery song'}</span><span>{index+1} / {queue.length}</span></div>
         <div className="stage" aria-hidden="true"><div className="glow"/><div className={'record '+(playing?'spinning':'')}><div className="label"><Disc3 size={42} strokeWidth={1.5}/></div></div></div>
-        <div className={'wave '+(playing?'moving':'')} aria-hidden="true">{bars.map((h,i)=><i key={i} className={i/bars.length<elapsed/DURATION?'passed':''} style={{'--bar':h+'%','--delay':(i%7)*.085+'s'}}/>)}</div>
-        <div className="track" role="progressbar" aria-label="Preview progress" aria-valuemin={0} aria-valuemax={30} aria-valuenow={Math.floor(elapsed)}><span style={{width:elapsed/DURATION*100+'%'}}/></div>
-        <div className="times"><span>{time(elapsed)}</span><span>0:30</span></div>
-        <div className="controls"><button className="reset" onClick={reset} aria-label="Reset preview"><RotateCcw size={23}/></button><button className="play" onClick={manual} aria-label={playing?'Pause':'Play'}>{playing?<Pause size={32} fill="currentColor"/>:<Play size={32} fill="currentColor"/>}</button><div/></div>
+        <div className={'wave '+(playing?'moving':'')} aria-hidden="true">{bars.map((h,i)=><i key={i} className={i/bars.length<ratio?'passed':''} style={{'--bar':h+'%','--delay':(i%7)*.085+'s'}}/>)}</div>
+        <div className="track" role="progressbar" aria-label="Preview progress" aria-valuemin={0} aria-valuemax={Math.ceil(duration)} aria-valuenow={Math.floor(elapsed)}><span style={{width:ratio*100+'%'}}/></div>
+        <div className="times"><span>{time(elapsed)}</span><span>{time(duration)}</span></div>
+        <div className="controls"><button className="reset" onClick={reset} disabled={loading||!configured} aria-label="Reset preview"><RotateCcw size={23}/></button><button className="play" onClick={manual} disabled={loading||!configured} aria-label={playing?'Pause':'Play'}>{loading?<RefreshCw className="spinner" size={30}/>:playing?<Pause size={32} fill="currentColor"/>:<Play size={32} fill="currentColor"/>}</button><button className="reset" onClick={()=>nextRound()} disabled={!configured} aria-label="Next song"><SkipForward size={23}/></button></div>
         <p className="status" role="status" aria-live="polite">{message}</p>
       </section>
-      <button className={'flip '+(motion==='active'?'enabled':'')} onClick={enableFlip} aria-pressed={motion==='active'}>
+      <button className={'flip '+(motion==='active'?'enabled':'')} onClick={enableFlip} disabled={!configured} aria-pressed={motion==='active'}>
         <span className="phone-icon"><Smartphone size={24}/></span>
-        <span className="flip-text"><strong>{motion==='active'?'Flip mode on':'Enable flip mode'}</strong><small>{motion==='active'?(pose==='down'?'Screen-down detected':'Place phone screen-down'):'Automatically start playback'}</small></span>
+        <span className="flip-text"><strong>{motion==='active'?'Flip Mode on':'Enable Flip Mode'}</strong><small>{motion==='active'?(pose==='down'?'Screen-down detected':'Place phone screen-down'):'Automatically start playback'}</small></span>
         <span className="switch" aria-hidden="true">{motion==='active'&&<Check size={15}/>}</span>
       </button>
-      <p className="note">Test sound only · music catalog not connected</p>
+      {!revealed?<button className="reveal" disabled={!configured} onClick={()=>setRevealed(true)}><Eye size={20}/> Reveal song</button>:
+        <section className="answer" aria-live="polite"><div className="answer-year">{track.year}</div><h1>{track.title}</h1><p>{track.artist}</p>{track.provider?.store_url&&<a href={track.provider.store_url} target="_blank" rel="noopener noreferrer">Open in Apple Music <ExternalLink size={14}/></a>}<button className="reveal primary" onClick={()=>nextRound()}>Next song <SkipForward size={19}/></button></section>}
+      <p className="note">{demo?'Original test sound only · not the selected song':'Authorized audio source · no audio files saved'}</p>
+      </>}
     </main>
   </div>;
 }
 createRoot(document.getElementById('root')).render(<App/>);
-if(import.meta.env.PROD && 'serviceWorker' in navigator) {
-  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-}
+if(import.meta.env.PROD&&'serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));

@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "0.5.0",
+  "count": 10,
+  "full_catalog": "../manifest.json",
+  "source_review": "../validation/independent-review.json",
+  "selection_note": "Ten individually reviewed metadata entries. Miki Matsubara was replaced by YOASOBI because the original recording could not be matched in the MX storefront searches. Provider dates never overwrite reviewed original release years.",
+  "playback_mode": "demo_until_authorized_sources_configured",
+  "tracks": [
+    {
+      "id": "wd-Q6463172",
+      "title": "La incondicional",
+      "artist": "Luis Miguel",
+      "year": 1988,
+      "region": "mexico",
+      "release_evidence": [
+        {
+          "url": "https://music.apple.com/us/song/101069172",
+          "note": "Busca una Mujer recording listed November 25 1988; 1989 was the single."
+        },
+        {
+          "url": "https://www.allmusic.com/song/la-incondicional-mt0027061028",
+          "note": "Original album appearance in 1988."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 101069172,
+        "store_url": "https://music.apple.com/mx/album/la-incondicional/101069668?i=101069172&uo=4",
+        "album": "Busca una Mujer",
+        "provider_title": "La Incondicional",
+        "provider_artist": "Luis Miguel",
+        "provider_release_date": "1988-11-25T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q3495339",
+      "title": "Sólo quédate en silencio",
+      "artist": "RBD",
+      "year": 2004,
+      "region": "mexico",
+      "release_evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=mRvpHCgL2Hg",
+          "note": "Label-provided track identifies original Rebelde album and 2004 copyright."
+        },
+        {
+          "url": "https://music.apple.com/us/album/rebelde/1529353092",
+          "note": "Album description identifies the single on debut."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1529353095,
+        "store_url": "https://music.apple.com/mx/album/solo-qu%C3%A9date-en-silencio-feat-christopher-von-uckermann/1529353092?i=1529353095&uo=4",
+        "album": "Rebelde",
+        "provider_title": "Solo Quédate En Silencio (feat. Christopher von Uckermann & Alfonso Herrera)",
+        "provider_artist": "RBD, Anahí, Dulce María, Maite Perroni & Christian Chávez",
+        "provider_release_date": "2004-01-01T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q735709",
+      "title": "Arrasando",
+      "artist": "Thalía",
+      "year": 2000,
+      "region": "mexico",
+      "release_evidence": [
+        {
+          "url": "https://music.apple.com/us/song/724342865",
+          "note": "Track and original album release year 2000."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 724342865,
+        "store_url": "https://music.apple.com/mx/album/arrasando/724342588?i=724342865&uo=4",
+        "album": "Arrasando",
+        "provider_title": "Arrasando",
+        "provider_artist": "Thalia",
+        "provider_release_date": "2000-01-01T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q375632",
+      "title": "Aserejé",
+      "artist": "Las Ketchup",
+      "year": 2002,
+      "region": "latin_spain",
+      "release_evidence": [
+        {
+          "url": "https://www.allmusic.com/album/release/asereje-the-ketchup-song-mr0000413444",
+          "note": "Original single identified as 2002."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1387977051,
+        "store_url": "https://music.apple.com/mx/album/aserej%C3%A9-spanish-version/1387975280?i=1387977051&uo=4",
+        "album": "Hijas del Tomate",
+        "provider_title": "Aserejé (Spanish Version)",
+        "provider_artist": "Las Ketchup",
+        "provider_release_date": "2000-01-01T12:00:00Z",
+        "metadata_match_status": "year_conflict",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q1784211",
+      "title": "La tortura",
+      "artist": "Shakira feat. Alejandro Sanz",
+      "year": 2005,
+      "region": "latin_spain",
+      "release_evidence": [
+        {
+          "url": "https://music.apple.com/us/song/1374532360",
+          "note": "Track listing dated April 2005, both artists credited."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1817217220,
+        "store_url": "https://music.apple.com/mx/album/la-tortura-feat-alejandro-sanz/1817217210?i=1817217220&uo=4",
+        "album": "Fijación Oral Volumen 1 (Expanded Edition)",
+        "provider_title": "La Tortura (feat. Alejandro Sanz)",
+        "provider_artist": "Shakira",
+        "provider_release_date": "2005-04-12T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q210218",
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "year": 1982,
+      "region": "international",
+      "release_evidence": [
+        {
+          "url": "https://www.michaeljackson.com/albums/thriller/",
+          "note": "Official November 1982 album track list includes Beat It."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 269573341,
+        "store_url": "https://music.apple.com/mx/album/beat-it/269572838?i=269573341&uo=4",
+        "album": "Thriller",
+        "provider_title": "Beat It",
+        "provider_artist": "Michael Jackson",
+        "provider_release_date": "1982-11-29T08:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q744564",
+      "title": "Somebody to Love",
+      "artist": "Queen",
+      "year": 1976,
+      "region": "international",
+      "release_evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=SrvO4baXLWI",
+          "note": "Official Queen channel identifies original 1976 album."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 6781023125,
+        "store_url": "https://music.apple.com/mx/album/somebody-to-love/6781023113?i=6781023125&uo=4",
+        "album": "A Day At The Races",
+        "provider_title": "Somebody To Love",
+        "provider_artist": "Queen",
+        "provider_release_date": "1976-11-12T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q890",
+      "title": "Gangnam Style",
+      "artist": "Psy",
+      "year": 2012,
+      "region": "international",
+      "release_evidence": [
+        {
+          "url": "https://yg-life.com/page/270?lang=zh",
+          "note": "Label news lists music video July 2012."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1445144527,
+        "store_url": "https://music.apple.com/mx/album/gangnam-style/1445144506?i=1445144527&uo=4",
+        "album": "Gangnam Style - Single",
+        "provider_title": "Gangnam Style",
+        "provider_artist": "PSY",
+        "provider_release_date": "2012-07-15T07:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q96955416",
+      "title": "Yoru ni Kakeru",
+      "artist": "Yoasobi",
+      "year": 2019,
+      "region": "japan",
+      "release_evidence": [
+        {
+          "url": "https://musicbrainz.org/release-group/08eaf50a-5389-42b8-be35-51a1df593c61",
+          "note": "Release group lists 2019 single."
+        },
+        {
+          "url": "https://music.apple.com/us/song/1542182776",
+          "note": "2019 track listing."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1542182776,
+        "store_url": "https://music.apple.com/mx/album/%E5%A4%9C%E3%81%AB%E9%A7%86%E3%81%91%E3%82%8B/1542182291?i=1542182776&uo=4",
+        "album": "THE BOOK",
+        "provider_title": "夜に駆ける",
+        "provider_artist": "YOASOBI",
+        "provider_release_date": "2019-12-15T08:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    },
+    {
+      "id": "wd-Q65242207",
+      "title": "Plastic Love",
+      "artist": "Mariya Takeuchi",
+      "year": 1984,
+      "region": "japan",
+      "release_evidence": [
+        {
+          "url": "https://wmg.jp/mariya/discography/25074",
+          "note": "Warner Japan explicitly distinguishes 1984 album and 1985 single."
+        }
+      ],
+      "provider": {
+        "name": "iTunes",
+        "country": "MX",
+        "track_id": 1591437487,
+        "store_url": "https://music.apple.com/mx/album/plastic-love/1591437245?i=1591437487&uo=4",
+        "album": "VARIETY - 30th Anniversary Edition",
+        "provider_title": "Plastic Love",
+        "provider_artist": "Mariya Takeuchi",
+        "provider_release_date": "1984-04-25T12:00:00Z",
+        "metadata_match_status": "title_artist_year_match",
+        "preview_listed": true,
+        "checked_on": "2026-12-21",
+        "playback_status": "not_authorized_for_this_app"
+      }
+    }
+  ]
+}
