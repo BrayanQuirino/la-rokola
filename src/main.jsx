@@ -4,6 +4,7 @@ import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2,Eye,SkipF
 import {DURATION,createDemoBuffer} from './demoAudio.js';
 import {tracks,shuffle,loadSources} from './catalog.js';
 import './styles.css';
+import PreviewCheck from './PreviewCheck.jsx';
 
 const bars=[16,28,44,24,57,38,70,48,78,58,39,66,88,56,74,40,62,28,46,68,50,31,42,20];
 const time=s=>'0:'+String(Math.floor(s)).padStart(2,'0');
@@ -218,10 +219,11 @@ function App(){
       </button>
       {!revealed?<button className="reveal" disabled={!configured} onClick={()=>setRevealed(true)}><Eye size={20}/> Reveal song</button>:
         <section className="answer" aria-live="polite"><div className="answer-year">{track.year}</div><h1>{track.title}</h1><p>{track.artist}</p>{track.provider?.store_url&&<a href={track.provider.store_url} target="_blank" rel="noopener noreferrer">Open in Apple Music <ExternalLink size={14}/></a>}<button className="reveal primary" onClick={()=>nextRound()}>Next song <SkipForward size={19}/></button></section>}
-      <p className="note">{demo?'Original test sound only · not the selected song':'Authorized audio source · no audio files saved'}</p>
+      <p className="note">{demo?'Original test sound only · not the selected song':'Authorized audio source · no audio files saved'}</p>{demo&&import.meta.env.DEV&&<a className="back-link" href="?preview-check=1">Check real catalog previews</a>}
       </>}
     </main>
   </div>;
 }
-createRoot(document.getElementById('root')).render(<App/>);
+const previewCheck=import.meta.env.DEV&&new URLSearchParams(location.search).get('preview-check')==='1';
+createRoot(document.getElementById('root')).render(previewCheck?<PreviewCheck/>:<App/>);
 if(import.meta.env.PROD&&'serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
