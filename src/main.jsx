@@ -1,136 +1,178 @@
-import React, { useEffect, useState } from 'react';
-import { createRoot } from 'react-dom/client';
-import { AudioLines, Play, Pause, RotateCcw, ArrowRight, Check, X, Trophy, Disc3, Headphones, ChevronRight, Globe2 } from 'lucide-react';
+import React, {useCallback,useEffect,useRef,useState} from 'react';
+import {createRoot} from 'react-dom/client';
+import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2} from 'lucide-react';
+import {DURATION,createDemoBuffer} from './demoAudio.js';
 import './styles.css';
 
-const rounds = [
-  { decade: '1980s', options: ['1970s', '1980s', '1990s'], origin: 'Mexico', detail: 'Demo round 01' },
-  { decade: '2000s', options: ['1990s', '2000s', '2010s'], origin: 'Japan', detail: 'Demo round 02' },
-  { decade: '1970s', options: ['1960s', '1970s', '1980s'], origin: 'International', detail: 'Demo round 03' },
-  { decade: '2010s', options: ['1990s', '2000s', '2010s'], origin: 'Latin America & Spain', detail: 'Demo round 04' },
-  { decade: '1990s', options: ['1980s', '1990s', '2000s'], origin: 'International', detail: 'Demo round 05' },
-];
-const DURATION = 30;
-const bars = [16, 26, 36, 24, 50, 32, 65, 43, 78, 52, 35, 67, 86, 55, 72, 38, 64, 24, 45, 75, 51, 28, 42, 18];
-const fmt = seconds => '0:' + String(Math.floor(seconds)).padStart(2, '0');
+const bars=[16,28,44,24,57,38,70,48,78,58,39,66,88,56,74,40,62,28,46,68,50,31,42,20];
+const time=s=>'0:'+String(Math.floor(s)).padStart(2,'0');
+function App(){
+  const engine=useRef({context:null,buffer:null,source:null,offset:0,startedAt:0,playing:false});
+  const [elapsed,setElapsed]=useState(0);
+  const [playing,setPlaying]=useState(false);
+  const [motion,setMotion]=useState('idle');
+  const [pose,setPose]=useState('unknown');
+  const [message,setMessage]=useState('Enable flip mode, or press play.');
+  const [finished,setFinished]=useState(false);
+  const lock=useRef(null);
+  const face=useRef(false);
+  const debounce=useRef(null);
+  const seen=useRef(false);
+  const permissionInProgress=useRef(false);
+  const finishedRef=useRef(false);
 
-function App() {
-  const [index, setIndex] = useState(0);
-  const [score, setScore] = useState(0);
-  const [elapsed, setElapsed] = useState(0);
-  const [playing, setPlaying] = useState(false);
-  const [selection, setSelection] = useState(null);
-  const [revealed, setRevealed] = useState(false);
-  const [complete, setComplete] = useState(false);
-  const round = rounds[index];
+  const prepareAudio=useCallback(()=>{
+    const e=engine.current;
+    if(!e.context){
+      const Audio=window.AudioContext||window.webkitAudioContext;
+      if(!Audio) throw new Error('Audio unavailable');
+      e.context=new Audio();
+      // Resume synchronously in the tap handler, before awaiting sensor permission.
+    }
+    const resume=e.context.resume();
+    return resume.then(()=>{
+      if(e.context.state!=='running') throw new Error('Audio suspended');
+      if(!e.buffer)e.buffer=createDemoBuffer(e.context);
+    });
+  },[]);
 
-  useEffect(() => {
-    if (!playing) return;
-    const start = performance.now() - elapsed * 1000;
-    const interval = window.setInterval(() => {
-      const next = Math.min(DURATION, (performance.now() - start) / 1000);
-      setElapsed(next);
-      if (next >= DURATION) setPlaying(false);
-    }, 80);
-    return () => window.clearInterval(interval);
-  }, [playing]);
+  const start=useCallback(()=>{
+    const e=engine.current;
+    if(e.playing)return;
+    if(!e.context||e.context.state!=='running'||!e.buffer){
+      setMessage('Tap Play to unlock audio.');
+      return;
+    }
+    if(e.offset>=DURATION)e.offset=0;
+    const source=e.context.createBufferSource();
+    source.buffer=e.buffer;source.connect(e.context.destination);
+    e.source=source;e.startedAt=e.context.currentTime;e.playing=true;
+    finishedRef.current=false;setFinished(false);setPlaying(true);setMessage('Playing test sound');
+    source.onended=()=>{
+      if(e.source!==source)return;
+      e.source=null;e.playing=false;e.offset=DURATION;
+      setElapsed(DURATION);setPlaying(false);setFinished(true);finishedRef.current=true;
+      setMessage('Preview finished. Reset to play again.');
+    };
+    source.start(0,e.offset,DURATION-e.offset);
+  },[]);
 
-  function toggle() {
-    if (revealed) return;
-    if (!playing && elapsed >= DURATION) setElapsed(0);
-    setPlaying(value => !value);
+  function pause(){
+    const e=engine.current;
+    if(!e.playing)return;
+    e.offset=Math.min(DURATION,e.offset+e.context.currentTime-e.startedAt);
+    const source=e.source;e.source=null;e.playing=false;
+    if(source){source.onended=null;source.stop();source.disconnect();}
+    setPlaying(false);setElapsed(e.offset);setMessage('Paused');
   }
-  function resetPlayback() {
-    setPlaying(false);
-    setElapsed(0);
+  function reset(){
+    pause();engine.current.offset=0;finishedRef.current=false;
+    setElapsed(0);setFinished(false);
+    setMessage(motion==='active'?'Ready · flip screen-down':'Ready');
   }
-  function reveal() {
-    if (!selection || revealed) return;
-    setPlaying(false);
-    setRevealed(true);
-    if (selection === round.decade) setScore(s => s + 1);
+  async function manual(){
+    if(engine.current.playing){pause();return;}
+    try{await prepareAudio();start();}catch{setMessage('Audio unavailable. Tap Play to retry.');}
   }
-  function next() {
-    resetPlayback();
-    setSelection(null);
-    setRevealed(false);
-    if (index === rounds.length - 1) setComplete(true);
-    else setIndex(i => i + 1);
-  }
-  function restart() {
-    setIndex(0);
-    setScore(0);
-    setComplete(false);
-    setRevealed(false);
-    setSelection(null);
-    resetPlayback();
+  async function enableFlip(){
+    if(permissionInProgress.current)return;
+    if(motion==='active'){
+      setMotion('idle');setPose('unknown');setMessage('Flip mode off');return;
+    }
+    permissionInProgress.current=true;
+    try{
+      const audioPromise=prepareAudio();
+      // Attach handlers immediately so a declined sensor prompt cannot leave an unhandled rejection.
+      const sensorPromise=typeof window.DeviceOrientationEvent==='undefined'
+        ?Promise.resolve('unavailable')
+        :typeof window.DeviceOrientationEvent.requestPermission==='function'
+          ?window.DeviceOrientationEvent.requestPermission()
+          :Promise.resolve('granted');
+      const [audioResult,sensorResult]=await Promise.allSettled([audioPromise,sensorPromise]);
+      if(audioResult.status==='rejected'){setMessage('Audio could not be unlocked. Use Play to retry.');setMotion('idle');return;}
+      if(sensorResult.status==='rejected'||sensorResult.value!=='granted'){
+        setMotion('unavailable');setMessage('Motion access unavailable. Use Play.');return;
+      }
+      seen.current=false;face.current=false;setMotion('active');setMessage('Place your phone screen-down.');
+      if(navigator.wakeLock && !document.hidden){
+        navigator.wakeLock.request('screen').then(l=>{lock.current=l;}).catch(()=>{});
+      }
+    }catch{setMotion('unavailable');setMessage('Motion access unavailable. Use Play.');}
+    finally{permissionInProgress.current=false;}
   }
 
-  return (
-    <div className="shell">
-      <header className="topbar">
-        <div className="brand"><span className="brand-mark"><AudioLines size={23} strokeWidth={2.5}/></span><span>la<span className="brand-accent">rokola.</span></span></div>
-        <div className="demo-tag"><span/> Demo</div>
-      </header>
+  useEffect(()=>{
+    if(motion!=='active'){
+      if(lock.current){lock.current.release().catch(()=>{});lock.current=null;}
+      return;
+    }
+    function onOrientation(event){
+      const {beta,gamma}=event;
+      if(!Number.isFinite(beta)||!Number.isFinite(gamma))return;
+      seen.current=true;
+      // The sign of the device Z-axis relative to up: near -1 = face down.
+      const normal=Math.cos(beta*Math.PI/180)*Math.cos(gamma*Math.PI/180);
+      if(normal<-0.91){
+        if(face.current||debounce.current!==null)return;
+        debounce.current=window.setTimeout(()=>{
+          debounce.current=null;face.current=true;setPose('down');
+          if(!finishedRef.current)start();
+        },450);
+      }else if(normal>-.70){
+        if(debounce.current!==null){clearTimeout(debounce.current);debounce.current=null;}
+        if(face.current){face.current=false;}
+        setPose(normal>.75?'up':'tilted');
+      }
+    }
+    window.addEventListener('deviceorientation',onOrientation);
+    const watchdog=setTimeout(()=>{
+      if(!seen.current){setMessage('No motion readings. Check Safari permissions or use Play.');}
+    },4500);
+    return ()=>{
+      window.removeEventListener('deviceorientation',onOrientation);
+      clearTimeout(watchdog);clearTimeout(debounce.current);debounce.current=null;face.current=false;
+    };
+  },[motion,start]);
 
-      <main>
-        {complete ? (
-          <section className="result panel" aria-live="polite">
-            <div className="trophy"><Trophy size={48}/></div>
-            <h1>Session complete</h1>
-            <div className="final-score">{score}<span> / {rounds.length}</span></div>
-            <p>Correct answers in this demo.</p>
-            <button className="primary" onClick={restart}>Play again <RotateCcw size={20}/></button>
-          </section>
-        ) : <>
-          <div className="game-header">
-            <div><p className="muted round-label">ROUND {index + 1} / {rounds.length}</p><h1>Guess the era.</h1></div>
-            <div className="score"><Trophy size={18}/><span>{score}</span><small>pts</small></div>
-          </div>
-          <div className="rounds" aria-label={`Round ${index+1} of ${rounds.length}`}>
-            {rounds.map((_, i) => <span key={i} className={i < index ? 'past' : i === index ? 'current' : ''}/>)}
-          </div>
-          <div className="game-grid">
-            <section className="player panel">
-              <div className="player-top"><span><Headphones size={16}/> Preview</span><span className="duration">30 sec</span></div>
-              <div className="record-stage" aria-hidden="true">
-                <div className="record-shadow"/>
-                <div className={'record ' + (playing ? 'spinning' : '')}>
-                  <div className="record-label"><Disc3 size={36} strokeWidth={1.4}/></div>
-                </div>
-              </div>
-              <div className="wave" aria-hidden="true">{bars.map((h,i)=><i key={i} className={i / bars.length < elapsed / DURATION ? 'passed' : ''} style={{'--bar':h + '%','--delay':(i%7)*.085 + 's'}}/>)}</div>
-              <div className="progress-track" role="progressbar" aria-label="Demo timer" aria-valuemin={0} aria-valuemax={DURATION} aria-valuenow={Math.floor(elapsed)}><span style={{width:elapsed / DURATION * 100 + '%'}}/></div>
-              <div className="times"><span>{fmt(elapsed)}</span><span>0:30</span></div>
-              <div className="controls">
-                <button className="icon-btn reset" onClick={resetPlayback} disabled={revealed} aria-label="Reset preview"><RotateCcw size={22}/></button>
-                <button className="play" onClick={toggle} disabled={revealed} aria-label={playing ? 'Pause demo timer' : 'Play demo timer'}>{playing ? <Pause size={30} fill="currentColor"/> : <Play size={30} fill="currentColor"/>}</button>
-                <div className="control-spacer" />
-              </div>
-              <p className="silent-note">Silent demo · audio not connected</p>
-            </section>
+  useEffect(()=>{
+    if(!playing)return;
+    const timer=setInterval(()=>{
+      const e=engine.current;
+      if(e.playing)setElapsed(Math.min(DURATION,e.offset+e.context.currentTime-e.startedAt));
+    },80);
+    return ()=>clearInterval(timer);
+  },[playing]);
 
-            <section className="guess panel">
-              {revealed ? <div className="reveal" aria-live="polite">
-                <div className={'answer-icon '+(selection===round.decade?'right':'wrong')}>{selection===round.decade?<Check size={32}/>:<X size={32}/>}</div>
-                <h2>{selection===round.decade?'Spot on!':'Not quite.'}</h2>
-                <div className="answer-year">{round.decade}</div>
-                <p className="muted">{round.detail} · {round.origin}</p>
-                <button className="primary" onClick={next}>{index===rounds.length-1?'See results':'Next round'}<ArrowRight size={21}/></button>
-              </div> : <>
-                <h2>Which decade?</h2>
-                <div className="options" role="group" aria-label="Decade options">
-                  {round.options.map(option=><button key={option} className={'option ' + (selection===option?'selected':'')} onClick={()=>setSelection(option)} aria-pressed={selection===option}><span>{option}</span>{selection===option?<Check size={20}/>:<ChevronRight size={19}/>}</button>)}
-                </div>
-                <button className="primary" disabled={!selection} onClick={reveal}>Lock in <ArrowRight size={21}/></button>
-              </>}
-            </section>
-          </div>
-        </>}
-        <footer><Globe2 size={15}/> Music from around the world</footer>
-      </main>
-    </div>
-  );
+  useEffect(()=>{
+    const visibility=()=>{
+      if(document.hidden&&engine.current.playing){pause();setMessage('Paused · return to the app to resume.');}
+    };
+    document.addEventListener('visibilitychange',visibility);
+    return ()=>document.removeEventListener('visibilitychange',visibility);
+  },[]);
+
+  return <div className="shell">
+    <header><div className="brand"><span className="brand-mark"><AudioLines size={23}/></span>la<span>rokola.</span></div><div className="demo"><span/> Demo</div></header>
+    <main>
+      <section className="player" aria-label="Music player">
+        <div className="player-top"><span><Volume2 size={17}/> Preview</span><span>30 sec</span></div>
+        <div className="stage" aria-hidden="true"><div className="glow"/><div className={'record '+(playing?'spinning':'')}><div className="label"><Disc3 size={42} strokeWidth={1.5}/></div></div></div>
+        <div className={'wave '+(playing?'moving':'')} aria-hidden="true">{bars.map((h,i)=><i key={i} className={i/bars.length<elapsed/DURATION?'passed':''} style={{'--bar':h+'%','--delay':(i%7)*.085+'s'}}/>)}</div>
+        <div className="track" role="progressbar" aria-label="Preview progress" aria-valuemin={0} aria-valuemax={30} aria-valuenow={Math.floor(elapsed)}><span style={{width:elapsed/DURATION*100+'%'}}/></div>
+        <div className="times"><span>{time(elapsed)}</span><span>0:30</span></div>
+        <div className="controls"><button className="reset" onClick={reset} aria-label="Reset preview"><RotateCcw size={23}/></button><button className="play" onClick={manual} aria-label={playing?'Pause':'Play'}>{playing?<Pause size={32} fill="currentColor"/>:<Play size={32} fill="currentColor"/>}</button><div/></div>
+        <p className="status" role="status" aria-live="polite">{message}</p>
+      </section>
+      <button className={'flip '+(motion==='active'?'enabled':'')} onClick={enableFlip} aria-pressed={motion==='active'}>
+        <span className="phone-icon"><Smartphone size={24}/></span>
+        <span className="flip-text"><strong>{motion==='active'?'Flip mode on':'Enable flip mode'}</strong><small>{motion==='active'?(pose==='down'?'Screen-down detected':'Place phone screen-down'):'Automatically start playback'}</small></span>
+        <span className="switch" aria-hidden="true">{motion==='active'&&<Check size={15}/>}</span>
+      </button>
+      <p className="note">Test sound only · music catalog not connected</p>
+    </main>
+  </div>;
 }
-
-createRoot(document.getElementById('root')).render(<App />);
+createRoot(document.getElementById('root')).render(<App/>);
+if(import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+}
