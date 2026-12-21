@@ -1,0 +1,46 @@
+{
+  "version": "0.4.0",
+  "reviewed_on": "2026-12-21",
+  "candidate_count": 1000,
+  "source_claims_audited": 1000,
+  "context_queries_completed": 1000,
+  "independent_review_count": 37,
+  "independent_original_year_corroborated": 29,
+  "year_supported_pending_edition": 2,
+  "year_supported_pending_region": 1,
+  "independent_year_corrections": 5,
+  "recordings_rejected": 2,
+  "independent_review_status_counts": {
+    "corroborated_original_year": 29,
+    "year_supported_edition_review": 2,
+    "year_corroborated_region_review": 1,
+    "reject_recording": 2,
+    "recording_review_required": 2,
+    "unresolved": 1
+  },
+  "flags": {
+    "year_precision_only": 315,
+    "no_identifiable_date_reference": 989,
+    "no_recording_identifier": 1000,
+    "multiple_linked_performers": 198,
+    "earlier_album_link": 22,
+    "independently_reviewed_year_differs": 5,
+    "multiple_current_publication_years": 15,
+    "candidate_year_not_in_current_claims": 1
+  },
+  "linked_album_records": 158,
+  "identifiable_date_reference_records": 11,
+  "chart_statement_candidates": 116,
+  "game_ready_tracks": 0,
+  "musicbrainz_api_status": "blocked_http_403",
+  "limitations": [
+    "Same-source audit is not independent first-release validation.",
+    "Some date claims have year-only precision.",
+    "Multiple performer IDs and song vs single/cover ambiguity need recording-level review.",
+    "Independent popularity and playback authorization are pending."
+  ],
+  "sources": [
+    "https://query-next.wikidata.org/sparql",
+    "https://musicbrainz.org/doc/MusicBrainz_API/Search/RecordingSearch"
+  ]
+}

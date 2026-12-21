@@ -1,0 +1,683 @@
+{
+  "reviewed_on": "2026-12-21",
+  "rule": "Earliest public release of selected recorded version, including album before single. All records remain ineligible until remaining checks and authorized playback are complete.",
+  "records": [
+    {
+      "id": "wd-Q6463172",
+      "title": "La incondicional",
+      "candidate_artist": "Luis Miguel",
+      "candidate_year": 1989,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1988,
+      "reviewed_artist_credit": "Luis Miguel",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/song/101069172",
+          "note": "Busca una Mujer recording listed November 25 1988; 1989 was the single."
+        },
+        {
+          "url": "https://www.allmusic.com/song/la-incondicional-mt0027061028",
+          "note": "Original album appearance in 1988."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q210218",
+      "title": "Beat It",
+      "candidate_artist": "Michael Jackson",
+      "candidate_year": 1983,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1982,
+      "reviewed_artist_credit": "Michael Jackson",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://www.michaeljackson.com/albums/thriller/",
+          "note": "Official November 1982 album track list includes Beat It."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q1072053",
+      "title": "I Was Born to Love You",
+      "candidate_artist": "Freddie Mercury",
+      "candidate_year": 1985,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1985,
+      "reviewed_artist_credit": "Freddie Mercury",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://freddiemercury.com/releases-archive/mr-bad-guy-40th-anniversary/",
+          "note": "Official solo album archive identifies this track on April 1985 release."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q171055",
+      "title": "Du riechst so gut",
+      "candidate_artist": "Rammstein",
+      "candidate_year": 1995,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1995,
+      "reviewed_artist_credit": "Rammstein",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://www.rammstein.de/en/history/?article=106",
+          "note": "Official chronology identifies the first single and debut album in 1995. 1998 is a different mix."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q696600",
+      "title": "Blue (Da Ba Dee)",
+      "candidate_artist": "Eiffel 65",
+      "candidate_year": 1998,
+      "review_status": "year_supported_edition_review",
+      "reviewed_year": 1998,
+      "reviewed_artist_credit": "Eiffel 65",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/blue-da-ba-dee-single/257424513",
+          "note": "Catalog lists the initial single in 1998; later editions dated 1999."
+        },
+        {
+          "url": "https://www.eiffel65.com/bio",
+          "note": "Artist biography identifies debut single and international sales/chart success."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q15143121",
+      "title": "Barrette",
+      "candidate_artist": "Nogizaka46",
+      "candidate_year": 2013,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2013,
+      "reviewed_artist_credit": "Nogizaka46",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://www.nogizaka46.com/s/n46/media/detail/28427?ima=2735&pri1=201311&wd00=2013&wd01=11&wd02=27",
+          "note": "Official seventh single release announcement, 27 November 2013."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q60988608",
+      "title": "Kaze wo Matsu",
+      "candidate_artist": "STU48",
+      "candidate_year": 2019,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2019,
+      "reviewed_artist_credit": "STU48",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://www.stu48.com/feature/2nd_single",
+          "note": "Official second single release, 13 February 2019."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q28536741",
+      "title": "Si Tú Supieras",
+      "candidate_artist": "Alejandro Fernandez",
+      "candidate_year": 1997,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1997,
+      "reviewed_artist_credit": "Alejandro Fernandez",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/me-estoy-enamorando/251445181",
+          "note": "Sony album listing includes song and September 1997 release."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q5155152",
+      "title": "Como dueles en los labios",
+      "candidate_artist": "Maná",
+      "candidate_year": 1997,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1997,
+      "reviewed_artist_credit": "Maná",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/sue%C3%B1os-l%C3%ADquidos/306124292",
+          "note": "Warner album listing dated October 1997 includes song."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q3655170",
+      "title": "Candela",
+      "candidate_artist": "Noelia",
+      "candidate_year": 1999,
+      "review_status": "year_corroborated_region_review",
+      "reviewed_year": 1999,
+      "reviewed_artist_credit": "Noelia",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/song/1635582665",
+          "note": "Track listed on February 1999 album."
+        },
+        {
+          "url": "https://www.allmusic.com/artist/mn0000883988",
+          "note": "Artist biography identifies Puerto Rican origin; regional reassignment should be reviewed."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q4669632",
+      "title": "Abrázame muy fuerte",
+      "candidate_artist": "Juan Gabriel",
+      "candidate_year": 2000,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2000,
+      "reviewed_artist_credit": "Juan Gabriel",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://musicbrainz.org/release/14db27d3-febf-4827-9a41-2e7d2c249929",
+          "note": "Original album release documented as 2000."
+        },
+        {
+          "url": "https://www.allmusic.com/album/release/abr%C3%A1zame-muy-fuerte-mr0000843955",
+          "note": "Independently lists album as 2000."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q7800562",
+      "title": "Tic, Tic Tac",
+      "candidate_artist": "Carrapicho",
+      "candidate_year": 1996,
+      "review_status": "year_supported_edition_review",
+      "reviewed_year": 1996,
+      "reviewed_artist_credit": "Carrapicho",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://www.allmusic.com/album/tic-tic-tac-mw0000465332",
+          "note": "1996 Carrapicho release; 1997 Carrapicho/Chilli edition is distinct."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q6122721",
+      "title": "Se me olvidó otra vez",
+      "candidate_artist": "Maná",
+      "candidate_year": 1974,
+      "review_status": "reject_recording",
+      "reviewed_year": null,
+      "reviewed_artist_credit": "Maná",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://music.amazon.com.mx/tracks/B001VVX3UG",
+          "note": "Maná recording is a 1999 live cover, not the 1974 Juan Gabriel original. Replace or re-identify original recording."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q5656854",
+      "title": "Canção do Mar",
+      "candidate_artist": "Chenoa",
+      "candidate_year": 1955,
+      "review_status": "reject_recording",
+      "reviewed_year": null,
+      "reviewed_artist_credit": "Chenoa",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/song/1443353130",
+          "note": "Chenoa recorded Oye, Mar in 2002; candidate entity conflates original and cover. Reject or identify original."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q4739163",
+      "title": "Amairo no Kami no Otome",
+      "candidate_artist": "Michi Aoyama",
+      "candidate_year": 1966,
+      "review_status": "recording_review_required",
+      "reviewed_year": null,
+      "reviewed_artist_credit": "Michi Aoyama",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://kotobank.jp/word/%E4%BA%9C%E9%BA%BB%E8%89%B2%E3%81%AE%E9%AB%AA%E3%81%AE%E4%B9%99%E5%A5%B3-692925",
+          "note": "Title linked to Village Singers 1968 recording; Michi Aoyama relationship needs exact version confirmation."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q933944",
+      "title": "Turn It into Love",
+      "candidate_artist": "Hideki Saijō",
+      "candidate_year": 1988,
+      "review_status": "recording_review_required",
+      "reviewed_year": null,
+      "reviewed_artist_credit": "Hideki Saijō",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Turn_It_into_Love",
+          "note": "Source identifies 1988 Wink cover, not the selected Hideki Saijō recording; do not assign that year to this candidate."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q20196766",
+      "title": "Recuerda",
+      "candidate_artist": "Juan Záizar",
+      "candidate_year": 1994,
+      "review_status": "unresolved",
+      "reviewed_year": null,
+      "reviewed_artist_credit": "Juan Záizar",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://www.allmusic.com/album/cruz-de-olvido-mw0001001404",
+          "note": "Related discography does not establish release year for the exact Recuerda recording."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q744564",
+      "title": "Somebody to Love",
+      "candidate_artist": "Queen",
+      "candidate_year": 1976,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1976,
+      "reviewed_artist_credit": "Queen",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=SrvO4baXLWI",
+          "note": "Official Queen channel identifies original 1976 album."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q164599",
+      "title": "Earth Song",
+      "candidate_artist": "Michael Jackson",
+      "candidate_year": 1995,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1995,
+      "reviewed_artist_credit": "Michael Jackson",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://www.michaeljackson.com/albums/history-past-present-and-future-book-i/",
+          "note": "Official June 1995 HIStory track list."
+        },
+        {
+          "url": "https://www.officialcharts.com/songs/michael-jackson-earth-song/",
+          "note": "Documented UK number one."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q153064",
+      "title": "Bad Romance",
+      "candidate_artist": "Lady Gaga",
+      "candidate_year": 2009,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2009,
+      "reviewed_artist_credit": "Lady Gaga",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/the-fame-monster/1440814077",
+          "note": "2009 album listing."
+        },
+        {
+          "url": "https://www.ladygaga.com/us-en/music/the-fame-monster",
+          "note": "Official artist album page identifies Bad Romance."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q188770",
+      "title": "Telephone",
+      "candidate_artist": "Beyoncé",
+      "candidate_year": 2010,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2009,
+      "reviewed_artist_credit": "Lady Gaga feat. Beyoncé",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://axiell.rockhall.com/rrhof-ais/Details/fullCatalogue/200029184",
+          "note": "Rock Hall archived 2009 album featuring Telephone."
+        },
+        {
+          "url": "https://www.ladygaga.com/us-en/music/the-fame-monster",
+          "note": "Official album page lists Telephone."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q153044",
+      "title": "Alejandro",
+      "candidate_artist": "Lady Gaga",
+      "candidate_year": 2010,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2009,
+      "reviewed_artist_credit": "Lady Gaga",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/the-fame-monster/1440814077",
+          "note": "2009 album listing; 2010 single date is not original album release."
+        },
+        {
+          "url": "https://www.ladygaga.com/us-en/music/the-fame-monster",
+          "note": "Official album page lists Alejandro."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q189007",
+      "title": "Just Dance",
+      "candidate_artist": "Colby O'Donis",
+      "candidate_year": 2008,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2008,
+      "reviewed_artist_credit": "Lady Gaga feat. Colby O'Donis",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://musicbrainz.org/release-group/e6c495af-96ff-3162-9a0a-a6f815ef1bd6",
+          "note": "Release group identifies Lady Gaga featuring Colby O’Donis."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2Abk1jAONjw",
+          "note": "Official music video identifies 2008 Interscope release."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q890",
+      "title": "Gangnam Style",
+      "candidate_artist": "Psy",
+      "candidate_year": 2012,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2012,
+      "reviewed_artist_credit": "Psy",
+      "recommended_category": "international",
+      "evidence": [
+        {
+          "url": "https://yg-life.com/page/270?lang=zh",
+          "note": "Label news lists music video July 2012."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q11582998",
+      "title": "Mayonaka no Door〜Stay With Me",
+      "candidate_artist": "Miki Matsubara",
+      "candidate_year": 1979,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1979,
+      "reviewed_artist_credit": "Miki Matsubara",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://pcusa-official.com/products/matsubara-miki-7-inch-single-vinyl-mayonaka-no-door-stay-with-me",
+          "note": "Label explicitly gives original release November 1979 and viral chart performance."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q65242207",
+      "title": "Plastic Love",
+      "candidate_artist": "Mariya Takeuchi",
+      "candidate_year": 1985,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1984,
+      "reviewed_artist_credit": "Mariya Takeuchi",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://wmg.jp/mariya/discography/25074",
+          "note": "Warner Japan explicitly distinguishes 1984 album and 1985 single."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q96955416",
+      "title": "Yoru ni Kakeru",
+      "candidate_artist": "Yoasobi",
+      "candidate_year": 2019,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2019,
+      "reviewed_artist_credit": "Yoasobi",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://musicbrainz.org/release-group/08eaf50a-5389-42b8-be35-51a1df593c61",
+          "note": "Release group lists 2019 single."
+        },
+        {
+          "url": "https://music.apple.com/us/song/1542182776",
+          "note": "2019 track listing."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q584012",
+      "title": "Endless Rain",
+      "candidate_artist": "X Japan",
+      "candidate_year": 1989,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1989,
+      "reviewed_artist_credit": "X Japan",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=QhOFg_3RV5Q",
+          "note": "Official X Japan channel identifies original 1989 Blue Blood album."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q378523",
+      "title": "A Cruel Angel's Thesis",
+      "candidate_artist": "Yoko Takahashi",
+      "candidate_year": 1995,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 1995,
+      "reviewed_artist_credit": "Yoko Takahashi",
+      "recommended_category": "japan",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/album/%E6%AE%8B%E9%85%B7%E3%81%AA%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%86%E3%83%BC%E3%82%BC-ep/258926789",
+          "note": "King Records original single listing, October 1995."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q375632",
+      "title": "Aserejé",
+      "candidate_artist": "Las Ketchup",
+      "candidate_year": 2002,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2002,
+      "reviewed_artist_credit": "Las Ketchup",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://www.allmusic.com/album/release/asereje-the-ketchup-song-mr0000413444",
+          "note": "Original single identified as 2002."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q35282195",
+      "title": "Havana",
+      "candidate_artist": "Camila Cabello",
+      "candidate_year": 2017,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2017,
+      "reviewed_artist_credit": "Camila Cabello feat. Young Thug",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://www.sonymusic.ca/press_release/camila-cabello-premieres-the-music-video-for-havana-featuring-young-thug",
+          "note": "Sony press release October 2017 identifies artist credit and chart performance."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q64729088",
+      "title": "Señorita",
+      "candidate_artist": "Camila Cabello",
+      "candidate_year": 2019,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2019,
+      "reviewed_artist_credit": "Shawn Mendes & Camila Cabello",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=VKC_hzJ3jzg",
+          "note": "2019 recording distributed with both artists credited."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q1784211",
+      "title": "La tortura",
+      "candidate_artist": "Alejandro Sanz",
+      "candidate_year": 2005,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2005,
+      "reviewed_artist_credit": "Shakira feat. Alejandro Sanz",
+      "recommended_category": "latin_spain",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/song/1374532360",
+          "note": "Track listing dated April 2005, both artists credited."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q7302081",
+      "title": "Rebelde",
+      "candidate_artist": "RBD",
+      "candidate_year": 2004,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2004,
+      "reviewed_artist_credit": "RBD",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=QZc83eJIPYM",
+          "note": "Label-provided track identifies original Rebelde album and 2004 copyright."
+        },
+        {
+          "url": "https://music.apple.com/us/album/rebelde/1529353092",
+          "note": "Album description identifies debut and title song from 2004 series."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q3495339",
+      "title": "Sólo quédate en silencio",
+      "candidate_artist": "RBD",
+      "candidate_year": 2004,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2004,
+      "reviewed_artist_credit": "RBD",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=mRvpHCgL2Hg",
+          "note": "Label-provided track identifies original Rebelde album and 2004 copyright."
+        },
+        {
+          "url": "https://music.apple.com/us/album/rebelde/1529353092",
+          "note": "Album description identifies the single on debut."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q735709",
+      "title": "Arrasando",
+      "candidate_artist": "Thalía",
+      "candidate_year": 2000,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2000,
+      "reviewed_artist_credit": "Thalía",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://music.apple.com/us/song/724342865",
+          "note": "Track and original album release year 2000."
+        }
+      ],
+      "game_eligible": false
+    },
+    {
+      "id": "wd-Q687280",
+      "title": "Amar sin ser amada",
+      "candidate_artist": "Thalía",
+      "candidate_year": 2005,
+      "review_status": "corroborated_original_year",
+      "reviewed_year": 2005,
+      "reviewed_artist_credit": "Thalía",
+      "recommended_category": "mexico",
+      "evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=A12nxwFwmdM",
+          "note": "Official artist channel confirms 2005 premiere and chart success."
+        }
+      ],
+      "game_eligible": false
+    }
+  ]
+}

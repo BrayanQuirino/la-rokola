@@ -98,5 +98,15 @@
   "schema": "track.schema.json",
   "status": "candidate_catalog",
   "selection_method": "Documented Wikidata song/single and artist citizenship/origin/country, chart membership where captured, Wikimedia sitelink count as prominence proxy, decade balancing where possible, and best-effort artist diversity. No ranking or independent popularity validation.",
-  "playback_integration": "not connected"
+  "playback_integration": "not connected",
+  "validation": {
+    "version": "0.4.0",
+    "summary": "validation/summary.json",
+    "independent_review": "validation/independent-review.json",
+    "source_audit": "validation/source-audit/",
+    "source_claims_audited": 1000,
+    "independent_review_count": 37,
+    "independent_original_year_corroborated": 29,
+    "game_ready_tracks": 0
+  }
 }
