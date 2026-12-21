@@ -1,6 +1,6 @@
 # La Rokola
 
-Mobile-first React + JavaScript music companion. Version 0.7.0 is a ten-track technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
+Mobile-first React + JavaScript music companion. Version 0.8.0 is a full-catalog technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
 
 ## Player
 
@@ -15,7 +15,11 @@ Tap Enable Flip Mode, grant motion permission if requested, then place the phone
 
 ## Pilot catalog and audio
 
-The full 1,000-candidate inventory and audit remain in `catalog/`. Only the ten existing tracks in `catalog/pilot/tracks.json` are enabled for this technical preview. The Mexico iTunes catalog is queried by stored ID for live preview URLs and cover URLs, without authentication or saving audio files. Missing previews are excluded rather than replaced with a synthetic sound. The resolver batches up to 50 IDs, limits request frequency and keeps temporary metadata in memory. The reviewed original year remains independent of the provider's date.
+All 1,000 candidates in the four catalog categories participate in a fresh randomized session (up to 100 resolved songs). The compact runtime index is generated from the source catalog and the ten reviewed pilot entries by `npm run catalog:index` (also run before dev/build). The full original catalog and audit remain unchanged.
+
+The session is filled on demand: a five-song window (current + four ahead), with each available song delivered as soon as it resolves. A new session shuffles the entire population; candidates with no matching preview are skipped, and duplicate catalog/provider recordings are excluded. Known iTunes IDs are resolved in one lookup per window, while unmapped candidates are searched individually by title and artist, including Japanese localized fields. Searches reject mismatched title/artist; validated numeric IDs are remembered locally for 30 days. Preview URLs remain temporary in memory; no audio is stored. Requests are serialized and spaced apart, with longer backoff on HTTP 429. Temporary failures pause the lookup and can be retried.
+
+Only ten years have been individually reviewed. Other entries retain their catalog candidate year, labeled "catalog match" when the provider year agrees, or "unverified" otherwise. Inclusion in the pool does not guarantee a preview in Mexico or a verified original release year. The app never substitutes synthetic audio.
 
 Previews are provided courtesy of iTunes. This technical prototype does not establish authorization for entertainment use; Apple's Search API has promotional-use restrictions. A separate authorized-source adapter and configuration remain in the repository for a future appropriately licensed release. They are not activated in this technical pilot.
 

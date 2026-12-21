@@ -1,12 +1,15 @@
 {
   "name": "la-rokola",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/prepare-pages.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "catalog:index": "node scripts/build-session-index.mjs",
+    "prebuild": "npm run catalog:index",
+    "predev": "npm run catalog:index"
   },
   "dependencies": {
     "react": "^19.0.0",
