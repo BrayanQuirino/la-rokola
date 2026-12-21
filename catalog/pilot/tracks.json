@@ -5,7 +5,7 @@
   "full_catalog": "../manifest.json",
   "source_review": "../validation/independent-review.json",
   "selection_note": "Ten individually reviewed metadata entries. Miki Matsubara was replaced by YOASOBI because the original recording could not be matched in the MX storefront searches. Provider dates never overwrite reviewed original release years.",
-  "playback_mode": "demo_until_authorized_sources_configured",
+  "playback_mode": "technical_preview_pilot",
   "tracks": [
     {
       "id": "wd-Q6463172",

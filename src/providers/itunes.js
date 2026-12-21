@@ -11,6 +11,10 @@ const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function safeUrl(raw){
   try{const u=new URL(raw);return u.protocol==='https:'&&!u.username&&!u.password?u.href:null;}catch{return null;}
 }
+function validArtwork(raw){
+  const href=safeUrl(raw);if(!href)return null;
+  return new URL(href).hostname.endsWith('.mzstatic.com')?href:null;
+}
 function validAudio(raw){
   const href=safeUrl(raw);if(!href)return null;
   const host=new URL(href).hostname;
@@ -57,7 +61,7 @@ export async function resolveItunesPreviews(tracks,{country='MX'}={}){
       for(const r of records){
         const n=Number(r.trackId),preview=validAudio(r.previewUrl),store=safeUrl(r.trackViewUrl);
         if(!batch.includes(n)||r.kind!=='song'||!preview||!store)continue;
-        byId.set(n,{provider:'itunes',provider_track_id:n,url:preview,store_url:store,title:r.trackName,artist:r.artistName,album:r.collectionName,country});
+        byId.set(n,{provider:'itunes',provider_track_id:n,url:preview,store_url:store,title:r.trackName,artist:r.artistName,album:r.collectionName,artwork_url:validArtwork(r.artworkUrl100||r.artworkUrl60),country});
       }
       for(const n of batch){
         const value=byId.get(n)||null;cache.set(country+':'+n,{value,expires:Date.now()+TTL});
