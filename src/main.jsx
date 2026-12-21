@@ -219,11 +219,11 @@ function App(){
       </button>
       {!revealed?<button className="reveal" disabled={!configured} onClick={()=>setRevealed(true)}><Eye size={20}/> Reveal song</button>:
         <section className="answer" aria-live="polite"><div className="answer-year">{track.year}</div><h1>{track.title}</h1><p>{track.artist}</p>{track.provider?.store_url&&<a href={track.provider.store_url} target="_blank" rel="noopener noreferrer">Open in Apple Music <ExternalLink size={14}/></a>}<button className="reveal primary" onClick={()=>nextRound()}>Next song <SkipForward size={19}/></button></section>}
-      <p className="note">{demo?'Original test sound only · not the selected song':'Authorized audio source · no audio files saved'}</p>{demo&&import.meta.env.DEV&&<a className="back-link" href="?preview-check=1">Check real catalog previews</a>}
+      <p className="note">{demo?'Original test sound only · not the selected song':'Authorized audio source · no audio files saved'}</p>{demo&&<a className="back-link" href="?preview-check=1">Check real catalog previews</a>}
       </>}
     </main>
   </div>;
 }
-const previewCheck=import.meta.env.DEV&&new URLSearchParams(location.search).get('preview-check')==='1';
+const previewCheck=new URLSearchParams(location.search).get('preview-check')==='1';
 createRoot(document.getElementById('root')).render(previewCheck?<PreviewCheck/>:<App/>);
 if(import.meta.env.PROD&&'serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
