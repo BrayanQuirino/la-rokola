@@ -7304,6 +7304,332 @@
       "preview_available": true,
       "checked_at": "2026-12-22T20:49:28.989177+00:00",
       "method": "track_search"
+    },
+    "wd-Q307638": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:39.097839+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2564582": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:45.483438+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1368753": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:51.999550+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1369869": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:58.516654+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2602009": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:05.131360+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1152096": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:11.399727+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3477988": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:17.913851+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1198807": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:24.479033+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1331904": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:30.882404+00:00",
+      "method": "track_search"
+    },
+    "wd-Q307173": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:37.448147+00:00",
+      "method": "track_search"
+    },
+    "wd-Q616443": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:43.962896+00:00",
+      "method": "track_search"
+    },
+    "wd-Q601149": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:50.352261+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1189831": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:50:56.811226+00:00",
+      "method": "track_search"
+    },
+    "wd-Q307503": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:00.434553+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3269209": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:06.824974+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3119340": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:13.341933+00:00",
+      "method": "track_search"
+    },
+    "wd-Q845896": {
+      "status": "matched",
+      "track_id": 1536257542,
+      "provider_title": "少女S",
+      "provider_artist": "SCANDAL",
+      "album": "少女S[通常盤] - Single",
+      "provider_release_date": "2009-06-17T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E5%B0%91%E5%A5%B3s/1536257541?i=1536257542&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:51:16.756968+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1131046": {
+      "status": "matched",
+      "track_id": 1537405915,
+      "provider_title": "君の知らない物語",
+      "provider_artist": "supercell",
+      "album": "君の知らない物語 - EP",
+      "provider_release_date": "2009-08-12T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E5%90%9B%E3%81%AE%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E7%89%A9%E8%AA%9E/1537405914?i=1537405915&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:51:20.037964+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4134265": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:26.232086+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4133808": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:32.610226+00:00",
+      "method": "track_search"
+    },
+    "wd-Q15143121": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:39.302283+00:00",
+      "method": "track_search"
+    },
+    "wd-Q14918638": {
+      "status": "matched",
+      "track_id": 701162440,
+      "provider_title": "A LIGHT THAT NEVER COMES",
+      "provider_artist": "LINKIN PARK & Steve Aoki",
+      "album": "RECHARGED",
+      "provider_release_date": "2013-09-16T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/a-light-that-never-comes/701162375?i=701162440&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:51:42.537387+00:00",
+      "method": "track_search"
+    },
+    "wd-Q17215786": {
+      "status": "matched",
+      "track_id": 883270518,
+      "provider_title": "Click",
+      "provider_artist": "ClariS",
+      "album": "Party Time",
+      "provider_release_date": "2014-01-29T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/click/883270481?i=883270518&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:51:45.658583+00:00",
+      "method": "track_search"
+    },
+    "wd-Q19363215": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:52.172144+00:00",
+      "method": "track_search"
+    },
+    "wd-Q27037419": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:51:58.571829+00:00",
+      "method": "track_search"
+    },
+    "wd-Q47537411": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:05.097065+00:00",
+      "method": "track_search"
+    },
+    "wd-Q65228380": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:11.527156+00:00",
+      "method": "track_search"
+    },
+    "wd-Q65258021": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:18.080114+00:00",
+      "method": "track_search"
+    },
+    "wd-Q60988608": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:24.510161+00:00",
+      "method": "track_search"
+    },
+    "wd-Q82480631": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:31.149597+00:00",
+      "method": "track_search"
+    },
+    "wd-Q104154074": {
+      "status": "matched",
+      "track_id": 1550086642,
+      "provider_title": "恋落ちフラグ",
+      "provider_artist": "SKE48",
+      "album": "恋落ちフラグ(Special Edition) - EP",
+      "provider_release_date": "2021-02-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E6%81%8B%E8%90%BD%E3%81%A1%E3%83%95%E3%83%A9%E3%82%B0/1550086641?i=1550086642&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:52:34.410587+00:00",
+      "method": "track_search"
+    },
+    "wd-Q108543826": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:40.795810+00:00",
+      "method": "track_search"
+    },
+    "wd-Q130476620": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:47.599720+00:00",
+      "method": "track_search"
+    },
+    "wd-Q127190910": {
+      "status": "matched",
+      "track_id": 1753851098,
+      "provider_title": "Burning",
+      "provider_artist": "Hitsujibungaku",
+      "album": "Burning - EP",
+      "provider_release_date": "2024-07-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/burning/1753851097?i=1753851098&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:52:50.606078+00:00",
+      "method": "track_search"
+    },
+    "wd-Q125577246": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:52:57.109954+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5656854": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:00.407241+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10343459": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:04.027711+00:00",
+      "method": "track_search"
+    },
+    "wd-Q585389": {
+      "status": "matched",
+      "track_id": 540606904,
+      "provider_title": "Afro Blue",
+      "provider_artist": "Mongo Santamaria",
+      "album": "Afro-Cuban Jazz - The Best Of",
+      "provider_release_date": "1958-12-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/afro-blue/540606902?i=540606904&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:07.213676+00:00",
+      "method": "track_search"
+    },
+    "wd-Q142362321": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:10.111887+00:00",
+      "method": "track_search"
+    },
+    "wd-Q21031055": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:13.898797+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2858657": {
+      "status": "matched",
+      "track_id": 445646745,
+      "provider_title": "La Novia",
+      "provider_artist": "Antonio Prieto & José Sabre Marroquín Y Su Orquesta",
+      "album": "Vintage Pop No. 207 - EP: La Novia - EP",
+      "provider_release_date": "1960-05-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-novia/445646679?i=445646745&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:16.914874+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8843099": {
+      "status": "matched",
+      "track_id": 168756231,
+      "provider_title": "Estando Contigo",
+      "provider_artist": "Conchita Bautista",
+      "album": "Conchita Bautista: Todo Lo Mejor",
+      "provider_release_date": "1992-09-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/estando-contigo/168755567?i=168756231&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:20.057209+00:00",
+      "method": "track_search"
+    },
+    "wd-Q120973082": {
+      "status": "matched",
+      "track_id": 659898595,
+      "provider_title": "Quisiera Ser",
+      "provider_artist": "Dúo Dinámico",
+      "album": "Los No. 1 del Pop Español 1961, Pt. 1",
+      "provider_release_date": "1961-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/quisiera-ser/659898207?i=659898595&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:23.386205+00:00",
+      "method": "track_search"
+    },
+    "wd-Q12264871": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:26.359132+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5037582": {
+      "status": "matched",
+      "track_id": 956158171,
+      "provider_title": "Caracola (Remastered)",
+      "provider_artist": "Los TNT",
+      "album": "Que tiempo tan feliz (Remastered)",
+      "provider_release_date": "2014-12-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/caracola-remastered/956158163?i=956158171&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:29.616101+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4795968": {
+      "status": "matched",
+      "track_id": 570092123,
+      "provider_title": "Arriba en la Cordillera",
+      "provider_artist": "Patricio Manns",
+      "album": "La Nueva Canción Chilena, Vol. 1",
+      "provider_release_date": "1995-03-29T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/arriba-en-la-cordillera/570092058?i=570092123&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:33.136100+00:00",
+      "method": "track_search"
+    },
+    "wd-Q537128": {
+      "status": "matched",
+      "track_id": 255264343,
+      "provider_title": "Black Is Black",
+      "provider_artist": "Los Bravos",
+      "album": "Los Bravos",
+      "provider_release_date": "1966-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/black-is-black/255263774?i=255264343&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:36.313332+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -7476,14 +7802,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 402,
-  "updated_at": "2026-12-22T20:49:28.991582+00:00",
+  "total_requests": 477,
+  "updated_at": "2026-12-22T20:53:36.315543+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 564,
+    "mapped_with_preview": 577,
     "no_preview": 0,
-    "no_exact_match": 107,
-    "pending": 329,
-    "requests": 402
+    "no_exact_match": 141,
+    "pending": 282,
+    "requests": 477
   }
 }
