@@ -5834,6 +5834,619 @@
       "preview_available": true,
       "checked_at": "2026-12-22T20:37:09.515580+00:00",
       "method": "track_search"
+    },
+    "wd-Q65161851": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:15.283612+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6094142": {
+      "status": "matched",
+      "track_id": 322266184,
+      "provider_title": "Que No Quede Huella",
+      "provider_artist": "Bronco",
+      "album": "A Todo Galope",
+      "provider_release_date": "1989-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/que-no-quede-huella/322266102?i=322266184&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:18.608928+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6826970": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:21.941977+00:00",
+      "method": "track_search"
+    },
+    "wd-Q104434307": {
+      "status": "matched",
+      "track_id": 1001699907,
+      "provider_title": "Kumbala (Remasterizado)",
+      "provider_artist": "Maldita Vecindad y Los Hijos del Quinto Patio",
+      "album": "A 30 Años",
+      "provider_release_date": "1991-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/kumbala-remasterizado/1001699885?i=1001699907&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:25.151144+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5173846": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:28.376243+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10327083": {
+      "status": "matched",
+      "track_id": 1443529528,
+      "provider_title": "María Mercedes",
+      "provider_artist": "Thalía",
+      "album": "La Más Completa Colección: Thalia, Vol. 2",
+      "provider_release_date": "1992-10-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mar%C3%ADa-mercedes/1443528723?i=1443529528&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:31.432314+00:00",
+      "method": "track_search"
+    },
+    "wd-Q134495695": {
+      "status": "matched",
+      "track_id": 205385137,
+      "provider_title": "Aquí No es Así",
+      "provider_artist": "Caifanes",
+      "album": "El Nervio del Volcán",
+      "provider_release_date": "1994-06-28T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/aqu%C3%AD-no-es-as%C3%AD/205385037?i=205385137&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:34.775166+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6799160": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:38.028868+00:00",
+      "method": "track_search"
+    },
+    "wd-Q20196766": {
+      "status": "matched",
+      "track_id": 818780002,
+      "provider_title": "Recuerda",
+      "provider_artist": "Juan Záizar",
+      "album": "Los Originales: Juan Záizar",
+      "provider_release_date": "2014-02-11T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/recuerda/818779964?i=818780002&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:41.386389+00:00",
+      "method": "track_search"
+    },
+    "wd-Q28258596": {
+      "status": "matched",
+      "track_id": 423220726,
+      "provider_title": "Alla En El Rancho Grande",
+      "provider_artist": "Tito Guizar",
+      "album": "Rancheras Originales",
+      "provider_release_date": "1995-02-15T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/alla-en-el-rancho-grande/423220724?i=423220726&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:44.767108+00:00",
+      "method": "track_search"
+    },
+    "wd-Q12721675": {
+      "status": "matched",
+      "track_id": 713927021,
+      "provider_title": "Besame en la Boca",
+      "provider_artist": "Paulina Rubio",
+      "album": "El Tiempo Es Oro",
+      "provider_release_date": "1992-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/besame-en-la-boca/713926883?i=713927021&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:47.871809+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7506495": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:51.329223+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1243734": {
+      "status": "matched",
+      "track_id": 724556061,
+      "provider_title": "Quiero Hacerte el Amor",
+      "provider_artist": "Thalia",
+      "album": "En Éxtasis",
+      "provider_release_date": "1995-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/quiero-hacerte-el-amor/724555311?i=724556061&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:37:54.292924+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5837849": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:37:57.459468+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5265022": {
+      "status": "matched",
+      "track_id": 713670111,
+      "provider_title": "¿Después de Ti Qué?",
+      "provider_artist": "Pandora",
+      "album": "Pandora: La Historia - Audio de Colección",
+      "provider_release_date": "1997-10-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/despu%C3%A9s-de-ti-qu%C3%A9/713669911?i=713670111&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:01.055468+00:00",
+      "method": "track_search"
+    },
+    "wd-Q130365986": {
+      "status": "matched",
+      "track_id": 397724883,
+      "provider_title": "La Muerte Chiquita",
+      "provider_artist": "Café Tacvba",
+      "album": "Tiempo Transcurrido",
+      "provider_release_date": "2001-08-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-muerte-chiquita/397724876?i=397724883&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:04.091518+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7690978": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:07.478174+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3655170": {
+      "status": "matched",
+      "track_id": 1444378388,
+      "provider_title": "Candela",
+      "provider_artist": "Noelia",
+      "album": "La Más Completa Colección",
+      "provider_release_date": "1999-02-16T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/candela/1444378385?i=1444378388&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:10.818220+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5976874": {
+      "status": "matched",
+      "track_id": 1611023016,
+      "provider_title": "I Don't Care",
+      "provider_artist": "Angela Via",
+      "album": "I Don't Care - EP",
+      "provider_release_date": "2000-03-11T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/i-dont-care/1611022863?i=1611023016&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:14.053332+00:00",
+      "method": "track_search"
+    },
+    "wd-Q655735": {
+      "status": "matched",
+      "track_id": 1445665876,
+      "provider_title": "Baila Morena",
+      "provider_artist": "Zucchero & Maná",
+      "album": "ZU & Co.",
+      "provider_release_date": "2001-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/baila-morena/1445665286?i=1445665876&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:17.238971+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7941265": {
+      "status": "matched",
+      "track_id": 254821183,
+      "provider_title": "Volvere a Amar",
+      "provider_artist": "Alejandra Guzmán",
+      "album": "Soy",
+      "provider_release_date": "2001-10-23T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/volvere-a-amar/254820981?i=254821183&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:20.363232+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2494139": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:23.761677+00:00",
+      "method": "track_search"
+    },
+    "wd-Q606170": {
+      "status": "matched",
+      "track_id": 1104700944,
+      "provider_title": "Midnight",
+      "provider_artist": "ELAN",
+      "album": "Street Child",
+      "provider_release_date": "2003-05-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/midnight/1104700928?i=1104700944&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:27.549885+00:00",
+      "method": "track_search"
+    },
+    "wd-Q140136493": {
+      "status": "matched",
+      "track_id": 159699168,
+      "provider_title": "La Niña Futbolista",
+      "provider_artist": "Los Patita de Perro",
+      "album": "Las Primeras Canciones",
+      "provider_release_date": "2005-10-20T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-ni%C3%B1a-futbolista/159698978?i=159699168&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:30.092895+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6557070": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:33.539251+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5814868": {
+      "status": "matched",
+      "track_id": 724394889,
+      "provider_title": "Duele el Amor",
+      "provider_artist": "Aleks Syntek",
+      "album": "Mundo Lite",
+      "provider_release_date": "2004-02-01T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/duele-el-amor/724394823?i=724394889&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:38:36.980001+00:00",
+      "method": "track_search"
+    },
+    "wd-Q9050364": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:39.809545+00:00",
+      "method": "track_search"
+    },
+    "wd-Q9291376": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:43.241835+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8076792": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:46.638182+00:00",
+      "method": "track_search"
+    },
+    "wd-Q16529573": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:49.869605+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7068611": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:53.202644+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1169809": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:56.310637+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5282097": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:38:59.412111+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11695061": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:02.628680+00:00",
+      "method": "track_search"
+    },
+    "wd-Q44256583": {
+      "status": "matched",
+      "track_id": 1713953079,
+      "provider_title": "Mi Credo",
+      "provider_artist": "Pepe Aguilar & Tiziano Ferro",
+      "album": "Enamorado",
+      "provider_release_date": "2006-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mi-credo/1713952185?i=1713953079&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:05.939209+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5679959": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:09.313608+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2465264": {
+      "status": "matched",
+      "track_id": 256343169,
+      "provider_title": "Amor Gitano",
+      "provider_artist": "Beyoncé & Alejandro Fernández",
+      "album": "Viento a Favor",
+      "provider_release_date": "2007-02-12T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/amor-gitano/256341366?i=256343169&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:12.449850+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2370697": {
+      "status": "matched",
+      "track_id": 714342962,
+      "provider_title": "Es de Verdad",
+      "provider_artist": "Belinda",
+      "album": "Utopia 2",
+      "provider_release_date": "2007-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/es-de-verdad/714342398?i=714342962&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:15.855635+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6131293": {
+      "status": "matched",
+      "track_id": 1443934468,
+      "provider_title": "Sognare",
+      "provider_artist": "División Minúscula",
+      "album": "Defecto Perfecto",
+      "provider_release_date": "2006-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sognare/1443934167?i=1443934468&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:19.179712+00:00",
+      "method": "track_search"
+    },
+    "wd-Q134576580": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:22.381235+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10330083": {
+      "status": "matched",
+      "track_id": 1520092872,
+      "provider_title": "Millón de Años",
+      "provider_artist": "Diego Boneta",
+      "album": "Índigo",
+      "provider_release_date": "2007-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mill%C3%B3n-de-a%C3%B1os/1520092022?i=1520092872&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:25.195965+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3721082": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:28.630847+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4783014": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:31.988396+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5916801": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:35.010757+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5277211": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:38.534469+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6802959": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:41.772800+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7666244": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:44.900355+00:00",
+      "method": "track_search"
+    },
+    "wd-Q106311049": {
+      "status": "matched",
+      "track_id": 316834160,
+      "provider_title": "A Quién tú decidiste amar",
+      "provider_artist": "Sandoval",
+      "album": "A quien tú decidiste amar - Single",
+      "provider_release_date": "2009-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/a-qui%C3%A9n-t%C3%BA-decidiste-amar/316833860?i=316834160&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:48.018377+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6985398": {
+      "status": "matched",
+      "track_id": 321179189,
+      "provider_title": "Necesito de Ti",
+      "provider_artist": "Vicente Fernández",
+      "album": "Necesito de Ti",
+      "provider_release_date": "2009-07-07T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/necesito-de-ti/321179101?i=321179189&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:51.395236+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7271830": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:39:54.667067+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4754515": {
+      "status": "matched",
+      "track_id": 1443525372,
+      "provider_title": "Ando Bien Pedo",
+      "provider_artist": "Banda Los Recoditos",
+      "album": "Lo Mejor De...",
+      "provider_release_date": "2009-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ando-bien-pedo/1443524996?i=1443525372&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:39:57.817970+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2735469": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:01.337289+00:00",
+      "method": "track_search"
+    },
+    "wd-Q94440677": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:04.413251+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10996130": {
+      "status": "matched",
+      "track_id": 1443460212,
+      "provider_title": "Ingenua",
+      "provider_artist": "Dulce María",
+      "album": "Extranjera - Primera Parte",
+      "provider_release_date": "2010-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ingenua/1443460071?i=1443460212&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:07.577922+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3234751": {
+      "status": "matched",
+      "track_id": 470528930,
+      "provider_title": "Palomo del Comalito",
+      "provider_artist": "Lila Downs",
+      "album": "Pecados y Milagros",
+      "provider_release_date": "2011-10-11T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/palomo-del-comalito/470528818?i=470528930&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:10.795856+00:00",
+      "method": "track_search"
+    },
+    "wd-Q9057244": {
+      "status": "matched",
+      "track_id": 470528938,
+      "provider_title": "Pecadora",
+      "provider_artist": "Lila Downs & Illya Kuryaki & The Valderramas",
+      "album": "Pecados y Milagros",
+      "provider_release_date": "2011-10-18T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/pecadora/470528818?i=470528938&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:14.000687+00:00",
+      "method": "track_search"
+    },
+    "wd-Q16658535": {
+      "status": "matched",
+      "track_id": 1440763270,
+      "provider_title": "La Jaula de Oro (feat. Juanes)",
+      "provider_artist": "Los Tigres del Norte",
+      "album": "Tr3s Presents MTV Unplugged: Los Tigres del Norte and Friends (Deluxe Edition)",
+      "provider_release_date": "2011-05-24T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-jaula-de-oro-feat-juanes/1440762955?i=1440763270&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:17.447728+00:00",
+      "method": "track_search"
+    },
+    "wd-Q114457619": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:20.994521+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7379055": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:23.682510+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7690735": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:26.989836+00:00",
+      "method": "track_search"
+    },
+    "wd-Q18471949": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:30.284576+00:00",
+      "method": "track_search"
+    },
+    "wd-Q18205763": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:33.772932+00:00",
+      "method": "track_search"
+    },
+    "wd-Q19605640": {
+      "status": "matched",
+      "track_id": 1878667657,
+      "provider_title": "De Mil Amores",
+      "provider_artist": "Marco Antonio Solís",
+      "album": "Gracias por Estar Aquí",
+      "provider_release_date": "2013-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/de-mil-amores/1878667650?i=1878667657&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:36.964723+00:00",
+      "method": "track_search"
+    },
+    "wd-Q18351021": {
+      "status": "matched",
+      "track_id": 1006180530,
+      "provider_title": "Alexander",
+      "provider_artist": "Rey Pila",
+      "album": "The Future Sugar",
+      "provider_release_date": "2013-10-17T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/alexander/1006180228?i=1006180530&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:40.161816+00:00",
+      "method": "track_search"
+    },
+    "wd-Q50015344": {
+      "status": "matched",
+      "track_id": 1206188751,
+      "provider_title": "Mi Tierra (feat. Panteón Rococó)",
+      "provider_artist": "Ritmo Peligroso",
+      "album": "Mi Tierra (feat. Panteón Rococó) - Single",
+      "provider_release_date": "2017-02-17T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mi-tierra-feat-pante%C3%B3n-rococ%C3%B3/1206188429?i=1206188751&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:43.303373+00:00",
+      "method": "track_search"
+    },
+    "wd-Q15726957": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:46.551710+00:00",
+      "method": "track_search"
+    },
+    "wd-Q18701561": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:49.719003+00:00",
+      "method": "track_search"
+    },
+    "wd-Q30899559": {
+      "status": "matched",
+      "track_id": 917007795,
+      "provider_title": "Viernes de Webeo",
+      "provider_artist": "Panteón Rococó",
+      "album": "Viernes de Webeo - Single",
+      "provider_release_date": "2014-09-19T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/viernes-de-webeo/917007702?i=917007795&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:53.126136+00:00",
+      "method": "track_search"
+    },
+    "wd-Q130366722": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:40:56.181900+00:00",
+      "method": "track_search"
+    },
+    "wd-Q98400498": {
+      "status": "matched",
+      "track_id": 1374026861,
+      "provider_title": "Oye Mujer",
+      "provider_artist": "Raymix",
+      "album": "Oye Mujer (Deluxe Edition)",
+      "provider_release_date": "2016-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/oye-mujer/1374026687?i=1374026861&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:40:59.653504+00:00",
+      "method": "track_search"
+    },
+    "wd-Q20014679": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:02.791409+00:00",
+      "method": "track_search"
+    },
+    "wd-Q30897782": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:06.209195+00:00",
+      "method": "track_search"
+    },
+    "wd-Q54869116": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:09.167557+00:00",
+      "method": "track_search"
+    },
+    "wd-Q44507409": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:12.957243+00:00",
+      "method": "track_search"
+    },
+    "wd-Q48967623": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:15.958358+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -6006,14 +6619,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 178,
-  "updated_at": "2026-12-22T20:37:09.517539+00:00",
+  "total_requests": 253,
+  "updated_at": "2026-12-22T20:41:15.960292+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 484,
+    "mapped_with_preview": 518,
     "no_preview": 0,
-    "no_exact_match": 5,
-    "pending": 511,
-    "requests": 178
+    "no_exact_match": 46,
+    "pending": 436,
+    "requests": 253
   }
 }
