@@ -6898,6 +6898,412 @@
       "preview_available": true,
       "checked_at": "2026-12-22T20:45:22.453710+00:00",
       "method": "track_search"
+    },
+    "wd-Q5363605": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:31.574037+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11582998": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:38.258143+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11578850": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:44.692774+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3840593": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:51.094151+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11313546": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:57.850668+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2941565": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:04.294916+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11296199": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:10.861340+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11386520": {
+      "status": "matched",
+      "track_id": 1615982007,
+      "provider_title": "俺ら東京さ行ぐだ",
+      "provider_artist": "吉幾三",
+      "album": "リクエストスーパーベスト",
+      "provider_release_date": "1984-11-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E4%BF%BA%E3%82%89%E6%9D%B1%E4%BA%AC%E3%81%95%E8%A1%8C%E3%81%90%E3%81%A0/1615981997?i=1615982007&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:14.105099+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3607047": {
+      "status": "matched",
+      "track_id": 1635266196,
+      "provider_title": "Ai Oboeteimasuka",
+      "provider_artist": "Mari Iijima",
+      "album": "Ai Oboeteimasuka - EP",
+      "provider_release_date": "1984-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ai-oboeteimasuka/1635266195?i=1635266196&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:17.283771+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1146876": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:23.930178+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3468456": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:30.042585+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11327344": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:36.536235+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1093378": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:46:43.049677+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3565157": {
+      "status": "matched",
+      "track_id": 1454616959,
+      "provider_title": "悲しみよこんにちは",
+      "provider_artist": "Yuki Saito",
+      "album": "悲しみよこんにちは - Single",
+      "provider_release_date": "1988-04-29T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E6%82%B2%E3%81%97%E3%81%BF%E3%82%88%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF/1454616958?i=1454616959&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:46.475402+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2343755": {
+      "status": "matched",
+      "track_id": 200399560,
+      "provider_title": "リンダ リンダ",
+      "provider_artist": "THE BLUE HEARTS",
+      "album": "リンダリンダ - Single",
+      "provider_release_date": "1987-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E3%83%AA%E3%83%B3%E3%83%80-%E3%83%AA%E3%83%B3%E3%83%80/200399522?i=200399560&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:49.754764+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11659574": {
+      "status": "matched",
+      "track_id": 1443085261,
+      "provider_title": "Nanpasen",
+      "provider_artist": "Tokiko Kato",
+      "album": "Last Dance Party",
+      "provider_release_date": "1984-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/nanpasen/1443085250?i=1443085261&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:53.068853+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10885711": {
+      "status": "matched",
+      "track_id": 1460545259,
+      "provider_title": "君をのせて",
+      "provider_artist": "井上あずみ & N響団友オーケストラ",
+      "album": "オーケストラで聴くジブリ音楽",
+      "provider_release_date": "2019-05-15T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E5%90%9B%E3%82%92%E3%81%AE%E3%81%9B%E3%81%A6/1460544917?i=1460545259&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:46:56.482774+00:00",
+      "method": "track_search"
+    },
+    "wd-Q933944": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:02.805041+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3522891": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:09.061218+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11241817": {
+      "status": "matched",
+      "track_id": 673108830,
+      "provider_title": "Return to Myself",
+      "provider_artist": "Cyntia",
+      "album": "Return to Myself - EP",
+      "provider_release_date": "2013-07-31T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/return-to-myself/673108788?i=673108830&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:12.449068+00:00",
+      "method": "track_search"
+    },
+    "wd-Q906151": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:19.259796+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2716897": {
+      "status": "matched",
+      "track_id": 435413360,
+      "provider_title": "Cha-La Head-Cha-La",
+      "provider_artist": "Hironobu Kageyama",
+      "album": "Hironobu Kageyama Power Live '98",
+      "provider_release_date": "1998-11-18T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/cha-la-head-cha-la/435413270?i=435413360&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:22.558617+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10852577": {
+      "status": "matched",
+      "track_id": 1541673406,
+      "provider_title": "Single Again",
+      "provider_artist": "Mariya Takeuchi",
+      "album": "Expressions (MOON Version)",
+      "provider_release_date": "1994-07-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/single-again/1541673202?i=1541673406&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:25.620295+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4204437": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:32.170407+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2714014": {
+      "status": "matched",
+      "track_id": 427934012,
+      "provider_title": "淋しい熱帯魚",
+      "provider_artist": "Wink",
+      "album": "Wink MEMORIES 1988-1996",
+      "provider_release_date": "1989-07-05T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E6%B7%8B%E3%81%97%E3%81%84%E7%86%B1%E5%B8%AF%E9%AD%9A/427933953?i=427934012&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:35.550465+00:00",
+      "method": "track_search"
+    },
+    "wd-Q629806": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:42.021957+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7429043": {
+      "status": "matched",
+      "track_id": 298820174,
+      "provider_title": "SAY YES",
+      "provider_artist": "CHAGE and ASKA",
+      "album": "VERY BEST ROLL OVER 20TH",
+      "provider_release_date": "1991-07-24T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/say-yes/298820060?i=298820174&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:45.168055+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2949592": {
+      "status": "matched",
+      "track_id": 595908521,
+      "provider_title": "この街",
+      "provider_artist": "℃-ute",
+      "album": "この街 - Single",
+      "provider_release_date": "2013-02-06T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E3%81%93%E3%81%AE%E8%A1%97/595908469?i=595908521&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:47:48.310974+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3862775": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:47:54.810813+00:00",
+      "method": "track_search"
+    },
+    "wd-Q378523": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:01.771521+00:00",
+      "method": "track_search"
+    },
+    "wd-Q634825": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:07.915664+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10852104": {
+      "status": "matched",
+      "track_id": 416688948,
+      "provider_title": "PRIDE",
+      "provider_artist": "Miki Imai",
+      "album": "Imai Miki Tour 2000 In Club Hemingway",
+      "provider_release_date": "2001-02-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/pride/416688897?i=416688948&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:11.196815+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3273515": {
+      "status": "matched",
+      "track_id": 75050310,
+      "provider_title": "For the Moment",
+      "provider_artist": "Every Little Thing",
+      "album": "Time to Destination",
+      "provider_release_date": "1997-06-04T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/for-the-moment/75052116?i=75050310&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:14.622784+00:00",
+      "method": "track_search"
+    },
+    "wd-Q836893": {
+      "status": "matched",
+      "track_id": 910758644,
+      "provider_title": "GBI (GERMAN BOLD ITALIC)",
+      "provider_artist": "TOWA TEI, Kylie Minogue & Haruomi Hosono",
+      "album": "SOUND MUSEUM",
+      "provider_release_date": "1998-05-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/gbi-german-bold-italic/910758613?i=910758644&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:17.300892+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8245715": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:23.878767+00:00",
+      "method": "track_search"
+    },
+    "wd-Q987128": {
+      "status": "matched",
+      "track_id": 1385292219,
+      "provider_title": "One More Time, One More Chance",
+      "provider_artist": "Masayoshi Yamazaki",
+      "album": "Yamazaki x Eiga",
+      "provider_release_date": "1997-01-22T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/one-more-time-one-more-chance/1385292151?i=1385292219&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:27.453348+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11632163": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:33.890834+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2935746": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:40.672112+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1952783": {
+      "status": "matched",
+      "track_id": 1537236261,
+      "provider_title": "1/3の純情な感情",
+      "provider_artist": "SIAM SHADE",
+      "album": "SIAM SHADE XI COMPLETE BEST 〜HEART OF ROCK〜",
+      "provider_release_date": "2002-03-06T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/1-3%E3%81%AE%E7%B4%94%E6%83%85%E3%81%AA%E6%84%9F%E6%83%85/1537236256?i=1537236261&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:43.485303+00:00",
+      "method": "track_search"
+    },
+    "wd-Q933744": {
+      "status": "matched",
+      "track_id": 75158624,
+      "provider_title": "For My Dear...",
+      "provider_artist": "Ayumi Hamasaki",
+      "album": "A Song for XX",
+      "provider_release_date": "1998-10-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/for-my-dear/75161889?i=75158624&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:46.816892+00:00",
+      "method": "track_search"
+    },
+    "wd-Q728690": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:48:53.315625+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1317473": {
+      "status": "matched",
+      "track_id": 266326824,
+      "provider_title": "Morning Coffee",
+      "provider_artist": "Morning musume。",
+      "album": "Morningmusume。All Singles Complete - 10th Anniversary",
+      "provider_release_date": "1998-01-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/morning-coffee/266326821?i=266326824&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:56.571782+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8014354": {
+      "status": "matched",
+      "track_id": 1553768880,
+      "provider_title": "Truth: A Great Detective of Love",
+      "provider_artist": "Two-Mix",
+      "album": "7th Anniversary Best (International Version)",
+      "provider_release_date": "1999-11-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/truth-a-great-detective-of-love/1553768861?i=1553768880&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:48:59.608189+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2928980": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:06.224406+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2526668": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:12.626804+00:00",
+      "method": "track_search"
+    },
+    "wd-Q910700": {
+      "status": "matched",
+      "track_id": 719990546,
+      "provider_title": "Mysterious Eyes",
+      "provider_artist": "GARNET CROW",
+      "album": "REQUEST BEST",
+      "provider_release_date": "2000-03-29T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mysterious-eyes/719990148?i=719990546&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:49:16.121243+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4919149": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:49:22.394983+00:00",
+      "method": "track_search"
+    },
+    "wd-Q944447": {
+      "status": "matched",
+      "track_id": 1165441379,
+      "provider_title": "Yuki No Hana",
+      "provider_artist": "Mika Nakashima",
+      "album": "Songbook Amanojaku",
+      "provider_release_date": "2003-10-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/yuki-no-hana/1165440939?i=1165441379&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:49:26.045361+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3274454": {
+      "status": "matched",
+      "track_id": 1536363700,
+      "provider_title": "リライト",
+      "provider_artist": "Asian Kung-Fu Generation",
+      "album": "リライト - Single",
+      "provider_release_date": "2004-08-04T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E3%83%AA%E3%83%A9%E3%82%A4%E3%83%88/1536363699?i=1536363700&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:49:28.989177+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -7070,14 +7476,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 327,
-  "updated_at": "2026-12-22T20:45:22.455889+00:00",
+  "total_requests": 402,
+  "updated_at": "2026-12-22T20:49:28.991582+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 541,
+    "mapped_with_preview": 564,
     "no_preview": 0,
-    "no_exact_match": 81,
-    "pending": 378,
-    "requests": 327
+    "no_exact_match": 107,
+    "pending": 329,
+    "requests": 402
   }
 }
