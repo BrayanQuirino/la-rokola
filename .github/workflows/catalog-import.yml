@@ -1,0 +1,65 @@
+name: One-time iTunes MX catalog import
+on:
+  push:
+    branches: [develop]
+    paths:
+      - '.github/workflows/catalog-import.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rokola-itunes-mx-import
+  cancel-in-progress: false
+
+jobs:
+  import-catalog:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - name: Resolve remaining catalog IDs and publish checkpoints
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          stalled=0
+          progress() {
+            python3 -c 'import json; s=json.load(open("catalog/itunes-mx-mapping.json"));print(s["summary"]["pending"],len(s["artist_queries_completed"]))'
+          }
+          while true; do
+            read -r before artists_before < <(progress)
+            if [ "$before" -eq 0 ]; then break; fi
+
+            python3 -u scripts/map-itunes.py --seconds 240 | tee /tmp/rokola-import.log
+            read -r after artists_after < <(progress)
+
+            if ! git diff --quiet -- catalog/itunes-mx-mapping.json; then
+              git add catalog/itunes-mx-mapping.json
+              git commit -m "Catalog import checkpoint: $after candidates pending"
+              git push origin HEAD:develop
+            fi
+            if [ "$after" -eq 0 ]; then break; fi
+
+            if [ "$after" -lt "$before" ] || [ "$artists_after" -gt "$artists_before" ]; then
+              stalled=0
+            else
+              stalled=$((stalled + 1))
+            fi
+            if [ "$stalled" -ge 3 ]; then
+              echo "::error::Three blocks without resolving new candidates; checkpoint preserved."
+              exit 1
+            fi
+            # The importer stops on HTTP/network failures. Respect provider backoff.
+            if grep -qE 'API HTTP|API failure' /tmp/rokola-import.log; then
+              sleep 65
+            else
+              sleep 4
+            fi
+          done
+          python3 -c 'import json; print(json.dumps(json.load(open("catalog/itunes-mx-mapping.json"))["summary"],indent=2))' | tee -a "$GITHUB_STEP_SUMMARY"
