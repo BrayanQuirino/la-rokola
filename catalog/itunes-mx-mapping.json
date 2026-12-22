@@ -6447,6 +6447,457 @@
       "status": "no_match",
       "checked_at": "2026-12-22T20:41:15.958358+00:00",
       "method": "track_search"
+    },
+    "wd-Q56515690": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:21.632236+00:00",
+      "method": "track_search"
+    },
+    "wd-Q98277796": {
+      "status": "matched",
+      "track_id": 1438582843,
+      "provider_title": "Mi Persona Preferida",
+      "provider_artist": "El Bebeto",
+      "album": "Mi Persona Preferida - Single",
+      "provider_release_date": "2018-10-19T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mi-persona-preferida/1438582842?i=1438582843&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:25.104836+00:00",
+      "method": "track_search"
+    },
+    "wd-Q117985118": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:28.137453+00:00",
+      "method": "track_search"
+    },
+    "wd-Q96413469": {
+      "status": "matched",
+      "track_id": 1465183321,
+      "provider_title": "Vamos",
+      "provider_artist": "Jorge Blanco",
+      "album": "Vamos - Single",
+      "provider_release_date": "2019-05-30T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/vamos/1465183163?i=1465183321&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:31.542896+00:00",
+      "method": "track_search"
+    },
+    "wd-Q118024942": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:34.767700+00:00",
+      "method": "track_search"
+    },
+    "wd-Q98077174": {
+      "status": "matched",
+      "track_id": 1482215708,
+      "provider_title": "Sólo Me Faltabas Tú",
+      "provider_artist": "Lucero & Banda Los Recoditos",
+      "album": "Sólo Me Faltabas Tú",
+      "provider_release_date": "2019-11-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/s%C3%B3lo-me-faltabas-t%C3%BA/1482215697?i=1482215708&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:40.452172+00:00",
+      "method": "track_search"
+    },
+    "wd-Q97004070": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:41:47.356295+00:00",
+      "method": "track_search"
+    },
+    "wd-Q97052666": {
+      "status": "matched",
+      "track_id": 1504780633,
+      "provider_title": "No Rompo Tus Fotos",
+      "provider_artist": "Juan Solo",
+      "album": "No Rompo Tus Fotos - Single",
+      "provider_release_date": "2020-04-09T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/no-rompo-tus-fotos/1504780436?i=1504780633&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:47.599711+00:00",
+      "method": "track_search"
+    },
+    "wd-Q105552814": {
+      "status": "matched",
+      "track_id": 1538877502,
+      "provider_title": "Dime Cómo Quieres",
+      "provider_artist": "Christian Nodal & Ángela Aguilar",
+      "album": "AYAYAY! (Súper Deluxe)",
+      "provider_release_date": "2020-11-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dime-c%C3%B3mo-quieres/1538877267?i=1538877502&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:50.991201+00:00",
+      "method": "track_search"
+    },
+    "wd-Q113574687": {
+      "status": "matched",
+      "track_id": 1575025169,
+      "provider_title": "París",
+      "provider_artist": "Ingratax",
+      "album": "París - Single",
+      "provider_release_date": "2021-07-08T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/pari-s/1575025167?i=1575025169&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:54.041314+00:00",
+      "method": "track_search"
+    },
+    "wd-Q106745221": {
+      "status": "matched",
+      "track_id": 1544587999,
+      "provider_title": "Tus Besos",
+      "provider_artist": "Karol Sevilla",
+      "album": "Tus Besos - Single",
+      "provider_release_date": "2021-01-08T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/tus-besos/1544587998?i=1544587999&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:41:57.339657+00:00",
+      "method": "track_search"
+    },
+    "wd-Q107301118": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:00.771884+00:00",
+      "method": "track_search"
+    },
+    "wd-Q117834537": {
+      "status": "matched",
+      "track_id": 1852903734,
+      "provider_title": "La Bebe",
+      "provider_artist": "Yng Lvcas",
+      "album": "LPM",
+      "provider_release_date": "2021-12-24T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-bebe/1852903406?i=1852903734&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:42:03.996120+00:00",
+      "method": "track_search"
+    },
+    "wd-Q118119928": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:07.311043+00:00",
+      "method": "track_search"
+    },
+    "wd-Q119996729": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:10.557921+00:00",
+      "method": "track_search"
+    },
+    "wd-Q123353290": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:13.752506+00:00",
+      "method": "track_search"
+    },
+    "wd-Q125851379": {
+      "status": "matched",
+      "track_id": 1685095789,
+      "provider_title": "Y Ahora",
+      "provider_artist": "Grupo Firme & 6ix9ine",
+      "album": "Y Ahora - Single",
+      "provider_release_date": "2018-02-23T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/y-ahora/1685095514?i=1685095789&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:42:16.992118+00:00",
+      "method": "track_search"
+    },
+    "wd-Q120885780": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:20.324078+00:00",
+      "method": "track_search"
+    },
+    "wd-Q122814178": {
+      "status": "matched",
+      "track_id": 1699904190,
+      "provider_title": "El Amor de Mi Vida",
+      "provider_artist": "Los Ángeles Azules & Maria Becerra",
+      "album": "El Amor de Mi Vida - Single",
+      "provider_release_date": "2023-08-18T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/el-amor-de-mi-vida/1699904186?i=1699904190&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:42:23.539374+00:00",
+      "method": "track_search"
+    },
+    "wd-Q126091851": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:26.820291+00:00",
+      "method": "track_search"
+    },
+    "wd-Q117978252": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:30.058723+00:00",
+      "method": "track_search"
+    },
+    "wd-Q123018576": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:33.339435+00:00",
+      "method": "track_search"
+    },
+    "wd-Q123972345": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:36.394482+00:00",
+      "method": "track_search"
+    },
+    "wd-Q119691296": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:41.014896+00:00",
+      "method": "track_search"
+    },
+    "wd-Q119962174": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:44.975462+00:00",
+      "method": "track_search"
+    },
+    "wd-Q120634324": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:46.932534+00:00",
+      "method": "track_search"
+    },
+    "wd-Q123417214": {
+      "status": "matched",
+      "track_id": 1703645456,
+      "provider_title": "Chupón",
+      "provider_artist": "El Gudi, Yeri Mua, Jey F, Alan Dazmel & Oviña",
+      "album": "Chupón - Single",
+      "provider_release_date": "2023-08-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/chup%C3%B3n/1703645446?i=1703645456&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:42:49.415635+00:00",
+      "method": "track_search"
+    },
+    "wd-Q125908685": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:52.733124+00:00",
+      "method": "track_search"
+    },
+    "wd-Q133866376": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:55.883644+00:00",
+      "method": "track_search"
+    },
+    "wd-Q125421726": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:42:59.276604+00:00",
+      "method": "track_search"
+    },
+    "wd-Q134342706": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:02.353086+00:00",
+      "method": "track_search"
+    },
+    "wd-Q166386": {
+      "status": "matched",
+      "track_id": 1695078209,
+      "provider_title": "恋のバカンス",
+      "provider_artist": "Akira Fuse & ザ・ピーナッツ",
+      "album": "55th ANNIVERSARY SPECIAL ALBUM",
+      "provider_release_date": "2021-03-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E6%81%8B%E3%81%AE%E3%83%90%E3%82%AB%E3%83%B3%E3%82%B9/1695078204?i=1695078209&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:43:06.211708+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1137292": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:12.195225+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4739163": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:18.591725+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4043640": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:25.357684+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11356808": {
+      "status": "matched",
+      "track_id": 1432343583,
+      "provider_title": "三百六十五歩のマーチ",
+      "provider_artist": "水前寺清子",
+      "album": "水前寺清子全曲集 ~熊本城・三百六十五歩のマーチ~",
+      "provider_release_date": "2018-09-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E4%B8%89%E7%99%BE%E5%85%AD%E5%8D%81%E4%BA%94%E6%AD%A9%E3%81%AE%E3%83%9E%E3%83%BC%E3%83%81/1432343581?i=1432343583&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:43:28.602792+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11491901": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:34.818311+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5365844": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:43.245496+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11563099": {
+      "status": "matched",
+      "track_id": 793557278,
+      "provider_title": "Minato Machi Blues",
+      "provider_artist": "Shinichi Mori",
+      "album": "Shinichi Mori Best Album -Fujisan-",
+      "provider_release_date": "1969-04-15T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/minato-machi-blues/793557275?i=793557278&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:43:44.866721+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6148516": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:51.113966+00:00",
+      "method": "track_search"
+    },
+    "wd-Q860316": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:43:57.622145+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11566511": {
+      "status": "matched",
+      "track_id": 1509868162,
+      "provider_title": "瀬戸の花嫁",
+      "provider_artist": "小柳ルミ子",
+      "album": "瀬戸の花嫁 - Single",
+      "provider_release_date": "1972-04-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E7%80%AC%E6%88%B8%E3%81%AE%E8%8A%B1%E5%AB%81/1509868161?i=1509868162&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:44:01.141320+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7094382": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:07.293883+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6361185": {
+      "status": "matched",
+      "track_id": 1797450314,
+      "provider_title": "神田川",
+      "provider_artist": "南こうせつ & かぐや姫",
+      "album": "PANAM Archives 55th Anniversary (PW-500～570)",
+      "provider_release_date": "1973-09-20T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E7%A5%9E%E7%94%B0%E5%B7%9D/1797449909?i=1797450314&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:44:11.187375+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2822113": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:17.057179+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7827800": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:23.646035+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7116299": {
+      "status": "matched",
+      "track_id": 1279132866,
+      "provider_title": "およげ!たいやきくん",
+      "provider_artist": "Masato Shimon",
+      "album": "およげ!たいやきくん - Single",
+      "provider_release_date": "2008-03-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E3%81%8A%E3%82%88%E3%81%92-%E3%81%9F%E3%81%84%E3%82%84%E3%81%8D%E3%81%8F%E3%82%93/1279132865?i=1279132866&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:44:27.111313+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6192132": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:33.555967+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10913010": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:39.960674+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1118095": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:46.411804+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3847120": {
+      "status": "matched",
+      "track_id": 1591029825,
+      "provider_title": "北国の春",
+      "provider_artist": "千昌夫",
+      "album": "千昌夫全曲集～古希記念盤～",
+      "provider_release_date": "2010-11-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/%E5%8C%97%E5%9B%BD%E3%81%AE%E6%98%A5/1591029820?i=1591029825&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:44:49.892844+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7960820": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:44:56.385039+00:00",
+      "method": "track_search"
+    },
+    "wd-Q17230742": {
+      "status": "matched",
+      "track_id": 1747457859,
+      "provider_title": "Rouge",
+      "provider_artist": "Naomi Chiaki",
+      "album": "Rouge / Kaette Oide - Single",
+      "provider_release_date": "1977-04-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/rouge/1747457858?i=1747457859&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:44:59.773776+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6144379": {
+      "status": "matched",
+      "track_id": 1635931851,
+      "provider_title": "Nagisa no Sinbad",
+      "provider_artist": "PINK LADY",
+      "album": "Best Hits Album",
+      "provider_release_date": "1977-06-10T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/nagisa-no-sinbad/1635931425?i=1635931851&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:45:02.964229+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6133523": {
+      "status": "matched",
+      "track_id": 285943668,
+      "provider_title": "Wanted (Shimei Tehai)",
+      "provider_artist": "PINK LADY",
+      "album": "Pink Lady [Yu Aku Sakuhinshu]",
+      "provider_release_date": "1977-09-05T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/wanted-shimei-tehai/285943633?i=285943668&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:45:06.093870+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2855462": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:45:12.715597+00:00",
+      "method": "track_search"
+    },
+    "wd-Q792044": {
+      "status": "matched",
+      "track_id": 1291838924,
+      "provider_title": "Behind the Mask",
+      "provider_artist": "Yellow Magic Orchestra",
+      "album": "YMO",
+      "provider_release_date": "1979-09-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/behind-the-mask/1291838863?i=1291838924&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:45:19.222800+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3520996": {
+      "status": "matched",
+      "track_id": 477643022,
+      "provider_title": "The Galaxy Express 999",
+      "provider_artist": "Godiego",
+      "album": "Godiego Great Best, Vol. 1 (Japanese Version)",
+      "provider_release_date": "1979-07-01T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/the-galaxy-express-999/477643015?i=477643022&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:45:22.453710+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -6619,14 +7070,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 253,
-  "updated_at": "2026-12-22T20:41:15.960292+00:00",
+  "total_requests": 327,
+  "updated_at": "2026-12-22T20:45:22.455889+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 518,
+    "mapped_with_preview": 541,
     "no_preview": 0,
-    "no_exact_match": 46,
-    "pending": 436,
-    "requests": 253
+    "no_exact_match": 81,
+    "pending": 378,
+    "requests": 327
   }
 }
