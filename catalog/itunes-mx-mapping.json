@@ -7630,6 +7630,710 @@
       "preview_available": true,
       "checked_at": "2026-12-22T20:53:36.313332+00:00",
       "method": "track_search"
+    },
+    "wd-Q7637419": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:42.104482+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5636918": {
+      "status": "matched",
+      "track_id": 693490639,
+      "provider_title": "Hablemos del Amor",
+      "provider_artist": "Raphael",
+      "album": "Raphael: 30 Éxitos Insuperables",
+      "provider_release_date": "1967-01-27T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hablemos-del-amor/693490631?i=693490639&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:45.357775+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4658222": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:48.409848+00:00",
+      "method": "track_search"
+    },
+    "wd-Q300562": {
+      "status": "matched",
+      "track_id": 1520452027,
+      "provider_title": "Himno a la alegría",
+      "provider_artist": "Miguel Ríos",
+      "album": "Las 5 mejores - EP",
+      "provider_release_date": "1970-06-14T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/himno-a-la-alegr%C3%ADa/1520452026?i=1520452027&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:51.870490+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2455273": {
+      "status": "matched",
+      "track_id": 323619827,
+      "provider_title": "Also Sprach Zarathustra",
+      "provider_artist": "Eumir Deodato",
+      "album": "Live from Rio",
+      "provider_release_date": "2007-10-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/also-sprach-zarathustra/323619700?i=323619827&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:53:54.945881+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6160242": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:53:58.223272+00:00",
+      "method": "track_search"
+    },
+    "wd-Q25218341": {
+      "status": "matched",
+      "track_id": 1440771734,
+      "provider_title": "America America",
+      "provider_artist": "Nino Bravo",
+      "album": "N1NO",
+      "provider_release_date": "1973-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/america-america/1440771374?i=1440771734&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:01.652454+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1066831": {
+      "status": "matched",
+      "track_id": 1095012101,
+      "provider_title": "Charlie Brown",
+      "provider_artist": "Benito Di Paula",
+      "album": "Brasil (Brasil Tropical Sound)",
+      "provider_release_date": "1975-07-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/charlie-brown/1095011667?i=1095012101&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:04.940090+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3927854": {
+      "status": "matched",
+      "track_id": 1464283973,
+      "provider_title": "Quimbara",
+      "provider_artist": "Johnny Pacheco & Celia Cruz",
+      "album": "Viva la Reina de la Salsa",
+      "provider_release_date": "1974-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/quimbara/1464283815?i=1464283973&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:08.309934+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2600175": {
+      "status": "matched",
+      "track_id": 294731790,
+      "provider_title": "Canta y Sé Feliz",
+      "provider_artist": "Peret",
+      "album": "La Salsa de la Rumba",
+      "provider_release_date": "1975-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/canta-y-s%C3%A9-feliz/294731768?i=294731790&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:11.288487+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10974640": {
+      "status": "matched",
+      "track_id": 1541848892,
+      "provider_title": "Nafarroa arragoa",
+      "provider_artist": "Xabier Lete",
+      "album": "Ni naiz. Antologia",
+      "provider_release_date": "1974-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/nafarroa-arragoa/1541848273?i=1541848892&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:14.542298+00:00",
+      "method": "track_search"
+    },
+    "wd-Q108660867": {
+      "status": "matched",
+      "track_id": 1265092923,
+      "provider_title": "El Preso",
+      "provider_artist": "Fruko y Sus Tesos",
+      "album": "Latino Stars 2017: The Best Of Reggaeton, Bachata, Salsa & Kizomba",
+      "provider_release_date": "1975-04-25T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/el-preso/1265089228?i=1265092923&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:17.882381+00:00",
+      "method": "track_search"
+    },
+    "wd-Q16576327": {
+      "status": "matched",
+      "track_id": 959655068,
+      "provider_title": "Hoy Tengo Ganas de Ti",
+      "provider_artist": "Miguel Gallardo",
+      "album": "Hoy Tengo Ganas de Ti",
+      "provider_release_date": "1976-05-12T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hoy-tengo-ganas-de-ti/959654491?i=959655068&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:21.088285+00:00",
+      "method": "track_search"
+    },
+    "wd-Q128076425": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:54:24.166187+00:00",
+      "method": "track_search"
+    },
+    "wd-Q118905212": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:54:27.582341+00:00",
+      "method": "track_search"
+    },
+    "wd-Q113239832": {
+      "status": "matched",
+      "track_id": 266186392,
+      "provider_title": "Que Bonito Es Badalona",
+      "provider_artist": "Joan Manuel Serrat",
+      "album": "1978",
+      "provider_release_date": "1978-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/que-bonito-es-badalona/266186051?i=266186392&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:30.689265+00:00",
+      "method": "track_search"
+    },
+    "wd-Q124545178": {
+      "status": "matched",
+      "track_id": 667951017,
+      "provider_title": "La Gavina",
+      "provider_artist": "Marina Rossell",
+      "album": "Penyora",
+      "provider_release_date": "1977-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-gavina/667950470?i=667951017&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:34.024850+00:00",
+      "method": "track_search"
+    },
+    "wd-Q21029081": {
+      "status": "matched",
+      "track_id": 6792129318,
+      "provider_title": "Cariñito",
+      "provider_artist": "Los Hijos del Sol",
+      "album": "Tropicalísimo: Clásicos de Cumbia Peruana",
+      "provider_release_date": "2017-02-17T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/cari%C3%B1ito/6792129190?i=6792129318&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:37.312305+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3821741": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:54:40.574976+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5015212": {
+      "status": "matched",
+      "track_id": 1492786640,
+      "provider_title": "Caballo Viejo",
+      "provider_artist": "Simón Díaz",
+      "album": "Vinilo Series: Caballo Viejo / Golpe y Pasaje",
+      "provider_release_date": "1980-04-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/caballo-viejo/1492786545?i=1492786640&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:44.024645+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7168330": {
+      "status": "matched",
+      "track_id": 161521798,
+      "provider_title": "Perhaps Love",
+      "provider_artist": "John Denver, Plácido Domingo & Lee Holdridge",
+      "album": "Perhaps Love",
+      "provider_release_date": "1981-01-01T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/perhaps-love/161521700?i=161521798&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:47.168222+00:00",
+      "method": "track_search"
+    },
+    "wd-Q16623202": {
+      "status": "matched",
+      "track_id": 1135035570,
+      "provider_title": "Puerto Pollensa",
+      "provider_artist": "Sandra Mihanovich",
+      "album": "Puerto Pollensa",
+      "provider_release_date": "1990-10-30T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/puerto-pollensa/1135035508?i=1135035570&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:50.312338+00:00",
+      "method": "track_search"
+    },
+    "wd-Q131298870": {
+      "status": "matched",
+      "track_id": 3735973,
+      "provider_title": "La Maza",
+      "provider_artist": "Silvio Rodríguez",
+      "album": "Cuba Classics 1: Canciones Urgentes - Los Grandes Éxitos",
+      "provider_release_date": "1981-01-01T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-maza/3735987?i=3735973&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:54:53.669532+00:00",
+      "method": "track_search"
+    },
+    "wd-Q107856500": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:54:56.752924+00:00",
+      "method": "track_search"
+    },
+    "wd-Q106542378": {
+      "status": "matched",
+      "track_id": 279847484,
+      "provider_title": "Amante Bandido",
+      "provider_artist": "Miguel Bosé",
+      "album": "Bravo Bosé: 30 Grandes Éxitos",
+      "provider_release_date": "1984-02-22T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/amante-bandido/279847304?i=279847484&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:00.234510+00:00",
+      "method": "track_search"
+    },
+    "wd-Q28163024": {
+      "status": "matched",
+      "track_id": 472280709,
+      "provider_title": "Olvídame y Pega la Vuelta",
+      "provider_artist": "Pimpinela",
+      "album": "Pimpinela",
+      "provider_release_date": "1982-07-15T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/olv%C3%ADdame-y-pega-la-vuelta/472280527?i=472280709&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:03.507857+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7897200": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:55:06.670560+00:00",
+      "method": "track_search"
+    },
+    "wd-Q679342": {
+      "status": "matched",
+      "track_id": 699613018,
+      "provider_title": "A Quién Le Importa",
+      "provider_artist": "Alaska y Dinarama",
+      "album": "No Es Pecado - Edición para Coleccionistas",
+      "provider_release_date": "1986-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/a-qui%C3%A9n-le-importa/699612551?i=699613018&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:10.081541+00:00",
+      "method": "track_search"
+    },
+    "wd-Q60767226": {
+      "status": "matched",
+      "track_id": 253676450,
+      "provider_title": "Así Fue",
+      "provider_artist": "Isabel Pantoja",
+      "album": "Yo Soy Esta",
+      "provider_release_date": "1988-05-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/as%C3%AD-fue/253676171?i=253676450&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:13.482766+00:00",
+      "method": "track_search"
+    },
+    "wd-Q108660849": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:55:16.565561+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7786292": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:55:20.038076+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2919198": {
+      "status": "matched",
+      "track_id": 1856434081,
+      "provider_title": "Boca Rosa",
+      "provider_artist": "Angela Carrasco",
+      "album": "Boca Rosa",
+      "provider_release_date": "1988-04-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/boca-rosa/1856433750?i=1856434081&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:22.934914+00:00",
+      "method": "track_search"
+    },
+    "wd-Q701766": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:55:26.254627+00:00",
+      "method": "track_search"
+    },
+    "wd-Q136650621": {
+      "status": "matched",
+      "track_id": 713520007,
+      "provider_title": "Pais e Filhos",
+      "provider_artist": "Legião Urbana",
+      "album": "As Quatro Estações",
+      "provider_release_date": "1989-10-26T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/pais-e-filhos/713519957?i=713520007&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:29.428428+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6461827": {
+      "status": "matched",
+      "track_id": 1814705086,
+      "provider_title": "La Cima Del Cielo",
+      "provider_artist": "Ricardo Montaner",
+      "album": "Un Toque de Misterio",
+      "provider_release_date": "1989-12-12T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-cima-del-cielo/1814705077?i=1814705086&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:32.818589+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7332282": {
+      "status": "matched",
+      "track_id": 1620602426,
+      "provider_title": "Rico Suave",
+      "provider_artist": "Gerardo",
+      "album": "Rico Suave - Single",
+      "provider_release_date": "2022-05-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/rico-suave/1620602424?i=1620602426&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:35.864496+00:00",
+      "method": "track_search"
+    },
+    "wd-Q767572": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:55:38.903269+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8249703": {
+      "status": "matched",
+      "track_id": 982935100,
+      "provider_title": "Boig Per Tu",
+      "provider_artist": "Sau",
+      "album": "Les Millors Balades del Rock",
+      "provider_release_date": "1990-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/boig-per-tu/982935098?i=982935100&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:42.545065+00:00",
+      "method": "track_search"
+    },
+    "wd-Q11704004": {
+      "status": "matched",
+      "track_id": 1358974457,
+      "provider_title": "Sopa de Caracol",
+      "provider_artist": "Banda Blanca",
+      "album": "Sopa de Caracol, Golden Hits - Éxitos de Siempre",
+      "provider_release_date": "1991-03-16T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sopa-de-caracol/1358974456?i=1358974457&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:45.544887+00:00",
+      "method": "track_search"
+    },
+    "wd-Q21001687": {
+      "status": "matched",
+      "track_id": 79030898,
+      "provider_title": "20 de Abril",
+      "provider_artist": "Celtas Cortos",
+      "album": "Cuéntame un Cuento",
+      "provider_release_date": "1989-04-17T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/20-de-abril/79030929?i=79030898&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:48.942153+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3298134": {
+      "status": "matched",
+      "track_id": 713268063,
+      "provider_title": "Buenos Amigos (feat. Alvaro Torres)",
+      "provider_artist": "Selena & Álvaro Torres",
+      "album": "Duetos de Platino, Vol. 1",
+      "provider_release_date": "1991-11-19T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/buenos-amigos-feat-alvaro-torres/713267980?i=713268063&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:52.118526+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7812820": {
+      "status": "matched",
+      "track_id": 1189607380,
+      "provider_title": "Todo esto es la música",
+      "provider_artist": "Serafin Zubiri",
+      "album": "Te veo con el corazón",
+      "provider_release_date": "1992-02-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/todo-esto-es-la-m%C3%BAsica/1189607160?i=1189607380&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:55.240649+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3822586": {
+      "status": "matched",
+      "track_id": 1056536346,
+      "provider_title": "La Gota Fría",
+      "provider_artist": "Carlos Vives",
+      "album": "La Canción Colombiana del Siglo, Vol. 5",
+      "provider_release_date": "1993-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-gota-fr%C3%ADa/1056534508?i=1056536346&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:55:58.874882+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7322501": {
+      "status": "matched",
+      "track_id": 254425132,
+      "provider_title": "Rica y Apretadita",
+      "provider_artist": "El General",
+      "album": "Serie 2000: El General",
+      "provider_release_date": "1994-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/rica-y-apretadita/254425112?i=254425132&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:01.933056+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7800562": {
+      "status": "matched",
+      "track_id": 1772184088,
+      "provider_title": "Tic, Tic, Tac",
+      "provider_artist": "Carrapicho",
+      "album": "Festa Do Boi Bumbá",
+      "provider_release_date": "1996-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/tic-tic-tac/1772184085?i=1772184088&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:05.309099+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1775156": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:08.567454+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3822424": {
+      "status": "matched",
+      "track_id": 696401766,
+      "provider_title": "La Flaca",
+      "provider_artist": "Jarabe de Palo",
+      "album": "¿Grandes Éxitos? Jarabe de Palo",
+      "provider_release_date": "1996-09-30T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/la-flaca/696401356?i=696401766&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:11.654096+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1061563": {
+      "status": "matched",
+      "track_id": 1716598344,
+      "provider_title": "Chan Chan",
+      "provider_artist": "Buena Vista Social Club",
+      "album": "Buena Vista Social Club",
+      "provider_release_date": "1997-06-23T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/chan-chan/1716598034?i=1716598344&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:14.892497+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7941270": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:18.079417+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4888133": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:21.433470+00:00",
+      "method": "track_search"
+    },
+    "wd-Q8076461": {
+      "status": "matched",
+      "track_id": 1329069732,
+      "provider_title": "Que Voy a Hacer Sin Ti",
+      "provider_artist": "Mikel Herzog",
+      "album": "Qué Voy a Hacer Sin Ti",
+      "provider_release_date": "2000-10-27T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/que-voy-a-hacer-sin-ti/1329069731?i=1329069732&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:24.656290+00:00",
+      "method": "track_search"
+    },
+    "wd-Q6007603": {
+      "status": "matched",
+      "track_id": 255791564,
+      "provider_title": "Cambio Dolor",
+      "provider_artist": "Natalia Oreiro",
+      "album": "Ooh ...la la la",
+      "provider_release_date": "1998-07-14T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/cambio-dolor/255790427?i=255791564&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:27.995691+00:00",
+      "method": "track_search"
+    },
+    "wd-Q22043867": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:31.075013+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2295032": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:34.404232+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1168546": {
+      "status": "matched",
+      "track_id": 211280101,
+      "provider_title": "Obsesión",
+      "provider_artist": "Aventura",
+      "album": "We Broke the Rules",
+      "provider_release_date": "2002-07-02T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/obsesi%C3%B3n/211280098?i=211280101&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:37.783416+00:00",
+      "method": "track_search"
+    },
+    "wd-Q383899": {
+      "status": "matched",
+      "track_id": 1677193865,
+      "provider_title": "Sweet Baby",
+      "provider_artist": "Erreway",
+      "album": "Grandes Éxitos",
+      "provider_release_date": "1991-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sweet-baby/1677193864?i=1677193865&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:40.784175+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5412091": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:43.999662+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5277206": {
+      "status": "matched",
+      "track_id": 1504537194,
+      "provider_title": "Dime",
+      "provider_artist": "Manuel Carrasco, Beth & Tessa",
+      "album": "Operación Triunfo (OT Gala 7 / 2002)",
+      "provider_release_date": "2002-11-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dime/1504537180?i=1504537194&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:47.531098+00:00",
+      "method": "track_search"
+    },
+    "wd-Q944096": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:56:50.839088+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2776270": {
+      "status": "matched",
+      "track_id": 1728430522,
+      "provider_title": "Papi Chulo",
+      "provider_artist": "Lorna",
+      "album": "Papi Chulo - Single",
+      "provider_release_date": "2004-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/papi-chulo/1728430521?i=1728430522&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:54.024564+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3843980": {
+      "status": "matched",
+      "track_id": 427203878,
+      "provider_title": "Malo",
+      "provider_artist": "Bebe",
+      "album": "Sabor Latino",
+      "provider_release_date": "2011-03-18T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/malo/427203860?i=427203878&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:56:57.293364+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4996118": {
+      "status": "matched",
+      "track_id": 1442495753,
+      "provider_title": "Buleria",
+      "provider_artist": "David Bisbal",
+      "album": "Premonicion (Deluxe Versión)",
+      "provider_release_date": "2004-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/buleria/1442495522?i=1442495753&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:00.413614+00:00",
+      "method": "track_search"
+    },
+    "wd-Q794312": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:03.441785+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4771436": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:07.001329+00:00",
+      "method": "track_search"
+    },
+    "wd-Q7133669": {
+      "status": "matched",
+      "track_id": 414011003,
+      "provider_title": "Para Llenarme de Ti",
+      "provider_artist": "Ramón",
+      "album": "Obsesión Latina",
+      "provider_release_date": "2004-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/para-llenarme-de-ti/414010997?i=414011003&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:10.039378+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3040253": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:13.434858+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4907588": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:16.574469+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3830991": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:19.853831+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3314249": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:22.998412+00:00",
+      "method": "track_search"
+    },
+    "wd-Q4887125": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:26.569922+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3707712": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:29.752847+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3641245": {
+      "status": "matched",
+      "track_id": 291940518,
+      "provider_title": "Boa Sorte / Good Luck",
+      "provider_artist": "Vanessa da Mata",
+      "album": "Sim (Edição Bônus)",
+      "provider_release_date": "2007-05-28T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/boa-sorte-good-luck/291940490?i=291940518&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:32.962375+00:00",
+      "method": "track_search"
+    },
+    "wd-Q403225": {
+      "status": "matched",
+      "track_id": 6772216325,
+      "provider_title": "AI SE EU TE PEGO",
+      "provider_artist": "Cangaia de Jegue",
+      "album": "#TBT CANGAIA - EP",
+      "provider_release_date": "2026-05-22T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ai-se-eu-te-pego/6772216323?i=6772216325&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:36.031679+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2763403": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:39.312481+00:00",
+      "method": "track_search"
+    },
+    "wd-Q538480": {
+      "status": "matched",
+      "track_id": 284749081,
+      "provider_title": "El Último Vals",
+      "provider_artist": "La Oreja de Van Gogh",
+      "album": "El Último Vals - Single",
+      "provider_release_date": "2008-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/el-%C3%BAltimo-vals/284749079?i=284749081&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:42.563192+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -7802,14 +8506,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 477,
-  "updated_at": "2026-12-22T20:53:36.315543+00:00",
+  "total_requests": 552,
+  "updated_at": "2026-12-22T20:57:42.565773+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 577,
+    "mapped_with_preview": 624,
     "no_preview": 0,
-    "no_exact_match": 141,
-    "pending": 282,
-    "requests": 477
+    "no_exact_match": 169,
+    "pending": 207,
+    "requests": 552
   }
 }
