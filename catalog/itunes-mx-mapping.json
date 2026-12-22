@@ -8334,6 +8334,640 @@
       "preview_available": true,
       "checked_at": "2026-12-22T20:57:42.563192+00:00",
       "method": "track_search"
+    },
+    "wd-Q3518215": {
+      "status": "matched",
+      "track_id": 1442636560,
+      "provider_title": "Tenía Tanto Que Darte",
+      "provider_artist": "Nena Daconte",
+      "album": "Retales de Carnaval",
+      "provider_release_date": "2008-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ten%C3%ADa-tanto-que-darte/1442636536?i=1442636560&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:48.219330+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1773206": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:57:51.612288+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3927409": {
+      "status": "matched",
+      "track_id": 308575992,
+      "provider_title": "Que Te Quería",
+      "provider_artist": "La Quinta Estación",
+      "album": "Sin Frenos",
+      "provider_release_date": "2009-01-05T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/que-te-quer%C3%ADa/308575990?i=308575992&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:54.884034+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3959509": {
+      "status": "matched",
+      "track_id": 346957545,
+      "provider_title": "Shimbalaiê",
+      "provider_artist": "Maria Gadú",
+      "album": "Maria Gadú",
+      "provider_release_date": "2009-07-20T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/shimbalai%C3%AA/346957540?i=346957545&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:57:58.008263+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3612205": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:01.326754+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3287105": {
+      "status": "matched",
+      "track_id": 1442226718,
+      "provider_title": "Mujeres In The Club (feat. 50 Cent)",
+      "provider_artist": "Wisin & Yandel",
+      "album": "La Revolución (Deluxe)",
+      "provider_release_date": "2009-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mujeres-in-the-club-feat-50-cent/1442226373?i=1442226718&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:04.641636+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3297983": {
+      "status": "matched",
+      "track_id": 366745671,
+      "provider_title": "Algo Pequeñito",
+      "provider_artist": "Daniel Diges",
+      "album": "Algo Pequeñito (Eurovísión) - Single",
+      "provider_release_date": "2010-04-12T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/algo-peque%C3%B1ito/366745668?i=366745671&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:07.634942+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1415322": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:11.463911+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2709253": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:14.443317+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3341411": {
+      "status": "matched",
+      "track_id": 420790919,
+      "provider_title": "Nightcall",
+      "provider_artist": "Kavinsky & Lovefoxxx",
+      "album": "The Lincoln Lawyer (Original Motion Picture Soundtrack)",
+      "provider_release_date": "2010-03-26T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/nightcall/420790858?i=420790919&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:17.419250+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2630229": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:20.832025+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2467365": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:24.140249+00:00",
+      "method": "track_search"
+    },
+    "wd-Q606884": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:27.430766+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2737116": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:30.453561+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1867151": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:33.924516+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1028150": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:37.029427+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5785030": {
+      "status": "matched",
+      "track_id": 643354509,
+      "provider_title": "Contigo hasta el final",
+      "provider_artist": "El Sueño de Morfeo",
+      "album": "Contigo hasta el final - Single",
+      "provider_release_date": "2013-05-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/contigo-hasta-el-final/643354468?i=643354509&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:40.367628+00:00",
+      "method": "track_search"
+    },
+    "wd-Q16634732": {
+      "status": "matched",
+      "track_id": 6778211836,
+      "provider_title": "Bailando",
+      "provider_artist": "Manu Dal Santo & Descemer Bueno",
+      "album": "Bailando - Single",
+      "provider_release_date": "2026-06-11T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/bailando/6778211819?i=6778211836&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:43.664910+00:00",
+      "method": "track_search"
+    },
+    "wd-Q15797801": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:46.643552+00:00",
+      "method": "track_search"
+    },
+    "wd-Q18763226": {
+      "status": "matched",
+      "track_id": 968212305,
+      "provider_title": "Amanecer",
+      "provider_artist": "Edurne",
+      "album": "Amanecer - Single",
+      "provider_release_date": "2015-03-02T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/amanecer/968212304?i=968212305&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:49.975296+00:00",
+      "method": "track_search"
+    },
+    "wd-Q853079": {
+      "status": "matched",
+      "track_id": 993169396,
+      "provider_title": "Eres Tú",
+      "provider_artist": "Mocedades",
+      "album": "Andar, Amar...",
+      "provider_release_date": "2015-05-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/eres-t%C3%BA/993169343?i=993169396&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:58:53.439898+00:00",
+      "method": "track_search"
+    },
+    "wd-Q20647579": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:56.428683+00:00",
+      "method": "track_search"
+    },
+    "wd-Q27637062": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:58:59.913023+00:00",
+      "method": "track_search"
+    },
+    "wd-Q29956168": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:02.894817+00:00",
+      "method": "track_search"
+    },
+    "wd-Q50102182": {
+      "status": "matched",
+      "track_id": 1320514448,
+      "provider_title": "Funny Girl",
+      "provider_artist": "Laura Rizzotto",
+      "album": "Funny Girl - Single",
+      "provider_release_date": "2017-12-06T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/funny-girl/1320514443?i=1320514448&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:06.166492+00:00",
+      "method": "track_search"
+    },
+    "wd-Q28748073": {
+      "status": "matched",
+      "track_id": 1191811995,
+      "provider_title": "Do It for Your Lover",
+      "provider_artist": "Manel Navarro",
+      "album": "Do It for Your Lover - Single",
+      "provider_release_date": "2017-01-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/do-it-for-your-lover/1191811984?i=1191811995&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:09.452031+00:00",
+      "method": "track_search"
+    },
+    "wd-Q28836746": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:12.817433+00:00",
+      "method": "track_search"
+    },
+    "wd-Q47517826": {
+      "status": "matched",
+      "track_id": 1440913323,
+      "provider_title": "Tu Canción",
+      "provider_artist": "Amaia & Alfred García",
+      "album": "OT Gala Eurovisión RTVE (Operación Triunfo 2017)",
+      "provider_release_date": "2018-01-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/tu-canci%C3%B3n/1440913311?i=1440913323&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:16.177267+00:00",
+      "method": "track_search"
+    },
+    "wd-Q54805365": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:19.427140+00:00",
+      "method": "track_search"
+    },
+    "wd-Q53758969": {
+      "status": "matched",
+      "track_id": 1383404229,
+      "provider_title": "Dame Tu Cosita (feat. Cutty Ranks)",
+      "provider_artist": "El Chombo & Dancing Green Alien",
+      "album": "Dame Tu Cosita (feat. Cutty Ranks) - Single",
+      "provider_release_date": "2018-04-02T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dame-tu-cosita-feat-cutty-ranks/1383404228?i=1383404229&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:22.602838+00:00",
+      "method": "track_search"
+    },
+    "wd-Q31198009": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:25.810093+00:00",
+      "method": "track_search"
+    },
+    "wd-Q53758975": {
+      "status": "matched",
+      "track_id": 1483618930,
+      "provider_title": "Sin Pijama",
+      "provider_artist": "Becky G & NATTI NATASHA",
+      "album": "MALA SANTA",
+      "provider_release_date": "2018-04-20T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sin-pijama/1483618279?i=1483618930&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:29.024459+00:00",
+      "method": "track_search"
+    },
+    "wd-Q56670992": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:32.322949+00:00",
+      "method": "track_search"
+    },
+    "wd-Q64772336": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:35.724183+00:00",
+      "method": "track_search"
+    },
+    "wd-Q73395528": {
+      "status": "matched",
+      "track_id": 1517676910,
+      "provider_title": "RITMO (Bad Boys For Life)",
+      "provider_artist": "Black Eyed Peas & J Balvin",
+      "album": "TRANSLATION",
+      "provider_release_date": "2019-10-12T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ritmo-bad-boys-for-life/1517676907?i=1517676910&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:38.862131+00:00",
+      "method": "track_search"
+    },
+    "wd-Q76359437": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:42.213460+00:00",
+      "method": "track_search"
+    },
+    "wd-Q63166816": {
+      "status": "matched",
+      "track_id": 1862323918,
+      "provider_title": "Medellín",
+      "provider_artist": "Madonna & Maluma",
+      "album": "Madame X (Deluxe)",
+      "provider_release_date": "2019-04-19T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/medell%C3%ADn/1862323917?i=1862323918&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:45.381360+00:00",
+      "method": "track_search"
+    },
+    "wd-Q99336815": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:48.690288+00:00",
+      "method": "track_search"
+    },
+    "wd-Q83365651": {
+      "status": "matched",
+      "track_id": 1495786843,
+      "provider_title": "Universo",
+      "provider_artist": "Blas Cantó",
+      "album": "Universo - Single",
+      "provider_release_date": "2020-01-31T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/universo/1495786842?i=1495786843&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:51.669524+00:00",
+      "method": "track_search"
+    },
+    "wd-Q109077178": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T20:59:54.908138+00:00",
+      "method": "track_search"
+    },
+    "wd-Q108976551": {
+      "status": "matched",
+      "track_id": 1590925639,
+      "provider_title": "SG",
+      "provider_artist": "DJ Snake, Ozuna, Megan Thee Stallion & LISA",
+      "album": "SG - Single",
+      "provider_release_date": "2021-10-22T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sg/1590925628?i=1590925639&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T20:59:58.151718+00:00",
+      "method": "track_search"
+    },
+    "wd-Q116685884": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:01.592101+00:00",
+      "method": "track_search"
+    },
+    "wd-Q113320292": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:05.106872+00:00",
+      "method": "track_search"
+    },
+    "wd-Q116176478": {
+      "status": "matched",
+      "track_id": 1731060236,
+      "provider_title": "Shakira: Bzrp Music Sessions, Vol. 53",
+      "provider_artist": "Bizarrap & Shakira",
+      "album": "Las Mujeres Ya No Lloran",
+      "provider_release_date": "2023-01-11T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/shakira-bzrp-music-sessions-vol-53/1731059947?i=1731060236&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:08.334575+00:00",
+      "method": "track_search"
+    },
+    "wd-Q116880617": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:11.569230+00:00",
+      "method": "track_search"
+    },
+    "wd-Q124419980": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:14.580871+00:00",
+      "method": "track_search"
+    },
+    "wd-Q129175647": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:17.934523+00:00",
+      "method": "track_search"
+    },
+    "wd-Q129487892": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:21.110603+00:00",
+      "method": "track_search"
+    },
+    "wd-Q136651461": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:24.358966+00:00",
+      "method": "track_search"
+    },
+    "wd-Q552098": {
+      "status": "matched",
+      "track_id": 6783431716,
+      "provider_title": "Rock Around the Clock",
+      "provider_artist": "Bill Haley & His Comets",
+      "album": "100 Years of Bill Haley",
+      "provider_release_date": "1955-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/rock-around-the-clock/6783431715?i=6783431716&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:28.073468+00:00",
+      "method": "track_search"
+    },
+    "wd-Q931296": {
+      "status": "matched",
+      "track_id": 412427922,
+      "provider_title": "Mr. Sandman",
+      "provider_artist": "The Chordettes",
+      "album": "The Fabulous 50s - 1954",
+      "provider_release_date": "1954-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mr-sandman/412427836?i=412427922&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:31.080300+00:00",
+      "method": "track_search"
+    },
+    "wd-Q281624": {
+      "status": "matched",
+      "track_id": 301447299,
+      "provider_title": "Earth Angel",
+      "provider_artist": "The Penguins",
+      "album": "Unchained Melody of the Fifties, Vol. 1",
+      "provider_release_date": "1954-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/earth-angel/301447285?i=301447299&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:34.532450+00:00",
+      "method": "track_search"
+    },
+    "wd-Q257915": {
+      "status": "matched",
+      "track_id": 192656127,
+      "provider_title": "Que Sera, Sera",
+      "provider_artist": "Doris Day",
+      "album": "Doris Day's Greatest Hits",
+      "provider_release_date": "1956-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/que-sera-sera/192655808?i=192656127&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:37.794892+00:00",
+      "method": "track_search"
+    },
+    "wd-Q898499": {
+      "status": "matched",
+      "track_id": 193677917,
+      "provider_title": "I Can't Quit You Baby",
+      "provider_artist": "Otis Rush",
+      "album": "The Essential Otis Rush",
+      "provider_release_date": "1956-08-01T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/i-cant-quit-you-baby/193677889?i=193677917&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:40.741492+00:00",
+      "method": "track_search"
+    },
+    "wd-Q82525": {
+      "status": "matched",
+      "track_id": 322891391,
+      "provider_title": "Im Wartesaal zum großen Glück",
+      "provider_artist": "Walter Andreas Schwarz",
+      "album": "Germany 12 Points - 2005 Countdown Grand Prix",
+      "provider_release_date": "2005-03-04T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/im-wartesaal-zum-gro%C3%9Fen-gl%C3%BCck/322890969?i=322891391&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:43.980862+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1454909": {
+      "status": "matched",
+      "track_id": 1442218150,
+      "provider_title": "Peggy Sue",
+      "provider_artist": "Jerry Williams",
+      "album": "Jerry Williams (Live på Börsen)",
+      "provider_release_date": "1972-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/peggy-sue/1442217748?i=1442218150&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:46.965363+00:00",
+      "method": "track_search"
+    },
+    "wd-Q5251956": {
+      "status": "matched",
+      "track_id": 1425246915,
+      "provider_title": "That'll Be the Day",
+      "provider_artist": "The Crickets",
+      "album": "20 Golden Greats: Buddy Holly Lives",
+      "provider_release_date": "1957-11-27T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/thatll-be-the-day/1425246912?i=1425246915&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:50.543700+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1083159": {
+      "status": "matched",
+      "track_id": 410771966,
+      "provider_title": "Tom Pillibi",
+      "provider_artist": "Jacqueline Boyer & Franck Pourcel",
+      "album": "Vintage French Song No. 125 - EP: Festival De Eurovisión 1960 - Single",
+      "provider_release_date": "1960-10-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/tom-pillibi/410771929?i=410771966&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:53.789590+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2715264": {
+      "status": "matched",
+      "track_id": 579244125,
+      "provider_title": "Let's Twist Again",
+      "provider_artist": "Chubby Checker",
+      "album": "Jazz Station, Vol. 1",
+      "provider_release_date": "1961-06-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/lets-twist-again/579243886?i=579244125&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:00:57.027063+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1700350": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:00:59.948492+00:00",
+      "method": "track_search"
+    },
+    "wd-Q901876": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:03.434787+00:00",
+      "method": "track_search"
+    },
+    "wd-Q812819": {
+      "status": "matched",
+      "track_id": 420123652,
+      "provider_title": "Be My Baby",
+      "provider_artist": "The Ronettes",
+      "album": "Be My Baby: The Very Best of The Ronettes",
+      "provider_release_date": "1963-08-17T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/be-my-baby/420123650?i=420123652&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:06.775567+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1753591": {
+      "status": "matched",
+      "track_id": 1441164419,
+      "provider_title": "If I Fell",
+      "provider_artist": "The Beatles",
+      "album": "A Hard Day's Night",
+      "provider_release_date": "1964-07-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/if-i-fell/1441164416?i=1441164419&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:10.058284+00:00",
+      "method": "track_search"
+    },
+    "wd-Q572709": {
+      "status": "matched",
+      "track_id": 1436281753,
+      "provider_title": "You Really Got Me",
+      "provider_artist": "The Kinks",
+      "album": "Kinks (Bonus Track Edition)",
+      "provider_release_date": "1964-02-02T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/you-really-got-me/1436281532?i=1436281753&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:13.146173+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1472773": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:16.538571+00:00",
+      "method": "track_search"
+    },
+    "wd-Q115468": {
+      "status": "matched",
+      "track_id": 332601711,
+      "provider_title": "Poupee De Cire Poupee De Son",
+      "provider_artist": "France Gall",
+      "album": "Solo Ellas…",
+      "provider_release_date": "2009-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/poupee-de-cire-poupee-de-son/332601104?i=332601711&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:19.548618+00:00",
+      "method": "track_search"
+    },
+    "wd-Q842176": {
+      "status": "matched",
+      "track_id": 716001949,
+      "provider_title": "Good Vibrations",
+      "provider_artist": "The Beach Boys",
+      "album": "Endless Summer",
+      "provider_release_date": "1966-10-10T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/good-vibrations/716001173?i=716001949&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:22.959496+00:00",
+      "method": "track_search"
+    },
+    "wd-Q835454": {
+      "status": "matched",
+      "track_id": 1374007328,
+      "provider_title": "Guantanamera",
+      "provider_artist": "The Sandpipers",
+      "album": "Spanish Album",
+      "provider_release_date": "1966-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/guantanamera/1374007319?i=1374007328&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:26.057139+00:00",
+      "method": "track_search"
+    },
+    "wd-Q634180": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:29.373911+00:00",
+      "method": "track_search"
+    },
+    "wd-Q903649": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:32.746016+00:00",
+      "method": "track_search"
+    },
+    "wd-Q836681": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:35.886855+00:00",
+      "method": "track_search"
+    },
+    "wd-Q650438": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:38.890880+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2274905": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:42.523394+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1073719": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:01:45.761757+00:00",
+      "method": "track_search"
+    },
+    "wd-Q860604": {
+      "status": "matched",
+      "track_id": 1433906605,
+      "provider_title": "Children of the Grave",
+      "provider_artist": "Black Sabbath",
+      "album": "Master of Reality (Remastered)",
+      "provider_release_date": "1971-07-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/children-of-the-grave/1433906594?i=1433906605&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:48.848299+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -8506,14 +9140,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 552,
-  "updated_at": "2026-12-22T20:57:42.565773+00:00",
+  "total_requests": 627,
+  "updated_at": "2026-12-22T21:01:48.851053+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 624,
+    "mapped_with_preview": 661,
     "no_preview": 0,
-    "no_exact_match": 169,
-    "pending": 207,
-    "requests": 552
+    "no_exact_match": 207,
+    "pending": 132,
+    "requests": 627
   }
 }
