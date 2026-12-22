@@ -8968,6 +8968,759 @@
       "preview_available": true,
       "checked_at": "2026-12-22T21:01:48.848299+00:00",
       "method": "track_search"
+    },
+    "wd-Q920366": {
+      "status": "matched",
+      "track_id": 724147836,
+      "provider_title": "Vincent",
+      "provider_artist": "Don McLean",
+      "album": "The Best of Don McLean",
+      "provider_release_date": "1971-10-24T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/vincent/724147800?i=724147836&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:54.783207+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2517476": {
+      "status": "matched",
+      "track_id": 1538081594,
+      "provider_title": "What's Going On",
+      "provider_artist": "Marvin Gaye",
+      "album": "What's Going On",
+      "provider_release_date": "1971-01-20T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/whats-going-on/1538081586?i=1538081594&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:01:58.034331+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1078140": {
+      "status": "matched",
+      "track_id": 300975280,
+      "provider_title": "Roundabout",
+      "provider_artist": "Yes",
+      "album": "Highlights: The Very Best of Yes",
+      "provider_release_date": "1971-11-26T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/roundabout/300975208?i=300975280&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:01.187288+00:00",
+      "method": "track_search"
+    },
+    "wd-Q686850": {
+      "status": "matched",
+      "track_id": 1440758727,
+      "provider_title": "Dream On",
+      "provider_artist": "Aerosmith",
+      "album": "Tough Love: Best of the Ballads (International Version)",
+      "provider_release_date": "1973-01-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dream-on/1440757883?i=1440758727&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:04.461082+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1049271": {
+      "status": "matched",
+      "track_id": 6781075831,
+      "provider_title": "Liar",
+      "provider_artist": "Queen",
+      "album": "Queen",
+      "provider_release_date": "1973-07-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/liar/6781075824?i=6781075831&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:07.748772+00:00",
+      "method": "track_search"
+    },
+    "wd-Q838317": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:02:10.703525+00:00",
+      "method": "track_search"
+    },
+    "wd-Q832297": {
+      "status": "matched",
+      "track_id": 713030328,
+      "provider_title": "Bette Davis Eyes",
+      "provider_artist": "Kim Carnes",
+      "album": "Essential: Kim Carnes",
+      "provider_release_date": "1975-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/bette-davis-eyes/713030273?i=713030328&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:14.304345+00:00",
+      "method": "track_search"
+    },
+    "wd-Q251304": {
+      "status": "matched",
+      "track_id": 1423285462,
+      "provider_title": "Free Bird",
+      "provider_artist": "Lynyrd Skynyrd",
+      "album": "20th Century Masters: The Millennium Collection: Best Of Lynyrd Skynyrd",
+      "provider_release_date": "1973-08-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/free-bird/1423285451?i=1423285462&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:17.525568+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1131308": {
+      "status": "matched",
+      "track_id": 1422648821,
+      "provider_title": "Mamma Mia",
+      "provider_artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "provider_release_date": "1975-04-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/mamma-mia/1422648512?i=1422648821&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:20.703122+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2320274": {
+      "status": "matched",
+      "track_id": 194670549,
+      "provider_title": "All By Myself",
+      "provider_artist": "Eric Carmen",
+      "album": "Dig'Hits All: Slows",
+      "provider_release_date": "1975-12-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/all-by-myself/194668824?i=194670549&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:24.209481+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1242292": {
+      "status": "matched",
+      "track_id": 1452864418,
+      "provider_title": "Don't Go Breaking My Heart",
+      "provider_artist": "Elton John & Kiki Dee",
+      "album": "To Be Continued (Box Set)",
+      "provider_release_date": "1976-06-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dont-go-breaking-my-heart/1452863377?i=1452864418&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:27.686118+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1075363": {
+      "status": "matched",
+      "track_id": 6781023471,
+      "provider_title": "'39",
+      "provider_artist": "Queen",
+      "album": "Deep Cuts (Vol. 1 / 1973-1976)",
+      "provider_release_date": "1975-11-21T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/39/6781023251?i=6781023471&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:30.576121+00:00",
+      "method": "track_search"
+    },
+    "wd-Q486421": {
+      "status": "matched",
+      "track_id": 1614242226,
+      "provider_title": "Anarchy In the U.K.",
+      "provider_artist": "Sex Pistols",
+      "album": "The Original Recordings (Remastered)",
+      "provider_release_date": "1977-10-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/anarchy-in-the-u-k/1614241853?i=1614242226&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:33.815485+00:00",
+      "method": "track_search"
+    },
+    "wd-Q386727": {
+      "status": "matched",
+      "track_id": 1440759813,
+      "provider_title": "Wonderful Tonight",
+      "provider_artist": "Eric Clapton",
+      "album": "Slowhand (35th Anniversary Deluxe Edition)",
+      "provider_release_date": "1977-11-25T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/wonderful-tonight/1440759474?i=1440759813&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:36.956221+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2319497": {
+      "status": "matched",
+      "track_id": 198227598,
+      "provider_title": "Hold the Line",
+      "provider_artist": "Toto",
+      "album": "Toto",
+      "provider_release_date": "1978-10-02T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hold-the-line/198226130?i=198227598&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:40.513222+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1523310": {
+      "status": "matched",
+      "track_id": 1147641507,
+      "provider_title": "Hot Stuff",
+      "provider_artist": "Donna Summer",
+      "album": "The Best of Harold Faltermeyer Composers Cut, Vol. 1",
+      "provider_release_date": "1979-04-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hot-stuff/1147641493?i=1147641507&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:43.433524+00:00",
+      "method": "track_search"
+    },
+    "wd-Q10610066": {
+      "status": "matched",
+      "track_id": 364241535,
+      "provider_title": "One Way Ticket",
+      "provider_artist": "Eruption",
+      "album": "The Best Year of My Life: 1979",
+      "provider_release_date": "1978-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/one-way-ticket/364241492?i=364241535&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:46.740379+00:00",
+      "method": "track_search"
+    },
+    "wd-Q568987": {
+      "status": "matched",
+      "track_id": 1424722040,
+      "provider_title": "The Logical Song",
+      "provider_artist": "Supertramp",
+      "album": "Retrospectacle: The Supertramp Anthology",
+      "provider_release_date": "1979-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/the-logical-song/1424720878?i=1424722040&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:49.940241+00:00",
+      "method": "track_search"
+    },
+    "wd-Q944039": {
+      "status": "matched",
+      "track_id": 1436478543,
+      "provider_title": "Rapper's Delight",
+      "provider_artist": "The Sugarhill Gang",
+      "album": "The Sugarhill Gang - 30th Anniversary Edition (Expanded Version)",
+      "provider_release_date": "1979-09-16T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/rappers-delight/1436478537?i=1436478543&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:53.232836+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1577694": {
+      "status": "matched",
+      "track_id": 721280867,
+      "provider_title": "Woman",
+      "provider_artist": "John Lennon",
+      "album": "Signature Box (Remastered)",
+      "provider_release_date": "1980-11-17T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/woman/721272842?i=721280867&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:56.500457+00:00",
+      "method": "track_search"
+    },
+    "wd-Q49794": {
+      "status": "matched",
+      "track_id": 1443842345,
+      "provider_title": "One Day in Your Life",
+      "provider_artist": "Michael Jackson",
+      "album": "Love Songs",
+      "provider_release_date": "1986-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/one-day-in-your-life/1443842193?i=1443842345&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:02:59.816376+00:00",
+      "method": "track_search"
+    },
+    "wd-Q725537": {
+      "status": "matched",
+      "track_id": 1440939410,
+      "provider_title": "Say Say Say",
+      "provider_artist": "Paul McCartney & Michael Jackson",
+      "album": "All the Best!",
+      "provider_release_date": "1983-10-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/say-say-say/1440939071?i=1440939410&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:02.919869+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1330171": {
+      "status": "matched",
+      "track_id": 1440674160,
+      "provider_title": "Every Breath You Take (Remastered 2003)",
+      "provider_artist": "The Police",
+      "album": "Synchronicity (Remastered 2003)",
+      "provider_release_date": "1983-05-30T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/every-breath-you-take-remastered-2003/1440673959?i=1440674160&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:06.302930+00:00",
+      "method": "track_search"
+    },
+    "wd-Q79689078": {
+      "status": "matched",
+      "track_id": 1797501853,
+      "provider_title": "Subways Of Your Mind",
+      "provider_artist": "FEX",
+      "album": "Subways Of Your Mind - Single",
+      "provider_release_date": "1984-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/subways-of-your-mind/1797501845?i=1797501853&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:09.563139+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1165404": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:03:12.798778+00:00",
+      "method": "track_search"
+    },
+    "wd-Q3217671": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:03:16.070171+00:00",
+      "method": "track_search"
+    },
+    "wd-Q308895": {
+      "status": "matched",
+      "track_id": 41737859,
+      "provider_title": "We Are the World",
+      "provider_artist": "USA for Africa",
+      "album": "We Are the World - Single",
+      "provider_release_date": "1985-03-07T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/we-are-the-world/41737866?i=41737859&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:19.244820+00:00",
+      "method": "track_search"
+    },
+    "wd-Q132559200": {
+      "status": "matched",
+      "track_id": 322417717,
+      "provider_title": "Voyage voyage",
+      "provider_artist": "Desireless",
+      "album": "François",
+      "provider_release_date": "1980-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/voyage-voyage/322417715?i=322417717&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:22.538973+00:00",
+      "method": "track_search"
+    },
+    "wd-Q756698": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:03:25.823644+00:00",
+      "method": "track_search"
+    },
+    "wd-Q532024": {
+      "status": "matched",
+      "track_id": 1415201090,
+      "provider_title": "Angel Of Death",
+      "provider_artist": "Slayer",
+      "album": "Jackass The Movie (The Official Soundtrack)",
+      "provider_release_date": "1986-10-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/angel-of-death/1415200697?i=1415201090&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:28.966530+00:00",
+      "method": "track_search"
+    },
+    "wd-Q128596": {
+      "status": "matched",
+      "track_id": 1440904267,
+      "provider_title": "Pour Some Sugar On Me",
+      "provider_artist": "Def Leppard",
+      "album": "Hysteria",
+      "provider_release_date": "1987-08-03T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/pour-some-sugar-on-me/1440903625?i=1440904267&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:32.139658+00:00",
+      "method": "track_search"
+    },
+    "wd-Q991333": {
+      "status": "matched",
+      "track_id": 1461477709,
+      "provider_title": "Especially for You",
+      "provider_artist": "Kylie Minogue & Jason Donovan",
+      "album": "Step Back in Time: The Definitive Collection",
+      "provider_release_date": "1988-11-28T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/especially-for-you/1461477621?i=1461477709&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:35.528838+00:00",
+      "method": "track_search"
+    },
+    "wd-Q989745": {
+      "status": "matched",
+      "track_id": 1440882895,
+      "provider_title": "Englishman In New York",
+      "provider_artist": "Sting",
+      "album": "The Very Best of Sting & The Police",
+      "provider_release_date": "1987-10-05T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/englishman-in-new-york/1440882817?i=1440882895&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:38.756719+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1034691": {
+      "status": "matched",
+      "track_id": 1444182071,
+      "provider_title": "Heaven For Everyone (feat. Freddie Mercury)",
+      "provider_artist": "The Cross",
+      "album": "Shove It",
+      "provider_release_date": "1988-04-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/heaven-for-everyone-feat-freddie-mercury/1444181553?i=1444182071&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:42.095514+00:00",
+      "method": "track_search"
+    },
+    "wd-Q931695": {
+      "status": "matched",
+      "track_id": 1434672411,
+      "provider_title": "Hand on Your Heart",
+      "provider_artist": "Kylie Minogue",
+      "album": "Enjoy Yourself",
+      "provider_release_date": "1989-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hand-on-your-heart/1434672129?i=1434672411&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:45.223015+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1462831": {
+      "status": "matched",
+      "track_id": 532144516,
+      "provider_title": "You Suffer",
+      "provider_artist": "Napalm Death",
+      "album": "Earache: World's Shortest Album",
+      "provider_release_date": "1987-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/you-suffer/532144515?i=532144516&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:48.616138+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1981082": {
+      "status": "matched",
+      "track_id": 723699123,
+      "provider_title": "Sadeness",
+      "provider_artist": "Enigma",
+      "album": "Love Sensuality Devotion: The Greatest Hits",
+      "provider_release_date": "2001-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/sadeness/723698764?i=723699123&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:51.714434+00:00",
+      "method": "track_search"
+    },
+    "wd-Q30874": {
+      "status": "matched",
+      "track_id": 721262927,
+      "provider_title": "Holy Wars... The Punishment Due",
+      "provider_artist": "Megadeth",
+      "album": "Anthology: Set the World Afire",
+      "provider_release_date": "1990-09-24T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/holy-wars-the-punishment-due/721262479?i=721262927&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:55.029856+00:00",
+      "method": "track_search"
+    },
+    "wd-Q901333": {
+      "status": "matched",
+      "track_id": 1422693816,
+      "provider_title": "Losing My Religion",
+      "provider_artist": "R.E.M.",
+      "album": "In Time: The Best of R.E.M. 1988-2003",
+      "provider_release_date": "1991-02-19T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/losing-my-religion/1422693791?i=1422693816&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:03:58.121473+00:00",
+      "method": "track_search"
+    },
+    "wd-Q910487": {
+      "status": "matched",
+      "track_id": 1715357594,
+      "provider_title": "Come as You Are",
+      "provider_artist": "Geneviève Racette",
+      "album": "Covers - EP",
+      "provider_release_date": "2017-06-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/come-as-you-are/1715357579?i=1715357594&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:01.344185+00:00",
+      "method": "track_search"
+    },
+    "wd-Q550158": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:04.680440+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1786535": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:08.065672+00:00",
+      "method": "track_search"
+    },
+    "wd-Q863433": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:11.281709+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1129215": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:14.667043+00:00",
+      "method": "track_search"
+    },
+    "wd-Q869706": {
+      "status": "matched",
+      "track_id": 1413921237,
+      "provider_title": "Heart-Shaped Box",
+      "provider_artist": "Nirvana",
+      "album": "Nirvana",
+      "provider_release_date": "1993-08-30T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/heart-shaped-box/1413920644?i=1413921237&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:17.731588+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2363966": {
+      "status": "matched",
+      "track_id": 1440636710,
+      "provider_title": "Loser",
+      "provider_artist": "Beck",
+      "album": "Mellow Gold",
+      "provider_release_date": "1993-01-18T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/loser/1440636547?i=1440636710&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:21.010223+00:00",
+      "method": "track_search"
+    },
+    "wd-Q545545": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:24.491266+00:00",
+      "method": "track_search"
+    },
+    "wd-Q153202": {
+      "status": "matched",
+      "track_id": 1440840587,
+      "provider_title": "Con te partiro",
+      "provider_artist": "Andrea Bocelli",
+      "album": "Romanza",
+      "provider_release_date": "1995-01-01T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/con-te-partiro/1440840332?i=1440840587&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:27.586322+00:00",
+      "method": "track_search"
+    },
+    "wd-Q913565": {
+      "status": "matched",
+      "track_id": 190175292,
+      "provider_title": "One Sweet Day",
+      "provider_artist": "Mariah Carey & Boyz II Men",
+      "album": "Greatest Hits",
+      "provider_release_date": "1995-09-28T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/one-sweet-day/190173909?i=190175292&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:31.189621+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1493554": {
+      "status": "matched",
+      "track_id": 1827554491,
+      "provider_title": "Gangsta's Paradise",
+      "provider_artist": "Coolio & L.V.",
+      "album": "Gangsta's Paradise - Single",
+      "provider_release_date": "1995-08-08T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/gangstas-paradise/1827554490?i=1827554491&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:34.208978+00:00",
+      "method": "track_search"
+    },
+    "wd-Q900790": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:37.518795+00:00",
+      "method": "track_search"
+    },
+    "wd-Q996033": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:40.854808+00:00",
+      "method": "track_search"
+    },
+    "wd-Q651901": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:44.155619+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2287863": {
+      "status": "matched",
+      "track_id": 1031419968,
+      "provider_title": "Ironic",
+      "provider_artist": "Alanis Morissette",
+      "album": "Jagged Little Pill",
+      "provider_release_date": "1995-06-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/ironic/1031419290?i=1031419968&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:47.410925+00:00",
+      "method": "track_search"
+    },
+    "wd-Q908516": {
+      "status": "matched",
+      "track_id": 1440718913,
+      "provider_title": "Don't Speak",
+      "provider_artist": "No Doubt",
+      "album": "The Singles 1992-2003",
+      "provider_release_date": "1995-10-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/dont-speak/1440718646?i=1440718913&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:51.166476+00:00",
+      "method": "track_search"
+    },
+    "wd-Q2070735": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:53.644648+00:00",
+      "method": "track_search"
+    },
+    "wd-Q85357": {
+      "status": "matched",
+      "track_id": 726415832,
+      "provider_title": "Song 2",
+      "provider_artist": "Blur",
+      "album": "Midlife: A Beginner's Guide to Blur",
+      "provider_release_date": "1997-02-10T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/song-2/726415552?i=726415832&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:04:57.025508+00:00",
+      "method": "track_search"
+    },
+    "wd-Q930736": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:04:59.984508+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1338452": {
+      "status": "matched",
+      "track_id": 712767309,
+      "provider_title": "Bitter Sweet Symphony",
+      "provider_artist": "The Verve",
+      "album": "Cruel Intentions (Music from the Original Motion Picture Soundtrack)",
+      "provider_release_date": "1997-06-01T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/bitter-sweet-symphony/712767152?i=712767309&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:03.333715+00:00",
+      "method": "track_search"
+    },
+    "wd-Q696600": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:06.726874+00:00",
+      "method": "track_search"
+    },
+    "wd-Q326246": {
+      "status": "matched",
+      "track_id": 273714346,
+      "provider_title": "Genie In a Bottle",
+      "provider_artist": "Christina Aguilera",
+      "album": "Nice 90's",
+      "provider_release_date": "1999-06-22T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/genie-in-a-bottle/273713978?i=273714346&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:10.112064+00:00",
+      "method": "track_search"
+    },
+    "wd-Q149443": {
+      "status": "matched",
+      "track_id": 258513345,
+      "provider_title": "Say My Name",
+      "provider_artist": "Destiny's Child",
+      "album": "#1's",
+      "provider_release_date": "1999-07-26T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/say-my-name/258513023?i=258513345&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:13.401592+00:00",
+      "method": "track_search"
+    },
+    "wd-Q370983": {
+      "status": "matched",
+      "track_id": 1444156738,
+      "provider_title": "Still D.R.E. (feat. Snoop Dogg)",
+      "provider_artist": "Dr. Dre",
+      "album": "2001",
+      "provider_release_date": "1999-10-13T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/still-d-r-e-feat-snoop-dogg/1444156266?i=1444156738&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:16.509817+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1067880": {
+      "status": "matched",
+      "track_id": 265144699,
+      "provider_title": "Waiting for Tonight",
+      "provider_artist": "Jennifer Lopez",
+      "album": "On The 6",
+      "provider_release_date": "1999-06-01T07:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/waiting-for-tonight/265143164?i=265144699&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:20.095679+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1067069": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:22.961415+00:00",
+      "method": "track_search"
+    },
+    "wd-Q736010": {
+      "status": "matched",
+      "track_id": 319622458,
+      "provider_title": "Cave",
+      "provider_artist": "Muse",
+      "album": "Cave - EP",
+      "provider_release_date": "1999-09-06T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/cave/319622439?i=319622458&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:26.240603+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1036227": {
+      "status": "matched",
+      "track_id": 107631563,
+      "provider_title": "Smooth",
+      "provider_artist": "Santana & Rob Thomas",
+      "album": "iTunes Originals: Rob Thomas",
+      "provider_release_date": "2005-12-27T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/smooth/107631792?i=107631563&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:29.568081+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1057828": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:32.783519+00:00",
+      "method": "track_search"
+    },
+    "wd-Q312122": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:35.853888+00:00",
+      "method": "track_search"
+    },
+    "wd-Q673947": {
+      "status": "matched",
+      "track_id": 1440877090,
+      "provider_title": "In da Club",
+      "provider_artist": "50 Cent",
+      "album": "Best of 50 Cent",
+      "provider_release_date": "2003-01-07T12:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/in-da-club/1440877068?i=1440877090&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:39.389903+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1420378": {
+      "status": "matched",
+      "track_id": 1533513537,
+      "provider_title": "Seven Nation Army",
+      "provider_artist": "The White Stripes",
+      "album": "Elephant",
+      "provider_release_date": "2003-02-17T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/seven-nation-army/1533513536?i=1533513537&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:42.588494+00:00",
+      "method": "track_search"
+    },
+    "wd-Q241339": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:45.882235+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1641812": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:49.105170+00:00",
+      "method": "track_search"
+    },
+    "wd-Q1067025": {
+      "status": "matched",
+      "track_id": 1491226770,
+      "provider_title": "Hollaback Girl",
+      "provider_artist": "Gwen Stefani",
+      "album": "Hollaback Girl - Single",
+      "provider_release_date": "2004-03-22T08:00:00Z",
+      "store_url": "https://music.apple.com/mx/album/hollaback-girl/1491226765?i=1491226770&uo=4",
+      "preview_available": true,
+      "checked_at": "2026-12-22T21:05:52.208289+00:00",
+      "method": "track_search"
+    },
+    "wd-Q787039": {
+      "status": "no_match",
+      "checked_at": "2026-12-22T21:05:55.362957+00:00",
+      "method": "track_search"
     }
   },
   "artist_queries_completed": [
@@ -9140,14 +9893,14 @@
     "Óscar Maydon"
   ],
   "pilot_checked": true,
-  "total_requests": 627,
-  "updated_at": "2026-12-22T21:01:48.851053+00:00",
+  "total_requests": 702,
+  "updated_at": "2026-12-22T21:05:55.365647+00:00",
   "summary": {
     "catalog_tracks": 1000,
-    "mapped_with_preview": 661,
+    "mapped_with_preview": 715,
     "no_preview": 0,
-    "no_exact_match": 207,
-    "pending": 132,
-    "requests": 627
+    "no_exact_match": 228,
+    "pending": 57,
+    "requests": 702
   }
 }
