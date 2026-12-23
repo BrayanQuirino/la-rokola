@@ -1,0 +1,3563 @@
+{
+  "schema_version": "1.0.0",
+  "selection_note": "Curated recognizable-song alternatives, not a measured popularity ranking. Verify against MX provider and preserve tentative provider years.",
+  "artist_aliases": {
+    "Kenshi Yonezu": [
+      "米津玄師"
+    ],
+    "YOASOBI": [
+      "Yoasobi"
+    ],
+    "Aimer": [
+      "エメ"
+    ],
+    "LiSA": [
+      "LiSA"
+    ],
+    "Official HIGE DANdism": [
+      "Official髭男dism"
+    ],
+    "King Gnu": [
+      "King Gnu"
+    ],
+    "Mrs. GREEN APPLE": [
+      "Mrs. GREEN APPLE"
+    ],
+    "back number": [
+      "back number"
+    ],
+    "Radwimps": [
+      "RADWIMPS"
+    ],
+    "ONE OK ROCK": [
+      "ONE OK ROCK"
+    ],
+    "L'Arc-en-Ciel": [
+      "L'Arc〜en〜Ciel"
+    ],
+    "Asian Kung-Fu Generation": [
+      "ASIAN KUNG-FU GENERATION"
+    ],
+    "FLOW": [],
+    "UVERworld": [],
+    "YUI": [],
+    "Hikaru Utada": [
+      "宇多田ヒカル",
+      "Utada Hikaru"
+    ],
+    "Ayumi Hamasaki": [
+      "浜崎あゆみ"
+    ],
+    "Namie Amuro": [
+      "安室奈美恵"
+    ],
+    "Mika Nakashima": [
+      "中島美嘉"
+    ],
+    "Tatsuro Yamashita": [
+      "山下達郎"
+    ],
+    "Mariya Takeuchi": [
+      "竹内まりや"
+    ],
+    "Anri": [
+      "杏里"
+    ],
+    "Miki Matsubara": [
+      "松原みき"
+    ],
+    "Akina Nakamori": [
+      "中森明菜"
+    ],
+    "Seiko Matsuda": [
+      "松田聖子"
+    ],
+    "Yumi Matsutoya": [
+      "松任谷由実",
+      "荒井由実"
+    ],
+    "Spitz": [
+      "スピッツ"
+    ],
+    "Mr.Children": [
+      "Mr.Children"
+    ],
+    "B'z": [
+      "B'z"
+    ],
+    "ZARD": [],
+    "The Blue Hearts": [
+      "THE BLUE HEARTS",
+      "ザ・ブルーハーツ"
+    ],
+    "Ado": [],
+    "Eve": [],
+    "KANA-BOON": [],
+    "Ikimono Gakari": [
+      "いきものがかり",
+      "Ikimonogakari"
+    ],
+    "fripSide": [],
+    "Linked Horizon": [],
+    "Yoko Takahashi": [
+      "高橋洋子"
+    ],
+    "Hironobu Kageyama": [
+      "影山ヒロノブ"
+    ],
+    "MONGOL800": [],
+    "BUMP OF CHICKEN": [],
+    "Perfume": [],
+    "BABYMETAL": [],
+    "Kyary Pamyu Pamyu": [
+      "きゃりーぱみゅぱみゅ"
+    ],
+    "Maldita Vecindad": [
+      "Maldita Vecindad y los Hijos del Quinto Patio"
+    ],
+    "Banda MS de Sergio Lizárraga": [
+      "Banda MS",
+      "Banda MS de Sergio Lizarraga"
+    ],
+    "La Arrolladora Banda El Limón de René Camacho": [
+      "La Arrolladora Banda El Limón"
+    ]
+  },
+  "candidates": [
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "Cómo Te Voy a Olvidar"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "El Listón de Tu Pelo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "17 Años"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "Mis Sentimientos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "Nunca Es Suficiente"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Ángeles Azules",
+      "title": "Entrega de Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Caifanes",
+      "title": "La Negra Tomasa"
+    },
+    {
+      "region": "mexico",
+      "artist": "Caifanes",
+      "title": "Viento"
+    },
+    {
+      "region": "mexico",
+      "artist": "Caifanes",
+      "title": "Afuera"
+    },
+    {
+      "region": "mexico",
+      "artist": "Caifanes",
+      "title": "No Dejes Que..."
+    },
+    {
+      "region": "mexico",
+      "artist": "Caifanes",
+      "title": "Antes de Que Nos Olviden"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "Eres"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "La Ingrata"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "Las Flores"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "El Baile y el Salón"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "Chilanga Banda"
+    },
+    {
+      "region": "mexico",
+      "artist": "Café Tacvba",
+      "title": "Como Te Extraño Mi Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Molotov",
+      "title": "Gimme Tha Power"
+    },
+    {
+      "region": "mexico",
+      "artist": "Molotov",
+      "title": "Frijolero"
+    },
+    {
+      "region": "mexico",
+      "artist": "Molotov",
+      "title": "Puto"
+    },
+    {
+      "region": "mexico",
+      "artist": "Molotov",
+      "title": "Here We Kum"
+    },
+    {
+      "region": "mexico",
+      "artist": "Molotov",
+      "title": "Voto Latino"
+    },
+    {
+      "region": "mexico",
+      "artist": "Panteón Rococó",
+      "title": "La Dosis Perfecta"
+    },
+    {
+      "region": "mexico",
+      "artist": "Panteón Rococó",
+      "title": "La Carencia"
+    },
+    {
+      "region": "mexico",
+      "artist": "Panteón Rococó",
+      "title": "Vendedora de Caricias"
+    },
+    {
+      "region": "mexico",
+      "artist": "Panteón Rococó",
+      "title": "Arréglame el Alma"
+    },
+    {
+      "region": "mexico",
+      "artist": "El Tri",
+      "title": "Triste Canción"
+    },
+    {
+      "region": "mexico",
+      "artist": "El Tri",
+      "title": "Las Piedras Rodantes"
+    },
+    {
+      "region": "mexico",
+      "artist": "El Tri",
+      "title": "Pobre Soñador"
+    },
+    {
+      "region": "mexico",
+      "artist": "El Tri",
+      "title": "A.D.O."
+    },
+    {
+      "region": "mexico",
+      "artist": "Maldita Vecindad",
+      "title": "Pachuco"
+    },
+    {
+      "region": "mexico",
+      "artist": "Maldita Vecindad",
+      "title": "Kumbala"
+    },
+    {
+      "region": "mexico",
+      "artist": "Maldita Vecindad",
+      "title": "Solín"
+    },
+    {
+      "region": "mexico",
+      "artist": "Maldita Vecindad",
+      "title": "Un Gran Circo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tigres del Norte",
+      "title": "La Puerta Negra"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tigres del Norte",
+      "title": "Jefe de Jefes"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tigres del Norte",
+      "title": "La Banda del Carro Rojo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tigres del Norte",
+      "title": "Contrabando y Traición"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tigres del Norte",
+      "title": "La Mesa del Rincón"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tucanes de Tijuana",
+      "title": "La Chona"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tucanes de Tijuana",
+      "title": "El Tucanazo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tucanes de Tijuana",
+      "title": "Mis Tres Viejas"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Tucanes de Tijuana",
+      "title": "Secuestro de Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "title": "El Color de Tus Ojos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "title": "Mi Razón de Ser"
+    },
+    {
+      "region": "mexico",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "title": "Hermosa Experiencia"
+    },
+    {
+      "region": "mexico",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "title": "A Lo Mejor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Intocable",
+      "title": "¿Y Todo Para Qué?"
+    },
+    {
+      "region": "mexico",
+      "artist": "Intocable",
+      "title": "Fuerte No Soy"
+    },
+    {
+      "region": "mexico",
+      "artist": "Intocable",
+      "title": "Sueña"
+    },
+    {
+      "region": "mexico",
+      "artist": "Intocable",
+      "title": "Enséñame a Olvidarte"
+    },
+    {
+      "region": "mexico",
+      "artist": "Intocable",
+      "title": "El Poder de Tus Manos"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Arrolladora Banda El Limón de René Camacho",
+      "title": "Ya Es Muy Tarde"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Arrolladora Banda El Limón de René Camacho",
+      "title": "El Final de Nuestra Historia"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Arrolladora Banda El Limón de René Camacho",
+      "title": "Llamada de Mi Ex"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Arrolladora Banda El Limón de René Camacho",
+      "title": "Entre Beso y Beso"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Tatuajes"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Secreto de Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Eso y Más"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Me Gustas"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Un Idiota"
+    },
+    {
+      "region": "mexico",
+      "artist": "Joan Sebastian",
+      "title": "Juliantla"
+    },
+    {
+      "region": "mexico",
+      "artist": "Vicente Fernández",
+      "title": "Volver Volver"
+    },
+    {
+      "region": "mexico",
+      "artist": "Vicente Fernández",
+      "title": "El Rey"
+    },
+    {
+      "region": "mexico",
+      "artist": "Vicente Fernández",
+      "title": "Mujeres Divinas"
+    },
+    {
+      "region": "mexico",
+      "artist": "Vicente Fernández",
+      "title": "Por Tu Maldito Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Vicente Fernández",
+      "title": "Acá Entre Nos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Pedro Infante",
+      "title": "Amorcito Corazón"
+    },
+    {
+      "region": "mexico",
+      "artist": "Pedro Infante",
+      "title": "Cien Años"
+    },
+    {
+      "region": "mexico",
+      "artist": "Pedro Infante",
+      "title": "Bésame Mucho"
+    },
+    {
+      "region": "mexico",
+      "artist": "Pedro Infante",
+      "title": "No Volveré"
+    },
+    {
+      "region": "mexico",
+      "artist": "Pedro Infante",
+      "title": "La Que Se Fue"
+    },
+    {
+      "region": "mexico",
+      "artist": "Jorge Negrete",
+      "title": "México Lindo y Querido"
+    },
+    {
+      "region": "mexico",
+      "artist": "Jorge Negrete",
+      "title": "Ay Jalisco No Te Rajes"
+    },
+    {
+      "region": "mexico",
+      "artist": "Jorge Negrete",
+      "title": "Ella"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "Camino de Guanajuato"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "Si Nos Dejan"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "El Rey"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "Un Mundo Raro"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "La Media Vuelta"
+    },
+    {
+      "region": "mexico",
+      "artist": "José Alfredo Jiménez",
+      "title": "Que Te Vaya Bonito"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lucha Villa",
+      "title": "No Discutamos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lucha Villa",
+      "title": "Amanecí en Tus Brazos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lucha Villa",
+      "title": "La Llorona"
+    },
+    {
+      "region": "mexico",
+      "artist": "Paquita la del Barrio",
+      "title": "Rata de Dos Patas"
+    },
+    {
+      "region": "mexico",
+      "artist": "Paquita la del Barrio",
+      "title": "Tres Veces Te Engañé"
+    },
+    {
+      "region": "mexico",
+      "artist": "Paquita la del Barrio",
+      "title": "Cheque en Blanco"
+    },
+    {
+      "region": "mexico",
+      "artist": "Yuridia",
+      "title": "Ángel"
+    },
+    {
+      "region": "mexico",
+      "artist": "Yuridia",
+      "title": "Ya Te Olvidé"
+    },
+    {
+      "region": "mexico",
+      "artist": "Yuridia",
+      "title": "Como Yo Nadie Te Ha Amado"
+    },
+    {
+      "region": "mexico",
+      "artist": "Yuridia",
+      "title": "Amigos No por Favor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Yuridia",
+      "title": "Qué Agonía"
+    },
+    {
+      "region": "mexico",
+      "artist": "Reik",
+      "title": "Noviembre Sin Ti"
+    },
+    {
+      "region": "mexico",
+      "artist": "Reik",
+      "title": "Yo Quisiera"
+    },
+    {
+      "region": "mexico",
+      "artist": "Reik",
+      "title": "Creo en Ti"
+    },
+    {
+      "region": "mexico",
+      "artist": "Reik",
+      "title": "Inolvidable"
+    },
+    {
+      "region": "mexico",
+      "artist": "Camila",
+      "title": "Todo Cambió"
+    },
+    {
+      "region": "mexico",
+      "artist": "Camila",
+      "title": "Coleccionista de Canciones"
+    },
+    {
+      "region": "mexico",
+      "artist": "Jesse & Joy",
+      "title": "Espacio Sideral"
+    },
+    {
+      "region": "mexico",
+      "artist": "Jesse & Joy",
+      "title": "Dueles"
+    },
+    {
+      "region": "mexico",
+      "artist": "Natalia Lafourcade",
+      "title": "En el 2000"
+    },
+    {
+      "region": "mexico",
+      "artist": "Natalia Lafourcade",
+      "title": "Nunca Es Suficiente"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "Labios Rotos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "Soñé"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "Vía Láctea"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "Luna"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "No Me Destruyas"
+    },
+    {
+      "region": "mexico",
+      "artist": "Zoé",
+      "title": "Love"
+    },
+    {
+      "region": "mexico",
+      "artist": "Porter",
+      "title": "Espiral"
+    },
+    {
+      "region": "mexico",
+      "artist": "Porter",
+      "title": "Host of a Ghost"
+    },
+    {
+      "region": "mexico",
+      "artist": "Porter",
+      "title": "Huitzil"
+    },
+    {
+      "region": "mexico",
+      "artist": "Kinky",
+      "title": "Más"
+    },
+    {
+      "region": "mexico",
+      "artist": "Kinky",
+      "title": "A Dónde Van los Muertos?"
+    },
+    {
+      "region": "mexico",
+      "artist": "Kinky",
+      "title": "Hasta Quemarnos"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Lupita",
+      "title": "Paquita Disco"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Lupita",
+      "title": "Contrabando y Traición"
+    },
+    {
+      "region": "mexico",
+      "artist": "La Lupita",
+      "title": "Supersónico"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lila Downs",
+      "title": "La Cumbia del Mole"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lila Downs",
+      "title": "Mezcalito"
+    },
+    {
+      "region": "mexico",
+      "artist": "Lila Downs",
+      "title": "Zapata Se Queda"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Claxons",
+      "title": "Antes Que al Mío"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Claxons",
+      "title": "Flores en Febrero"
+    },
+    {
+      "region": "mexico",
+      "artist": "Danna Paola",
+      "title": "Mala Fama"
+    },
+    {
+      "region": "mexico",
+      "artist": "Danna Paola",
+      "title": "Oye Pablo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Danna Paola",
+      "title": "Agüita"
+    },
+    {
+      "region": "mexico",
+      "artist": "Christian Nodal",
+      "title": "Adiós Amor"
+    },
+    {
+      "region": "mexico",
+      "artist": "Christian Nodal",
+      "title": "De los Besos Que Te Di"
+    },
+    {
+      "region": "mexico",
+      "artist": "Christian Nodal",
+      "title": "No Te Contaron Mal"
+    },
+    {
+      "region": "mexico",
+      "artist": "Carín León",
+      "title": "Primera Cita"
+    },
+    {
+      "region": "mexico",
+      "artist": "Carín León",
+      "title": "La Boda del Huitlacoche"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Rieleros del Norte",
+      "title": "El Columpio"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Rieleros del Norte",
+      "title": "Te Quiero Mucho"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Huracanes del Norte",
+      "title": "El Gato de Chihuahua"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Huracanes del Norte",
+      "title": "Nomas Por Tu Culpa"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Cadetes de Linares",
+      "title": "Los Dos Amigos"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Cadetes de Linares",
+      "title": "Una Lágrima y un Recuerdo"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Caminantes",
+      "title": "Supe Perder"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Caminantes",
+      "title": "Para Qué Quieres Volver"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Temerarios",
+      "title": "Tu Última Canción"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Temerarios",
+      "title": "Mi Vida Eres Tú"
+    },
+    {
+      "region": "mexico",
+      "artist": "Los Temerarios",
+      "title": "Ven Porque Te Necesito"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "Lemon"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "KICK BACK"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "Peace Sign"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "LOSER"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "Uma to Shika"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "Pale Blue"
+    },
+    {
+      "region": "japan",
+      "artist": "Kenshi Yonezu",
+      "title": "Flamingo"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Idol"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Gunjou"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Kaibutsu"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Yasashii Suisei"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Tabun"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "Ano Yume wo Nazotte"
+    },
+    {
+      "region": "japan",
+      "artist": "YOASOBI",
+      "title": "RGB"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "Zankyosanka"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "Ref:rain"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "Brave Shine"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "Kataomoi"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "I beg you"
+    },
+    {
+      "region": "japan",
+      "artist": "Aimer",
+      "title": "Ninelie"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "Gurenge"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "Homura"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "Crossing Field"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "Rising Hope"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "Catch the Moment"
+    },
+    {
+      "region": "japan",
+      "artist": "LiSA",
+      "title": "ADAMAS"
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "Pretender"
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "I LOVE..."
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "Cry Baby"
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "Mixed Nuts"
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "Subtitle"
+    },
+    {
+      "region": "japan",
+      "artist": "Official HIGE DANdism",
+      "title": "115 Million Kilometer Film"
+    },
+    {
+      "region": "japan",
+      "artist": "King Gnu",
+      "title": "Hakujitsu"
+    },
+    {
+      "region": "japan",
+      "artist": "King Gnu",
+      "title": "Teenager Forever"
+    },
+    {
+      "region": "japan",
+      "artist": "King Gnu",
+      "title": "Ichizu"
+    },
+    {
+      "region": "japan",
+      "artist": "King Gnu",
+      "title": "SPECIALZ"
+    },
+    {
+      "region": "japan",
+      "artist": "King Gnu",
+      "title": "Sakayume"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Inferno"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Dance Hall"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Ao to Natsu"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Tenbyou no Uta"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Que Sera Sera"
+    },
+    {
+      "region": "japan",
+      "artist": "Mrs. GREEN APPLE",
+      "title": "Magic"
+    },
+    {
+      "region": "japan",
+      "artist": "back number",
+      "title": "Christmas Song"
+    },
+    {
+      "region": "japan",
+      "artist": "back number",
+      "title": "HAPPY BIRTHDAY"
+    },
+    {
+      "region": "japan",
+      "artist": "back number",
+      "title": "Heroine"
+    },
+    {
+      "region": "japan",
+      "artist": "back number",
+      "title": "Takane no Hanako-san"
+    },
+    {
+      "region": "japan",
+      "artist": "back number",
+      "title": "Suiheisen"
+    },
+    {
+      "region": "japan",
+      "artist": "Radwimps",
+      "title": "Zenzenzense"
+    },
+    {
+      "region": "japan",
+      "artist": "Radwimps",
+      "title": "Nandemonaiya"
+    },
+    {
+      "region": "japan",
+      "artist": "Radwimps",
+      "title": "Sparkle"
+    },
+    {
+      "region": "japan",
+      "artist": "Radwimps",
+      "title": "Dream Lantern"
+    },
+    {
+      "region": "japan",
+      "artist": "Radwimps",
+      "title": "Is There Still Anything That Love Can Do?"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "The Beginning"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "Wherever you are"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "Clock Strikes"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "We Are"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "Stand Out Fit In"
+    },
+    {
+      "region": "japan",
+      "artist": "ONE OK ROCK",
+      "title": "Mighty Long Fall"
+    },
+    {
+      "region": "japan",
+      "artist": "L'Arc-en-Ciel",
+      "title": "READY STEADY GO"
+    },
+    {
+      "region": "japan",
+      "artist": "L'Arc-en-Ciel",
+      "title": "Driver's High"
+    },
+    {
+      "region": "japan",
+      "artist": "L'Arc-en-Ciel",
+      "title": "Blurry Eyes"
+    },
+    {
+      "region": "japan",
+      "artist": "L'Arc-en-Ciel",
+      "title": "Flower"
+    },
+    {
+      "region": "japan",
+      "artist": "L'Arc-en-Ciel",
+      "title": "Don't be Afraid"
+    },
+    {
+      "region": "japan",
+      "artist": "Asian Kung-Fu Generation",
+      "title": "Haruka Kanata"
+    },
+    {
+      "region": "japan",
+      "artist": "Asian Kung-Fu Generation",
+      "title": "Re:Re:"
+    },
+    {
+      "region": "japan",
+      "artist": "Asian Kung-Fu Generation",
+      "title": "Blue Train"
+    },
+    {
+      "region": "japan",
+      "artist": "Asian Kung-Fu Generation",
+      "title": "Rock'n Roll, Morning Light Falls on You"
+    },
+    {
+      "region": "japan",
+      "artist": "FLOW",
+      "title": "GO!!!"
+    },
+    {
+      "region": "japan",
+      "artist": "FLOW",
+      "title": "Sign"
+    },
+    {
+      "region": "japan",
+      "artist": "FLOW",
+      "title": "COLORS"
+    },
+    {
+      "region": "japan",
+      "artist": "FLOW",
+      "title": "WORLD END"
+    },
+    {
+      "region": "japan",
+      "artist": "FLOW",
+      "title": "Re:member"
+    },
+    {
+      "region": "japan",
+      "artist": "UVERworld",
+      "title": "D-tecnoLife"
+    },
+    {
+      "region": "japan",
+      "artist": "UVERworld",
+      "title": "CORE PRIDE"
+    },
+    {
+      "region": "japan",
+      "artist": "UVERworld",
+      "title": "Colors of the Heart"
+    },
+    {
+      "region": "japan",
+      "artist": "UVERworld",
+      "title": "Touch off"
+    },
+    {
+      "region": "japan",
+      "artist": "YUI",
+      "title": "again"
+    },
+    {
+      "region": "japan",
+      "artist": "YUI",
+      "title": "Rolling Star"
+    },
+    {
+      "region": "japan",
+      "artist": "YUI",
+      "title": "Good-bye days"
+    },
+    {
+      "region": "japan",
+      "artist": "YUI",
+      "title": "CHE.R.RY"
+    },
+    {
+      "region": "japan",
+      "artist": "YUI",
+      "title": "Life"
+    },
+    {
+      "region": "japan",
+      "artist": "Hikaru Utada",
+      "title": "Automatic"
+    },
+    {
+      "region": "japan",
+      "artist": "Hikaru Utada",
+      "title": "Beautiful World"
+    },
+    {
+      "region": "japan",
+      "artist": "Hikaru Utada",
+      "title": "Flavor Of Life"
+    },
+    {
+      "region": "japan",
+      "artist": "Hikaru Utada",
+      "title": "One Last Kiss"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "SEASONS"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "M"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "Boys & Girls"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "Dearest"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "Voyage"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "Evolution"
+    },
+    {
+      "region": "japan",
+      "artist": "Ayumi Hamasaki",
+      "title": "A Song for XX"
+    },
+    {
+      "region": "japan",
+      "artist": "Namie Amuro",
+      "title": "Hero"
+    },
+    {
+      "region": "japan",
+      "artist": "Namie Amuro",
+      "title": "Baby Don't Cry"
+    },
+    {
+      "region": "japan",
+      "artist": "Namie Amuro",
+      "title": "Chase the Chance"
+    },
+    {
+      "region": "japan",
+      "artist": "Namie Amuro",
+      "title": "Love Story"
+    },
+    {
+      "region": "japan",
+      "artist": "Mika Nakashima",
+      "title": "雪の華"
+    },
+    {
+      "region": "japan",
+      "artist": "Mika Nakashima",
+      "title": "GLAMOROUS SKY"
+    },
+    {
+      "region": "japan",
+      "artist": "Mika Nakashima",
+      "title": "桜色舞うころ"
+    },
+    {
+      "region": "japan",
+      "artist": "Mika Nakashima",
+      "title": "ORION"
+    },
+    {
+      "region": "japan",
+      "artist": "Mika Nakashima",
+      "title": "STARS"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Ride On Time"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Sparkle"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Christmas Eve"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Love Talkin'"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Magic Ways"
+    },
+    {
+      "region": "japan",
+      "artist": "Tatsuro Yamashita",
+      "title": "Futari"
+    },
+    {
+      "region": "japan",
+      "artist": "Mariya Takeuchi",
+      "title": "September"
+    },
+    {
+      "region": "japan",
+      "artist": "Mariya Takeuchi",
+      "title": "駅"
+    },
+    {
+      "region": "japan",
+      "artist": "Mariya Takeuchi",
+      "title": "元気を出して"
+    },
+    {
+      "region": "japan",
+      "artist": "Mariya Takeuchi",
+      "title": "告白"
+    },
+    {
+      "region": "japan",
+      "artist": "Mariya Takeuchi",
+      "title": "家に帰ろう"
+    },
+    {
+      "region": "japan",
+      "artist": "Anri",
+      "title": "悲しみがとまらない"
+    },
+    {
+      "region": "japan",
+      "artist": "Anri",
+      "title": "Remember Summer Days"
+    },
+    {
+      "region": "japan",
+      "artist": "Anri",
+      "title": "I Can't Stop The Loneliness"
+    },
+    {
+      "region": "japan",
+      "artist": "Miki Matsubara",
+      "title": "真夜中のドア〜stay with me"
+    },
+    {
+      "region": "japan",
+      "artist": "Miki Matsubara",
+      "title": "ニートな午後3時"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "DESIRE -情熱-"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "少女A"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "スローモーション"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "飾りじゃないのよ涙は"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "北ウイング"
+    },
+    {
+      "region": "japan",
+      "artist": "Akina Nakamori",
+      "title": "セカンド・ラブ"
+    },
+    {
+      "region": "japan",
+      "artist": "Seiko Matsuda",
+      "title": "赤いスイートピー"
+    },
+    {
+      "region": "japan",
+      "artist": "Seiko Matsuda",
+      "title": "青い珊瑚礁"
+    },
+    {
+      "region": "japan",
+      "artist": "Seiko Matsuda",
+      "title": "渚のバルコニー"
+    },
+    {
+      "region": "japan",
+      "artist": "Seiko Matsuda",
+      "title": "夏の扉"
+    },
+    {
+      "region": "japan",
+      "artist": "Seiko Matsuda",
+      "title": "あなたに逢いたくて"
+    },
+    {
+      "region": "japan",
+      "artist": "Yumi Matsutoya",
+      "title": "ルージュの伝言"
+    },
+    {
+      "region": "japan",
+      "artist": "Yumi Matsutoya",
+      "title": "やさしさに包まれたなら"
+    },
+    {
+      "region": "japan",
+      "artist": "Yumi Matsutoya",
+      "title": "卒業写真"
+    },
+    {
+      "region": "japan",
+      "artist": "Yumi Matsutoya",
+      "title": "春よ、来い"
+    },
+    {
+      "region": "japan",
+      "artist": "Yumi Matsutoya",
+      "title": "真夏の夜の夢"
+    },
+    {
+      "region": "japan",
+      "artist": "Spitz",
+      "title": "チェリー"
+    },
+    {
+      "region": "japan",
+      "artist": "Spitz",
+      "title": "ロビンソン"
+    },
+    {
+      "region": "japan",
+      "artist": "Spitz",
+      "title": "空も飛べるはず"
+    },
+    {
+      "region": "japan",
+      "artist": "Spitz",
+      "title": "楓"
+    },
+    {
+      "region": "japan",
+      "artist": "Spitz",
+      "title": "スパイダー"
+    },
+    {
+      "region": "japan",
+      "artist": "Mr.Children",
+      "title": "Tomorrow never knows"
+    },
+    {
+      "region": "japan",
+      "artist": "Mr.Children",
+      "title": "innocent world"
+    },
+    {
+      "region": "japan",
+      "artist": "Mr.Children",
+      "title": "名もなき詩"
+    },
+    {
+      "region": "japan",
+      "artist": "Mr.Children",
+      "title": "HANABI"
+    },
+    {
+      "region": "japan",
+      "artist": "Mr.Children",
+      "title": "Sign"
+    },
+    {
+      "region": "japan",
+      "artist": "B'z",
+      "title": "ultra soul"
+    },
+    {
+      "region": "japan",
+      "artist": "B'z",
+      "title": "LOVE PHANTOM"
+    },
+    {
+      "region": "japan",
+      "artist": "B'z",
+      "title": "いつかのメリークリスマス"
+    },
+    {
+      "region": "japan",
+      "artist": "B'z",
+      "title": "愛のままにわがままに 僕は君だけを傷つけない"
+    },
+    {
+      "region": "japan",
+      "artist": "ZARD",
+      "title": "負けないで"
+    },
+    {
+      "region": "japan",
+      "artist": "ZARD",
+      "title": "揺れる想い"
+    },
+    {
+      "region": "japan",
+      "artist": "ZARD",
+      "title": "心を開いて"
+    },
+    {
+      "region": "japan",
+      "artist": "ZARD",
+      "title": "マイ フレンド"
+    },
+    {
+      "region": "japan",
+      "artist": "ZARD",
+      "title": "Don't you see!"
+    },
+    {
+      "region": "japan",
+      "artist": "The Blue Hearts",
+      "title": "リンダ リンダ"
+    },
+    {
+      "region": "japan",
+      "artist": "The Blue Hearts",
+      "title": "TRAIN-TRAIN"
+    },
+    {
+      "region": "japan",
+      "artist": "The Blue Hearts",
+      "title": "情熱の薔薇"
+    },
+    {
+      "region": "japan",
+      "artist": "The Blue Hearts",
+      "title": "人にやさしく"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "Usseewa"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "Odo"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "New Genesis"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "Show"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "Gira Gira"
+    },
+    {
+      "region": "japan",
+      "artist": "Ado",
+      "title": "I'm a Controversy"
+    },
+    {
+      "region": "japan",
+      "artist": "Eve",
+      "title": "Kaikai Kitan"
+    },
+    {
+      "region": "japan",
+      "artist": "Eve",
+      "title": "Dramaturgy"
+    },
+    {
+      "region": "japan",
+      "artist": "Eve",
+      "title": "Last Dance"
+    },
+    {
+      "region": "japan",
+      "artist": "Eve",
+      "title": "Outsider"
+    },
+    {
+      "region": "japan",
+      "artist": "Eve",
+      "title": "Fight Song"
+    },
+    {
+      "region": "japan",
+      "artist": "KANA-BOON",
+      "title": "Silhouette"
+    },
+    {
+      "region": "japan",
+      "artist": "KANA-BOON",
+      "title": "ないものねだり"
+    },
+    {
+      "region": "japan",
+      "artist": "KANA-BOON",
+      "title": "Fighter"
+    },
+    {
+      "region": "japan",
+      "artist": "Ikimono Gakari",
+      "title": "ブルーバード"
+    },
+    {
+      "region": "japan",
+      "artist": "Ikimono Gakari",
+      "title": "ありがとう"
+    },
+    {
+      "region": "japan",
+      "artist": "Ikimono Gakari",
+      "title": "YELL"
+    },
+    {
+      "region": "japan",
+      "artist": "Ikimono Gakari",
+      "title": "SAKURA"
+    },
+    {
+      "region": "japan",
+      "artist": "Ikimono Gakari",
+      "title": "気まぐれロマンティック"
+    },
+    {
+      "region": "japan",
+      "artist": "fripSide",
+      "title": "LEVEL5-judgelight-"
+    },
+    {
+      "region": "japan",
+      "artist": "fripSide",
+      "title": "sister's noise"
+    },
+    {
+      "region": "japan",
+      "artist": "Linked Horizon",
+      "title": "紅蓮の弓矢"
+    },
+    {
+      "region": "japan",
+      "artist": "Linked Horizon",
+      "title": "心臓を捧げよ!"
+    },
+    {
+      "region": "japan",
+      "artist": "Linked Horizon",
+      "title": "自由の翼"
+    },
+    {
+      "region": "japan",
+      "artist": "Yoko Takahashi",
+      "title": "残酷な天使のテーゼ"
+    },
+    {
+      "region": "japan",
+      "artist": "Yoko Takahashi",
+      "title": "魂のルフラン"
+    },
+    {
+      "region": "japan",
+      "artist": "Hironobu Kageyama",
+      "title": "WE GOTTA POWER"
+    },
+    {
+      "region": "japan",
+      "artist": "Hironobu Kageyama",
+      "title": "僕達は天使だった"
+    },
+    {
+      "region": "japan",
+      "artist": "MONGOL800",
+      "title": "小さな恋のうた"
+    },
+    {
+      "region": "japan",
+      "artist": "MONGOL800",
+      "title": "あなたに"
+    },
+    {
+      "region": "japan",
+      "artist": "BUMP OF CHICKEN",
+      "title": "天体観測"
+    },
+    {
+      "region": "japan",
+      "artist": "BUMP OF CHICKEN",
+      "title": "カルマ"
+    },
+    {
+      "region": "japan",
+      "artist": "BUMP OF CHICKEN",
+      "title": "ray"
+    },
+    {
+      "region": "japan",
+      "artist": "BUMP OF CHICKEN",
+      "title": "ハルジオン"
+    },
+    {
+      "region": "japan",
+      "artist": "BUMP OF CHICKEN",
+      "title": "アカシア"
+    },
+    {
+      "region": "japan",
+      "artist": "Perfume",
+      "title": "ポリリズム"
+    },
+    {
+      "region": "japan",
+      "artist": "Perfume",
+      "title": "チョコレイト・ディスコ"
+    },
+    {
+      "region": "japan",
+      "artist": "Perfume",
+      "title": "レーザービーム"
+    },
+    {
+      "region": "japan",
+      "artist": "Perfume",
+      "title": "FLASH"
+    },
+    {
+      "region": "japan",
+      "artist": "Perfume",
+      "title": "Dream Fighter"
+    },
+    {
+      "region": "japan",
+      "artist": "BABYMETAL",
+      "title": "Gimme chocolate!!"
+    },
+    {
+      "region": "japan",
+      "artist": "BABYMETAL",
+      "title": "KARATE"
+    },
+    {
+      "region": "japan",
+      "artist": "BABYMETAL",
+      "title": "PA PA YA!!"
+    },
+    {
+      "region": "japan",
+      "artist": "BABYMETAL",
+      "title": "Megitsune"
+    },
+    {
+      "region": "japan",
+      "artist": "Kyary Pamyu Pamyu",
+      "title": "PONPONPON"
+    },
+    {
+      "region": "japan",
+      "artist": "Kyary Pamyu Pamyu",
+      "title": "つけまつける"
+    },
+    {
+      "region": "japan",
+      "artist": "Kyary Pamyu Pamyu",
+      "title": "にんじゃりばんばん"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Soda Stereo",
+      "title": "Persiana Americana"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Soda Stereo",
+      "title": "Nada Personal"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Soda Stereo",
+      "title": "Trátame Suavemente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gustavo Cerati",
+      "title": "Crimen"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gustavo Cerati",
+      "title": "Puente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gustavo Cerati",
+      "title": "Adiós"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gustavo Cerati",
+      "title": "Lago en el Cielo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Enanitos Verdes",
+      "title": "Lamento Boliviano"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Enanitos Verdes",
+      "title": "La Muralla Verde"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Enanitos Verdes",
+      "title": "Guitarras Blancas"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Enanitos Verdes",
+      "title": "Amores Lejanos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Enanitos Verdes",
+      "title": "Luz de Día"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Fabulosos Cadillacs",
+      "title": "Matador"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Fabulosos Cadillacs",
+      "title": "Mal Bicho"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Fabulosos Cadillacs",
+      "title": "Vasos Vacíos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Fabulosos Cadillacs",
+      "title": "Siguiendo la Luna"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Fabulosos Cadillacs",
+      "title": "El Satánico Dr. Cadillac"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Auténticos Decadentes",
+      "title": "La Guitarra"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Auténticos Decadentes",
+      "title": "Corazón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Auténticos Decadentes",
+      "title": "Loco (Tu Forma de Ser)"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Auténticos Decadentes",
+      "title": "Como Me Voy a Olvidar"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Andrés Calamaro",
+      "title": "Flaca"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Andrés Calamaro",
+      "title": "Te Quiero Igual"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Andrés Calamaro",
+      "title": "Paloma"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Andrés Calamaro",
+      "title": "Crímenes Perfectos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Fito Páez",
+      "title": "El Amor Después del Amor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Fito Páez",
+      "title": "Mariposa Tecknicolor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Fito Páez",
+      "title": "11 y 6"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Fito Páez",
+      "title": "A Rodar Mi Vida"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Charly García",
+      "title": "Demoliendo Hoteles"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Charly García",
+      "title": "No Voy en Tren"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Charly García",
+      "title": "Los Dinosaurios"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Charly García",
+      "title": "Cerca de la Revolución"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héroes del Silencio",
+      "title": "Entre Dos Tierras"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héroes del Silencio",
+      "title": "Maldito Duende"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héroes del Silencio",
+      "title": "La Chispa Adecuada"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héroes del Silencio",
+      "title": "Avalancha"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Bunbury",
+      "title": "Aunque No Sea Conmigo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Bunbury",
+      "title": "Lady Blue"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Bunbury",
+      "title": "Infinito"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mecano",
+      "title": "Cruz de Navajas"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mecano",
+      "title": "Me Cuesta Tanto Olvidarte"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mecano",
+      "title": "Maquillaje"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Hombres G",
+      "title": "Marta Tiene un Marcapasos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Hombres G",
+      "title": "Te Quiero"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "La Oreja de Van Gogh",
+      "title": "Rosas"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "La Oreja de Van Gogh",
+      "title": "La Playa"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "La Oreja de Van Gogh",
+      "title": "Puedes Contar Conmigo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "La Oreja de Van Gogh",
+      "title": "20 de Enero"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "La Oreja de Van Gogh",
+      "title": "Cuídate"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "El Canto del Loco",
+      "title": "Zapatillas"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "El Canto del Loco",
+      "title": "Peter Pan"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "El Canto del Loco",
+      "title": "Besos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "El Canto del Loco",
+      "title": "Volverá"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Estopa",
+      "title": "Como Camarón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Estopa",
+      "title": "La Raja de Tu Falda"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Estopa",
+      "title": "Tu Calorro"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Estopa",
+      "title": "Vino Tinto"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Jarabe de Palo",
+      "title": "Depende"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Jarabe de Palo",
+      "title": "Bonito"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Jarabe de Palo",
+      "title": "Agua"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Juanes",
+      "title": "Me Enamora"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Carlos Vives",
+      "title": "Fruta Fresca"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Carlos Vives",
+      "title": "Carito"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Carlos Vives",
+      "title": "Pa' Mayte"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Carlos Vives",
+      "title": "Volví a Nacer"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Shakira",
+      "title": "Antología"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Shakira",
+      "title": "Suerte"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Shakira",
+      "title": "Las de la Intuición"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ricky Martin",
+      "title": "La Copa de la Vida"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ricky Martin",
+      "title": "Livin' la Vida Loca"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ricky Martin",
+      "title": "Vuelve"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ricky Martin",
+      "title": "A Medio Vivir"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Alejandro Sanz",
+      "title": "Amiga Mía"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Alejandro Sanz",
+      "title": "Mi Soledad y Yo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Alejandro Sanz",
+      "title": "Y, ¿Si Fuera Ella?"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Alejandro Sanz",
+      "title": "Desde Cuándo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Iglesias",
+      "title": "Bailando"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Iglesias",
+      "title": "Héroe"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Iglesias",
+      "title": "Nunca Te Olvidaré"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Enrique Iglesias",
+      "title": "Duele el Corazón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Chayanne",
+      "title": "Torero"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Chayanne",
+      "title": "Tiempo de Vals"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Chayanne",
+      "title": "Dejaría Todo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Chayanne",
+      "title": "Y Tú Te Vas"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Chayanne",
+      "title": "Un Siglo Sin Ti"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Luis Fonsi",
+      "title": "No Me Doy Por Vencido"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Luis Fonsi",
+      "title": "Aquí Estoy Yo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Luis Fonsi",
+      "title": "Imagíname Sin Ti"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Luis Fonsi",
+      "title": "Échame la Culpa"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Marc Anthony",
+      "title": "Vivir Mi Vida"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Marc Anthony",
+      "title": "Valió la Pena"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Marc Anthony",
+      "title": "Ahora Quién"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Marc Anthony",
+      "title": "Tu Amor Me Hace Bien"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Marc Anthony",
+      "title": "Y Hubo Alguien"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Celia Cruz",
+      "title": "La Vida Es un Carnaval"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Celia Cruz",
+      "title": "La Negra Tiene Tumbao"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Celia Cruz",
+      "title": "Ríe y Llora"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héctor Lavoe",
+      "title": "El Cantante"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héctor Lavoe",
+      "title": "Periódico de Ayer"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héctor Lavoe",
+      "title": "Mi Gente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Héctor Lavoe",
+      "title": "Aguanilé"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Rubén Blades",
+      "title": "Pedro Navaja"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Rubén Blades",
+      "title": "Plástico"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Rubén Blades",
+      "title": "Amor y Control"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Rubén Blades",
+      "title": "Decisiones"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Willie Colón",
+      "title": "Idilio"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Willie Colón",
+      "title": "Gitana"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Willie Colón",
+      "title": "El Gran Varón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Willie Colón",
+      "title": "Talento de Televisión"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Gasolina"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Lo Que Pasó, Pasó"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Rompe"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Limbo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Dura"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Daddy Yankee",
+      "title": "Ella Me Levantó"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Don Omar",
+      "title": "Danza Kuduro"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Don Omar",
+      "title": "Dile"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Don Omar",
+      "title": "Pobre Diabla"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Don Omar",
+      "title": "Salió el Sol"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Don Omar",
+      "title": "Taboo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Wisin & Yandel",
+      "title": "Rakata"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Wisin & Yandel",
+      "title": "Pam Pam"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Wisin & Yandel",
+      "title": "Noche de Sexo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Wisin & Yandel",
+      "title": "Abusadora"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Aventura",
+      "title": "Mi Corazoncito"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Aventura",
+      "title": "Un Beso"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Aventura",
+      "title": "Dile al Amor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Romeo Santos",
+      "title": "Propuesta Indecente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Romeo Santos",
+      "title": "Eres Mía"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Romeo Santos",
+      "title": "Promise"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Bad Bunny",
+      "title": "Tití Me Preguntó"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Bad Bunny",
+      "title": "Moscow Mule"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Bad Bunny",
+      "title": "Dákiti"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Bad Bunny",
+      "title": "Yo Perreo Sola"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Bad Bunny",
+      "title": "Callaíta"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Karol G",
+      "title": "Bichota"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Karol G",
+      "title": "Provenza"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Karol G",
+      "title": "Mi Ex Tenía Razón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Karol G",
+      "title": "Amargura"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "J Balvin",
+      "title": "Mi Gente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "J Balvin",
+      "title": "Ginza"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "J Balvin",
+      "title": "Ay Vamos"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "J Balvin",
+      "title": "Safari"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Calle 13",
+      "title": "Atrévete-Te-Te"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Calle 13",
+      "title": "Latinoamérica"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Calle 13",
+      "title": "La Vuelta al Mundo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Calle 13",
+      "title": "No Hay Nadie Como Tú"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Prisioneros",
+      "title": "El Baile de los Que Sobran"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Prisioneros",
+      "title": "Tren al Sur"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Prisioneros",
+      "title": "Estrechez de Corazón"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Prisioneros",
+      "title": "Sexo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Bunkers",
+      "title": "Llueve Sobre la Ciudad"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Bunkers",
+      "title": "Bailando Solo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Bunkers",
+      "title": "Miño"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mon Laferte",
+      "title": "Tu Falta de Querer"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mon Laferte",
+      "title": "Amárrame"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Mon Laferte",
+      "title": "Mi Buen Amor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ráfaga",
+      "title": "Mentirosa"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ráfaga",
+      "title": "Una Cerveza"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Ráfaga",
+      "title": "La Luna y Tú"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gilda",
+      "title": "No Me Arrepiento de Este Amor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gilda",
+      "title": "Fuiste"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Gilda",
+      "title": "Corazón Valiente"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Palmeras",
+      "title": "El Bombón Asesino"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Los Palmeras",
+      "title": "Olvídala"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Raphael",
+      "title": "Yo Soy Aquel"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Raphael",
+      "title": "Mi Gran Noche"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Raphael",
+      "title": "Como Yo Te Amo"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Raphael",
+      "title": "Digan lo Que Digan"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Nino Bravo",
+      "title": "Un Beso y una Flor"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Nino Bravo",
+      "title": "Libre"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Nino Bravo",
+      "title": "Te Quiero, Te Quiero"
+    },
+    {
+      "region": "latin_spain",
+      "artist": "Nino Bravo",
+      "title": "Noelia"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Hey Jude"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Yesterday"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Let It Be"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Here Comes the Sun"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Come Together"
+    },
+    {
+      "region": "international",
+      "artist": "The Beatles",
+      "title": "Something"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "Don't Stop Me Now"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "We Will Rock You"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "We Are the Champions"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "Another One Bites the Dust"
+    },
+    {
+      "region": "international",
+      "artist": "Queen",
+      "title": "Under Pressure"
+    },
+    {
+      "region": "international",
+      "artist": "ABBA",
+      "title": "Dancing Queen"
+    },
+    {
+      "region": "international",
+      "artist": "ABBA",
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)"
+    },
+    {
+      "region": "international",
+      "artist": "ABBA",
+      "title": "The Winner Takes It All"
+    },
+    {
+      "region": "international",
+      "artist": "ABBA",
+      "title": "Take a Chance on Me"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Billie Jean"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Thriller"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Smooth Criminal"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Bad"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Black or White"
+    },
+    {
+      "region": "international",
+      "artist": "Michael Jackson",
+      "title": "Man in the Mirror"
+    },
+    {
+      "region": "international",
+      "artist": "Elvis Presley",
+      "title": "Jailhouse Rock"
+    },
+    {
+      "region": "international",
+      "artist": "Elvis Presley",
+      "title": "Can't Help Falling in Love"
+    },
+    {
+      "region": "international",
+      "artist": "Elvis Presley",
+      "title": "Hound Dog"
+    },
+    {
+      "region": "international",
+      "artist": "Elvis Presley",
+      "title": "Suspicious Minds"
+    },
+    {
+      "region": "international",
+      "artist": "The Rolling Stones",
+      "title": "(I Can't Get No) Satisfaction"
+    },
+    {
+      "region": "international",
+      "artist": "The Rolling Stones",
+      "title": "Angie"
+    },
+    {
+      "region": "international",
+      "artist": "The Rolling Stones",
+      "title": "Start Me Up"
+    },
+    {
+      "region": "international",
+      "artist": "Fleetwood Mac",
+      "title": "Dreams"
+    },
+    {
+      "region": "international",
+      "artist": "Fleetwood Mac",
+      "title": "Go Your Own Way"
+    },
+    {
+      "region": "international",
+      "artist": "Fleetwood Mac",
+      "title": "The Chain"
+    },
+    {
+      "region": "international",
+      "artist": "Fleetwood Mac",
+      "title": "Everywhere"
+    },
+    {
+      "region": "international",
+      "artist": "Fleetwood Mac",
+      "title": "Landslide"
+    },
+    {
+      "region": "international",
+      "artist": "Bee Gees",
+      "title": "Stayin' Alive"
+    },
+    {
+      "region": "international",
+      "artist": "Bee Gees",
+      "title": "How Deep Is Your Love"
+    },
+    {
+      "region": "international",
+      "artist": "Bee Gees",
+      "title": "Night Fever"
+    },
+    {
+      "region": "international",
+      "artist": "Bee Gees",
+      "title": "More Than a Woman"
+    },
+    {
+      "region": "international",
+      "artist": "David Bowie",
+      "title": "Heroes"
+    },
+    {
+      "region": "international",
+      "artist": "David Bowie",
+      "title": "Let's Dance"
+    },
+    {
+      "region": "international",
+      "artist": "Elton John",
+      "title": "Your Song"
+    },
+    {
+      "region": "international",
+      "artist": "Elton John",
+      "title": "Rocket Man"
+    },
+    {
+      "region": "international",
+      "artist": "Elton John",
+      "title": "I'm Still Standing"
+    },
+    {
+      "region": "international",
+      "artist": "Elton John",
+      "title": "Crocodile Rock"
+    },
+    {
+      "region": "international",
+      "artist": "Whitney Houston",
+      "title": "I Wanna Dance with Somebody"
+    },
+    {
+      "region": "international",
+      "artist": "Whitney Houston",
+      "title": "I Will Always Love You"
+    },
+    {
+      "region": "international",
+      "artist": "Whitney Houston",
+      "title": "How Will I Know"
+    },
+    {
+      "region": "international",
+      "artist": "Whitney Houston",
+      "title": "Greatest Love of All"
+    },
+    {
+      "region": "international",
+      "artist": "Madonna",
+      "title": "Like a Virgin"
+    },
+    {
+      "region": "international",
+      "artist": "Madonna",
+      "title": "Material Girl"
+    },
+    {
+      "region": "international",
+      "artist": "Madonna",
+      "title": "Vogue"
+    },
+    {
+      "region": "international",
+      "artist": "Madonna",
+      "title": "Hung Up"
+    },
+    {
+      "region": "international",
+      "artist": "Cyndi Lauper",
+      "title": "Girls Just Want to Have Fun"
+    },
+    {
+      "region": "international",
+      "artist": "Cyndi Lauper",
+      "title": "Time After Time"
+    },
+    {
+      "region": "international",
+      "artist": "Cyndi Lauper",
+      "title": "True Colors"
+    },
+    {
+      "region": "international",
+      "artist": "a-ha",
+      "title": "Take On Me"
+    },
+    {
+      "region": "international",
+      "artist": "a-ha",
+      "title": "The Sun Always Shines on T.V."
+    },
+    {
+      "region": "international",
+      "artist": "Tears for Fears",
+      "title": "Everybody Wants to Rule the World"
+    },
+    {
+      "region": "international",
+      "artist": "Tears for Fears",
+      "title": "Shout"
+    },
+    {
+      "region": "international",
+      "artist": "Tears for Fears",
+      "title": "Head Over Heels"
+    },
+    {
+      "region": "international",
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (Are Made of This)"
+    },
+    {
+      "region": "international",
+      "artist": "Eurythmics",
+      "title": "Here Comes the Rain Again"
+    },
+    {
+      "region": "international",
+      "artist": "The Police",
+      "title": "Roxanne"
+    },
+    {
+      "region": "international",
+      "artist": "The Police",
+      "title": "Message in a Bottle"
+    },
+    {
+      "region": "international",
+      "artist": "Bon Jovi",
+      "title": "It's My Life"
+    },
+    {
+      "region": "international",
+      "artist": "Bon Jovi",
+      "title": "Always"
+    },
+    {
+      "region": "international",
+      "artist": "Guns N' Roses",
+      "title": "Sweet Child O' Mine"
+    },
+    {
+      "region": "international",
+      "artist": "Guns N' Roses",
+      "title": "Welcome to the Jungle"
+    },
+    {
+      "region": "international",
+      "artist": "Guns N' Roses",
+      "title": "November Rain"
+    },
+    {
+      "region": "international",
+      "artist": "Guns N' Roses",
+      "title": "Paradise City"
+    },
+    {
+      "region": "international",
+      "artist": "Nirvana",
+      "title": "Smells Like Teen Spirit"
+    },
+    {
+      "region": "international",
+      "artist": "Nirvana",
+      "title": "Come As You Are"
+    },
+    {
+      "region": "international",
+      "artist": "Nirvana",
+      "title": "Lithium"
+    },
+    {
+      "region": "international",
+      "artist": "Radiohead",
+      "title": "High and Dry"
+    },
+    {
+      "region": "international",
+      "artist": "Oasis",
+      "title": "Wonderwall"
+    },
+    {
+      "region": "international",
+      "artist": "Oasis",
+      "title": "Don't Look Back in Anger"
+    },
+    {
+      "region": "international",
+      "artist": "Oasis",
+      "title": "Champagne Supernova"
+    },
+    {
+      "region": "international",
+      "artist": "Oasis",
+      "title": "Live Forever"
+    },
+    {
+      "region": "international",
+      "artist": "Coldplay",
+      "title": "Viva La Vida"
+    },
+    {
+      "region": "international",
+      "artist": "Coldplay",
+      "title": "Fix You"
+    },
+    {
+      "region": "international",
+      "artist": "Coldplay",
+      "title": "Paradise"
+    },
+    {
+      "region": "international",
+      "artist": "Linkin Park",
+      "title": "Somewhere I Belong"
+    },
+    {
+      "region": "international",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Californication"
+    },
+    {
+      "region": "international",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Otherside"
+    },
+    {
+      "region": "international",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Can't Stop"
+    },
+    {
+      "region": "international",
+      "artist": "The Cranberries",
+      "title": "Zombie"
+    },
+    {
+      "region": "international",
+      "artist": "The Cranberries",
+      "title": "Linger"
+    },
+    {
+      "region": "international",
+      "artist": "The Cranberries",
+      "title": "Dreams"
+    },
+    {
+      "region": "international",
+      "artist": "The Cranberries",
+      "title": "Ode to My Family"
+    },
+    {
+      "region": "international",
+      "artist": "Blur",
+      "title": "Girls & Boys"
+    },
+    {
+      "region": "international",
+      "artist": "Blur",
+      "title": "Coffee & TV"
+    },
+    {
+      "region": "international",
+      "artist": "Daft Punk",
+      "title": "One More Time"
+    },
+    {
+      "region": "international",
+      "artist": "Daft Punk",
+      "title": "Around the World"
+    },
+    {
+      "region": "international",
+      "artist": "Daft Punk",
+      "title": "Harder, Better, Faster, Stronger"
+    },
+    {
+      "region": "international",
+      "artist": "Daft Punk",
+      "title": "Get Lucky"
+    },
+    {
+      "region": "international",
+      "artist": "Gorillaz",
+      "title": "Clint Eastwood"
+    },
+    {
+      "region": "international",
+      "artist": "Gorillaz",
+      "title": "Feel Good Inc."
+    },
+    {
+      "region": "international",
+      "artist": "Gorillaz",
+      "title": "DARE"
+    },
+    {
+      "region": "international",
+      "artist": "Gorillaz",
+      "title": "On Melancholy Hill"
+    },
+    {
+      "region": "international",
+      "artist": "Britney Spears",
+      "title": "Baby One More Time"
+    },
+    {
+      "region": "international",
+      "artist": "Britney Spears",
+      "title": "Oops!...I Did It Again"
+    },
+    {
+      "region": "international",
+      "artist": "Britney Spears",
+      "title": "Gimme More"
+    },
+    {
+      "region": "international",
+      "artist": "Backstreet Boys",
+      "title": "I Want It That Way"
+    },
+    {
+      "region": "international",
+      "artist": "Backstreet Boys",
+      "title": "Everybody (Backstreet's Back)"
+    },
+    {
+      "region": "international",
+      "artist": "Backstreet Boys",
+      "title": "As Long as You Love Me"
+    },
+    {
+      "region": "international",
+      "artist": "Backstreet Boys",
+      "title": "Larger Than Life"
+    },
+    {
+      "region": "international",
+      "artist": "Spice Girls",
+      "title": "Wannabe"
+    },
+    {
+      "region": "international",
+      "artist": "Spice Girls",
+      "title": "Say You'll Be There"
+    },
+    {
+      "region": "international",
+      "artist": "Spice Girls",
+      "title": "2 Become 1"
+    },
+    {
+      "region": "international",
+      "artist": "Katy Perry",
+      "title": "Firework"
+    },
+    {
+      "region": "international",
+      "artist": "Katy Perry",
+      "title": "Teenage Dream"
+    },
+    {
+      "region": "international",
+      "artist": "Katy Perry",
+      "title": "Roar"
+    },
+    {
+      "region": "international",
+      "artist": "Katy Perry",
+      "title": "California Gurls"
+    },
+    {
+      "region": "international",
+      "artist": "Lady Gaga",
+      "title": "Poker Face"
+    },
+    {
+      "region": "international",
+      "artist": "Lady Gaga",
+      "title": "Born This Way"
+    },
+    {
+      "region": "international",
+      "artist": "Lady Gaga",
+      "title": "Just Dance"
+    },
+    {
+      "region": "international",
+      "artist": "Lady Gaga",
+      "title": "Shallow"
+    },
+    {
+      "region": "international",
+      "artist": "Adele",
+      "title": "Rolling in the Deep"
+    },
+    {
+      "region": "international",
+      "artist": "Adele",
+      "title": "Set Fire to the Rain"
+    },
+    {
+      "region": "international",
+      "artist": "Bruno Mars",
+      "title": "Just the Way You Are"
+    },
+    {
+      "region": "international",
+      "artist": "Bruno Mars",
+      "title": "When I Was Your Man"
+    },
+    {
+      "region": "international",
+      "artist": "Bruno Mars",
+      "title": "Grenade"
+    },
+    {
+      "region": "international",
+      "artist": "Rihanna",
+      "title": "Umbrella"
+    },
+    {
+      "region": "international",
+      "artist": "Rihanna",
+      "title": "Diamonds"
+    },
+    {
+      "region": "international",
+      "artist": "Rihanna",
+      "title": "We Found Love"
+    },
+    {
+      "region": "international",
+      "artist": "Rihanna",
+      "title": "Don't Stop the Music"
+    },
+    {
+      "region": "international",
+      "artist": "Taylor Swift",
+      "title": "Love Story"
+    },
+    {
+      "region": "international",
+      "artist": "Taylor Swift",
+      "title": "You Belong with Me"
+    },
+    {
+      "region": "international",
+      "artist": "Taylor Swift",
+      "title": "Shake It Off"
+    },
+    {
+      "region": "international",
+      "artist": "Taylor Swift",
+      "title": "Anti-Hero"
+    },
+    {
+      "region": "international",
+      "artist": "The Weeknd",
+      "title": "Starboy"
+    },
+    {
+      "region": "international",
+      "artist": "The Weeknd",
+      "title": "Save Your Tears"
+    },
+    {
+      "region": "international",
+      "artist": "The Weeknd",
+      "title": "Can't Feel My Face"
+    },
+    {
+      "region": "international",
+      "artist": "Dua Lipa",
+      "title": "New Rules"
+    },
+    {
+      "region": "international",
+      "artist": "Dua Lipa",
+      "title": "Don't Start Now"
+    },
+    {
+      "region": "international",
+      "artist": "Dua Lipa",
+      "title": "Levitating"
+    },
+    {
+      "region": "international",
+      "artist": "Dua Lipa",
+      "title": "Physical"
+    },
+    {
+      "region": "international",
+      "artist": "Ed Sheeran",
+      "title": "Thinking Out Loud"
+    },
+    {
+      "region": "international",
+      "artist": "Ed Sheeran",
+      "title": "Perfect"
+    },
+    {
+      "region": "international",
+      "artist": "Ed Sheeran",
+      "title": "Photograph"
+    },
+    {
+      "region": "international",
+      "artist": "Billie Eilish",
+      "title": "bad guy"
+    },
+    {
+      "region": "international",
+      "artist": "Billie Eilish",
+      "title": "everything i wanted"
+    },
+    {
+      "region": "international",
+      "artist": "Billie Eilish",
+      "title": "Happier Than Ever"
+    },
+    {
+      "region": "international",
+      "artist": "Billie Eilish",
+      "title": "BIRDS OF A FEATHER"
+    },
+    {
+      "region": "international",
+      "artist": "Imagine Dragons",
+      "title": "Radioactive"
+    },
+    {
+      "region": "international",
+      "artist": "Imagine Dragons",
+      "title": "Demons"
+    },
+    {
+      "region": "international",
+      "artist": "Imagine Dragons",
+      "title": "Believer"
+    },
+    {
+      "region": "international",
+      "artist": "Imagine Dragons",
+      "title": "Thunder"
+    },
+    {
+      "region": "international",
+      "artist": "BTS",
+      "title": "Butter"
+    },
+    {
+      "region": "international",
+      "artist": "BTS",
+      "title": "Boy With Luv"
+    },
+    {
+      "region": "international",
+      "artist": "BTS",
+      "title": "DNA"
+    },
+    {
+      "region": "international",
+      "artist": "BLACKPINK",
+      "title": "DDU-DU DDU-DU"
+    },
+    {
+      "region": "international",
+      "artist": "BLACKPINK",
+      "title": "Kill This Love"
+    },
+    {
+      "region": "international",
+      "artist": "BLACKPINK",
+      "title": "How You Like That"
+    },
+    {
+      "region": "international",
+      "artist": "BLACKPINK",
+      "title": "Pink Venom"
+    },
+    {
+      "region": "international",
+      "artist": "Eminem",
+      "title": "Without Me"
+    },
+    {
+      "region": "international",
+      "artist": "Eminem",
+      "title": "Stan"
+    },
+    {
+      "region": "international",
+      "artist": "Eminem",
+      "title": "The Real Slim Shady"
+    },
+    {
+      "region": "international",
+      "artist": "Outkast",
+      "title": "Hey Ya!"
+    },
+    {
+      "region": "international",
+      "artist": "Outkast",
+      "title": "Ms. Jackson"
+    },
+    {
+      "region": "international",
+      "artist": "Outkast",
+      "title": "Roses"
+    },
+    {
+      "region": "international",
+      "artist": "Sia",
+      "title": "Chandelier"
+    },
+    {
+      "region": "international",
+      "artist": "Sia",
+      "title": "Cheap Thrills"
+    },
+    {
+      "region": "international",
+      "artist": "Sia",
+      "title": "Elastic Heart"
+    },
+    {
+      "region": "international",
+      "artist": "Avicii",
+      "title": "Wake Me Up"
+    },
+    {
+      "region": "international",
+      "artist": "Avicii",
+      "title": "Levels"
+    },
+    {
+      "region": "international",
+      "artist": "Avicii",
+      "title": "Hey Brother"
+    },
+    {
+      "region": "international",
+      "artist": "Avicii",
+      "title": "The Nights"
+    }
+  ]
+}
