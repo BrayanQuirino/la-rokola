@@ -1,5 +1,5 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
-import {createSession,BUFFER_SIZE} from './catalog.js';
+import {createSession,PREFETCH_REMAINING} from './catalog.js';
 
 export default function useSongSession(){
   const [queue,setQueue]=useState([]),[sources,setSources]=useState({});
@@ -17,8 +17,10 @@ export default function useSongSession(){
     clearTimeout(retryTimer.current);
     s.busy=true;setError('');
     try{
-      while(sessionRef.current===s&&mounted.current&&!s.exhausted&&s.queue.length-position.current<BUFFER_SIZE){
-        await s.next();publish(s);
+      let emptyBatches=0;
+      while(sessionRef.current===s&&mounted.current&&!s.exhausted&&s.queue.length-position.current<=PREFETCH_REMAINING){
+        const accepted=await s.next();publish(s);
+        if(accepted)emptyBatches=0;else if(++emptyBatches>=3&&!s.exhausted)throw new Error('No previews available in recent batches');
       }
     }catch(e){
       if(sessionRef.current===s&&mounted.current){
