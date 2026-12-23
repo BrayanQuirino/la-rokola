@@ -1,6 +1,6 @@
 # La Rokola
 
-Mobile-first React + JavaScript music companion. Version 0.9.0 is a full-catalog technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
+Mobile-first React + JavaScript music companion. Version 0.9.1 is a full-catalog technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
 
 ## Player
 
@@ -17,7 +17,7 @@ Tap Enable Flip Mode, grant motion permission if requested, then place the phone
 
 The final 1,000-track catalog is in `catalog/playable-tracks.json`, with 300 Mexico, 200 Japan, 200 Latin America/Spain and 300 international tracks. Each entry has a unique iTunes ID and a preview listed during the Mexico storefront audit. The original candidate inventory, mapping audit and replacement audit are preserved. `npm run catalog:playable` generates a compact runtime index before development and build.
 
-Each session shuffles all 1,000 songs exactly once. It resolves the first 20 identifiers with a single lookup, retaining the shuffled order regardless of API response order. On reaching the 15th available song (six including the current one remain), it starts the next 20-ID lookup in the background. This repeats until the catalog is exhausted; no 100-song cap, fixed starting subset or individual title searches. If previews disappear, only those songs are skipped; network errors retry the same batch without discarding existing playable songs. No previews are persisted or audio edited; only the current audio element streams the selected preview.
+Each session creates a fresh weighted random order without replacement from the enabled categories. The default mix is 30% Mexico, 20% Japan, 20% Latin America/Spain, and 30% international. The Music Mix menu uses four linked sliders totaling 100%; zero excludes a category. Applying the mix starts a new game and saves the preference on the device. The New Game button reshuffles using the current mix. When a selected category has no remaining tracks, its weight is redistributed among the other enabled categories. It resolves the first 20 identifiers with a single lookup, retaining the shuffled order regardless of API response order. On reaching the 15th available song (six including the current one remain), it starts the next 20-ID lookup in the background. This repeats until the catalog is exhausted; no 100-song cap, fixed starting subset or individual title searches. If previews disappear, only those songs are skipped; network errors retry the same batch without discarding existing playable songs. No previews are persisted or audio edited; only the current audio element streams the selected preview. Album covers request 600×600 CDN variants with a fallback to the API-supplied image. Flip Mode retains its motion-permission behavior and has an animated sliding switch.
 
 Only the individually reviewed pilot years are independently verified. Other original entries retain their candidate year; replacements use a provisional provider edition year, labeled accordingly. An ID match does not verify the original release date or guarantee future preview availability.
 
