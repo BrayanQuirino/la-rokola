@@ -1,4 +1,4 @@
-const CACHE="rokola-c4d65af73e89", ASSETS=["./assets/index-CQ1a-s1n.js","./assets/index-U8guw3bB.css","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./pilot-sources.json"];
+const CACHE="rokola-a65eedf90e69", ASSETS=["./assets/index-C3Le1KvJ.js","./assets/index-U8guw3bB.css","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./pilot-sources.json"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('rokola-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
