@@ -138,7 +138,7 @@ function App(){
         <div className="stage"><div className="glow"/>
           <div className={'record '+(revealed?'revealed':playing?'spinning':'')} aria-live="polite">
             {revealed&&track?<>{artwork&&<img className="cover-art" src={artwork} alt={source?.album||'Album cover'} onError={e=>{e.currentTarget.hidden=true;}}/>}
-              <div className="record-info"><strong className="record-year">{year}{!track.yearConfirmed&&<small className="year-note"> {track.yearCorroborated?'catalog match':'unverified'}</small>}</strong><h1>{track.title}</h1><p>{track.artist}</p>{store&&<a href={store} target="_blank" rel="noopener noreferrer" aria-label="Open in Apple Music">Apple Music <ExternalLink size={11}/></a>}</div></>:<div className="label" aria-hidden="true"><Disc3 size={42} strokeWidth={1.5}/></div>}
+              <div className="record-info"><strong className="record-year">{year}{!track.yearConfirmed&&<small className="year-note"> {track.year_source==='provider_release_date_unverified'?'edition year':track.yearCorroborated?'catalog match':'unverified'}</small>}</strong><h1>{track.title}</h1><p>{track.artist}</p>{store&&<a href={store} target="_blank" rel="noopener noreferrer" aria-label="Open in Apple Music">Apple Music <ExternalLink size={11}/></a>}</div></>:<div className="label" aria-hidden="true"><Disc3 size={42} strokeWidth={1.5}/></div>}
           </div>
         </div>
         <div className={'wave '+(playing?'moving':'')} aria-hidden="true">{bars.map((h,i)=><i key={i} className={i/bars.length<ratio?'passed':''} style={{'--bar':h+'%','--delay':(i%7)*.085+'s'}}/>)}</div>
