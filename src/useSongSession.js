@@ -1,12 +1,12 @@
 import {useCallback,useEffect,useRef,useState} from 'react';
 import {createSession,PREFETCH_REMAINING} from './catalog.js';
 
-export default function useSongSession(){
+export default function useSongSession(initialMix){
   const [queue,setQueue]=useState([]),[sources,setSources]=useState({});
   const [index,setIndex]=useState(0),[exhausted,setExhausted]=useState(false);
   const [error,setError]=useState('');
   const sessionRef=useRef(null),position=useRef(0),mounted=useRef(false);
-  const retryTimer=useRef(null);
+  const retryTimer=useRef(null),mixRef=useRef(initialMix);
   const publish=useCallback(s=>{
     if(sessionRef.current!==s||!mounted.current)return;
     setQueue([...s.queue]);setSources({...s.sources});setExhausted(s.exhausted);
@@ -30,10 +30,11 @@ export default function useSongSession(){
       }
     }finally{s.busy=false;}
   },[publish]);
-  const restart=useCallback(()=>{
+  const restart=useCallback((nextMix)=>{
     clearTimeout(retryTimer.current);
     if(sessionRef.current)sessionRef.current.cancelled=true;
-    sessionRef.current=createSession();position.current=0;
+    if(nextMix)mixRef.current=nextMix;
+    sessionRef.current=createSession(mixRef.current);position.current=0;
     setQueue([]);setSources({});setIndex(0);setExhausted(false);setError('');
     pump();
   },[pump]);
