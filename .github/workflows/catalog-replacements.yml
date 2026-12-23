@@ -1,0 +1,55 @@
+name: Fill iTunes MX catalog gaps
+on:
+  push:
+    branches: [develop]
+    paths:
+      - '.github/workflows/catalog-replacements.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rokola-itunes-mx-import
+  cancel-in-progress: false
+
+jobs:
+  fill-catalog:
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: develop
+      - name: Verify replacement tracks and save complete playable catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          stalled=0
+          progress() {
+            python3 -c 'import json,pathlib; p=pathlib.Path("catalog/replacement-audit.json"); s=json.loads(p.read_text()) if p.exists() else {}; print(s.get("summary",{}).get("remaining",251),len(s.get("artist_groups_checked",[]))+len(s.get("track_queries_checked",[])),int(s.get("exhausted",False)))'
+          }
+          while true; do
+            read -r before checked_before exhausted < <(progress)
+            if [ "$before" -eq 0 ]; then break; fi
+            if [ "$exhausted" -eq 1 ]; then
+              echo "::error::Curated alternatives exhausted; inspect checkpoint and add more candidates."
+              exit 1
+            fi
+            python3 -u scripts/fill-catalog.py --seconds 240 | tee /tmp/rokola-replacements.log
+            read -r after checked_after exhausted < <(progress)
+            git add catalog/replacement-audit.json
+            if [ -f catalog/playable-tracks.json ]; then git add catalog/playable-tracks.json; fi
+            if ! git diff --cached --quiet; then
+              git commit -m "Catalog replacement checkpoint: $after slots remaining"
+              git push origin HEAD:develop
+            fi
+            if [ "$after" -eq 0 ]; then break; fi
+            if [ "$after" -lt "$before" ] || [ "$checked_after" -gt "$checked_before" ]; then stalled=0; else stalled=$((stalled+1)); fi
+            if [ "$stalled" -ge 3 ]; then echo "::error::Three blocks without progress; checkpoint saved."; exit 1; fi
+            if grep -q 'API failure' /tmp/rokola-replacements.log; then sleep 65; else sleep 4; fi
+          done
+          python3 -c 'import json; print(json.dumps(json.load(open("catalog/replacement-audit.json"))["summary"],indent=2))' | tee -a "$GITHUB_STEP_SUMMARY"
