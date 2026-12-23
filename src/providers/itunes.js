@@ -15,6 +15,12 @@ function validArtwork(raw){
   const href=safeUrl(raw);if(!href)return null;
   return new URL(href).hostname.endsWith('.mzstatic.com')?href:null;
 }
+function largeArtwork(raw){
+  const href=validArtwork(raw);if(!href)return null;
+  const u=new URL(href);
+  u.pathname=u.pathname.replace(/\d+x\d+bb(?=\.)/i,'600x600bb');
+  return u.href;
+}
 function validAudio(raw){
   const href=safeUrl(raw);if(!href)return null;
   const host=new URL(href).hostname;
@@ -61,7 +67,7 @@ export async function resolveItunesPreviews(tracks,{country='MX'}={}){
       for(const r of records){
         const n=Number(r.trackId),preview=validAudio(r.previewUrl),store=safeUrl(r.trackViewUrl);
         if(!batch.includes(n)||r.kind!=='song'||!preview||!store)continue;
-        byId.set(n,{provider:'itunes',provider_track_id:n,url:preview,store_url:store,title:r.trackName,artist:r.artistName,album:r.collectionName,artwork_url:validArtwork(r.artworkUrl100||r.artworkUrl60),release_date:r.releaseDate||null,country});
+        byId.set(n,{provider:'itunes',provider_track_id:n,url:preview,store_url:store,title:r.trackName,artist:r.artistName,album:r.collectionName,artwork_url:largeArtwork(r.artworkUrl100||r.artworkUrl60),artwork_fallback:validArtwork(r.artworkUrl100||r.artworkUrl60),release_date:r.releaseDate||null,country});
       }
       for(const n of batch){
         const value=byId.get(n)||null;cache.set(country+':'+n,{value,expires:Date.now()+TTL});
