@@ -1,6 +1,6 @@
 {
   "name": "la-rokola",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,8 +8,9 @@
     "build": "vite build && node scripts/prepare-pages.mjs",
     "preview": "vite preview",
     "catalog:index": "node scripts/build-session-index.mjs",
-    "prebuild": "npm run catalog:index",
-    "predev": "npm run catalog:index"
+    "prebuild": "npm run catalog:playable",
+    "predev": "npm run catalog:playable",
+    "catalog:playable": "node scripts/build-playable-index.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",
