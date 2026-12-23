@@ -1,6 +1,6 @@
 # La Rokola
 
-Mobile-first React + JavaScript music companion. Version 0.8.1 is a full-catalog technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
+Mobile-first React + JavaScript music companion. Version 0.9.0 is a full-catalog technical preview pilot. There are no questions, scores, printed cards or separate diagnostic screen.
 
 ## Player
 
@@ -15,11 +15,11 @@ Tap Enable Flip Mode, grant motion permission if requested, then place the phone
 
 ## Pilot catalog and audio
 
-All 1,000 candidates in the four catalog categories participate in a fresh randomized session with no 100-song cap. The compact runtime index is generated from the source catalog and the ten reviewed pilot entries by `npm run catalog:index` (also run before dev/build). The full original catalog and audit remain unchanged.
+The final 1,000-track catalog is in `catalog/playable-tracks.json`, with 300 Mexico, 200 Japan, 200 Latin America/Spain and 300 international tracks. Each entry has a unique iTunes ID and a preview listed during the Mexico storefront audit. The original candidate inventory, mapping audit and replacement audit are preserved. `npm run catalog:playable` generates a compact runtime index before development and build.
 
-The session starts from a randomized batch of known provider IDs (including locally remembered matches) to avoid long waits, then fills a five-song window (current + four ahead) with discovery from all 1,000 candidates. No song counter is displayed. Playback continues beyond 100 songs until the catalog is exhausted. A new session shuffles the entire population; candidates with no matching preview are skipped, and duplicate catalog/provider recordings are excluded. Known iTunes IDs are resolved in one lookup per window, while unmapped candidates are searched individually by title and artist, including Japanese localized fields. Searches reject mismatched title/artist; validated numeric IDs are remembered locally for 30 days. Preview URLs remain temporary in memory; no audio is stored. Requests are serialized and spaced apart, with longer backoff on HTTP 429. Temporary lookup failures are retried in the background without clearing existing playable tracks. Play and motion permission remain independent of background lookup availability.
+Each session shuffles all 1,000 songs exactly once. It resolves the first 20 identifiers with a single lookup, retaining the shuffled order regardless of API response order. On reaching the 15th available song (six including the current one remain), it starts the next 20-ID lookup in the background. This repeats until the catalog is exhausted; no 100-song cap, fixed starting subset or individual title searches. If previews disappear, only those songs are skipped; network errors retry the same batch without discarding existing playable songs. No previews are persisted or audio edited; only the current audio element streams the selected preview.
 
-Only ten years have been individually reviewed. Other entries retain their catalog candidate year, labeled "catalog match" when the provider year agrees, or "unverified" otherwise. Inclusion in the pool does not guarantee a preview in Mexico or a verified original release year. The app never substitutes synthetic audio.
+Only the individually reviewed pilot years are independently verified. Other original entries retain their candidate year; replacements use a provisional provider edition year, labeled accordingly. An ID match does not verify the original release date or guarantee future preview availability.
 
 Previews are provided courtesy of iTunes. This technical prototype does not establish authorization for entertainment use; Apple's Search API has promotional-use restrictions. A separate authorized-source adapter and configuration remain in the repository for a future appropriately licensed release. They are not activated in this technical pilot.
 
