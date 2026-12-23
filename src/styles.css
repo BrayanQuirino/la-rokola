@@ -35,3 +35,89 @@ button:disabled{opacity:.5;cursor:default}
 .mix-dialog{width:min(440px,calc(100% - 26px));max-height:calc(100dvh - 28px);border:1px solid #48495e;background:#202132;color:#f6f1ff;border-radius:26px;padding:0;box-shadow:0 24px 90px #0009;overflow:auto;animation:reveal-cover .22s ease-out both}.mix-dialog::backdrop{background:#090a14b2;backdrop-filter:blur(7px)}.mix-content{padding:22px}.mix-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.mix-heading h2{font-size:25px;letter-spacing:-.6px;margin:0}.mix-heading p{font-size:13px;color:var(--muted);margin:5px 0 0}.close-menu{height:36px;width:36px}.mix-summary{display:flex;height:10px;border-radius:99px;overflow:hidden;margin:20px 0 18px;background:#393a4d}.mix-summary span{transition:width .18s ease}.mix-sliders{display:grid;gap:14px}.mix-row{display:grid;gap:5px}.mix-row-label{display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:650}.mix-row-label strong{font-variant-numeric:tabular-nums;color:var(--mix-color);font-size:17px}.mix-row input{width:100%;height:30px;margin:0;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer;touch-action:pan-y}.mix-row input::-webkit-slider-runnable-track{height:7px;border-radius:99px;background:linear-gradient(to right,var(--mix-color) 0 var(--mix-value),#45465a var(--mix-value) 100%)}.mix-row input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:23px;height:23px;margin-top:-8px;border-radius:50%;background:var(--mix-color);border:3px solid #f4f1ff;box-shadow:0 2px 5px #0008}.mix-row input::-moz-range-track{height:7px;border-radius:99px;background:#45465a}.mix-row input::-moz-range-progress{height:7px;border-radius:99px;background:var(--mix-color)}.mix-row input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--mix-color);border:3px solid #f4f1ff}.mix-row input:focus-visible{outline:2px solid var(--purple);outline-offset:3px;border-radius:8px}.mix-foot{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:14px 0 18px;font-size:11px;color:var(--muted)}.text-button{display:flex;align-items:center;gap:5px;padding:6px;background:transparent;color:var(--purple);font-size:12px;font-weight:650;white-space:nowrap}.apply-mix{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:51px;border-radius:14px;background:var(--accent);color:#1c2510;font-size:14px;font-weight:800}
 @media(max-width:420px){.stage-revealed{height:228px}.record.revealed{width:216px;height:216px}.header-actions{gap:6px}.new-game{padding:0 9px}.mix-content{padding:19px}.mix-sliders{gap:10px}}
 @media(max-width:340px){.brand{font-size:23px}.brand-mark{width:32px;height:32px;margin-right:6px}.new-game{font-size:11px;padding:0 8px}.header-actions{gap:5px}.menu-button{width:38px}}
+
+/* Fit the home screen to the live Safari/PWA viewport, not the full device screen.
+   Keep a real gap beyond the status/notch area; only the settings dialog can scroll. */
+html,body,#root{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+.shell{
+  box-sizing:border-box;width:100%;height:100vh;height:100dvh;
+  display:flex;flex-direction:column;min-height:0;overflow:hidden;
+  padding-top:calc(env(safe-area-inset-top,0px) + clamp(10px,2dvh,20px));
+  padding-bottom:calc(env(safe-area-inset-bottom,0px) + clamp(8px,1.8dvh,16px));
+  padding-left:max(16px,env(safe-area-inset-left,0px),min(5vw,30px));
+  padding-right:max(16px,env(safe-area-inset-right,0px),min(5vw,30px));
+}
+.shell>header{flex:none;min-height:40px;margin:0 0 clamp(8px,1.7dvh,16px)}
+.shell>main{display:flex;flex:1;flex-direction:column;min-height:0;gap:clamp(6px,1.4dvh,12px)}
+.shell>main>audio{display:none}
+.player{display:flex;flex:1 1 0;flex-direction:column;min-height:0;padding:clamp(11px,2.1dvh,20px) clamp(15px,5vw,23px)}
+.player>*:not(.stage){flex-shrink:0}
+.player-top{min-height:17px}
+.stage,.stage-revealed{flex:1 1 0;min-height:0;height:auto;grid-template:minmax(0,1fr)/minmax(0,1fr);padding:6px 0}
+.stage .record{width:auto;height:min(100%,198px);aspect-ratio:1;max-width:100%;max-height:100%}
+.stage .record.revealed{width:auto;height:min(100%,246px);aspect-ratio:1;max-width:100%;max-height:100%}
+.stage .glow{width:min(165px,75%);height:min(165px,75%)}
+.wave{height:clamp(20px,4.1dvh,40px);margin:0 0 8px}
+.times{margin:5px 0}
+.duration-picker{margin-top:6px}
+.duration-picker button{min-height:32px}
+.controls{margin-top:clamp(8px,1.8dvh,16px)}
+.status{min-height:0;margin:clamp(5px,1.2dvh,10px) 0 0;line-height:1.3}
+.flip{flex:none;margin:0;padding:clamp(10px,2dvh,15px)}
+.note{flex:none;margin:0;font-size:11px;line-height:1.25}
+.finished-panel{justify-content:center;align-items:center}
+.mix-dialog{max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 24px);overflow-y:auto;overscroll-behavior:contain}
+
+@media(max-height:640px){
+  .shell{padding-top:calc(env(safe-area-inset-top,0px) + 10px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 8px)}
+  .shell>header{margin-bottom:8px}
+  .shell>main{gap:7px}
+  .player{padding:12px 15px;border-radius:23px}
+  .wave{height:24px;margin-bottom:6px}
+  .duration-picker{padding:3px;margin-top:5px}
+  .duration-picker button{min-height:30px}
+  .controls{margin-top:8px;grid-template-columns:1fr 60px 1fr}
+  .reset{width:46px;height:46px}
+  .play{width:60px;height:60px}
+  .status{font-size:12px;margin-top:7px}
+  .flip{padding:10px 12px;gap:10px}
+  .phone-icon{height:36px;width:36px}
+  .flip-text{gap:2px}
+  .record-info{padding:20px 9px 8px}
+  .record-year{font-size:26px}
+}
+@media(max-height:560px){
+  .shell>header{min-height:38px;margin-bottom:6px}
+  .shell>main{gap:6px}
+  .player{padding:10px 13px}
+  .wave{height:18px;margin-bottom:5px}
+  .stage,.stage-revealed{padding:4px 0}
+  .stage .record{height:min(100%,165px)}
+  /* On short viewports the revealed disk becomes a horizontal artwork card in
+     the same stage, so the year and title stay readable without scrolling. */
+  .stage .record.revealed{width:100%;height:min(100%,165px);aspect-ratio:auto;grid-template-columns:minmax(0,43%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:stretch;gap:0}
+  .record.revealed .cover-art{position:relative;width:100%;height:100%;object-fit:cover;grid-column:1;grid-row:1}
+  .record.revealed .record-info{grid-column:2;grid-row:1;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:9px;background:#151625;min-width:0}
+  .record-info h1{font-size:13px;line-height:1.16;margin:4px 0}
+  .record-info p{font-size:11px}
+  .record-year{font-size:24px}
+  .year-note{display:block;font-size:9px;line-height:1.2;margin-top:3px}
+  .controls{grid-template-columns:1fr 56px 1fr;margin-top:7px}
+  .play{width:56px;height:56px}
+  .flip{padding:9px 11px}
+  .phone-icon{width:34px;height:34px}
+}
+@media(orientation:landscape) and (max-height:420px){
+  .shell{max-width:760px;padding-top:calc(env(safe-area-inset-top,0px) + 6px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 5px)}
+  .shell>header{margin-bottom:5px}
+  .shell>main{display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,32%);grid-template-rows:minmax(0,1fr) auto;gap:8px}
+  .player{grid-column:1;grid-row:1/3;padding:8px 12px}
+  .flip{grid-column:2;grid-row:1;align-self:center;min-height:54px}
+  .note{grid-column:2;grid-row:2;align-self:end}
+  .wave{height:14px;margin-bottom:4px}
+  .duration-picker button{min-height:26px}
+  .controls{margin-top:4px}
+  .play{width:48px;height:48px}
+  .reset{width:42px;height:42px}
+  .status{margin-top:3px;font-size:11px}
+}
