@@ -3592,6 +3592,1184 @@
         "album": "Caramelo Macizo",
         "preview_available": true
       }
+    },
+    {
+      "id": "itunes-292206064",
+      "title": "Mentirosa",
+      "artist": "Ráfaga",
+      "region": "latin_spain",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 292206064,
+        "store_url": "https://music.apple.com/mx/album/mentirosa/292205980?i=292206064&uo=4",
+        "provider_title": "Mentirosa",
+        "provider_artist": "Ráfaga",
+        "provider_release_date": "1999-01-01T12:00:00Z",
+        "album": "Ráfaga: 20 Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1074411939",
+      "title": "Una Cerveza",
+      "artist": "Ráfaga",
+      "region": "latin_spain",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1074411939,
+        "store_url": "https://music.apple.com/mx/album/una-cerveza/1074411933?i=1074411939&uo=4",
+        "provider_title": "Una Cerveza",
+        "provider_artist": "Ráfaga",
+        "provider_release_date": "2016-01-20T08:00:00Z",
+        "album": "Una Cerveza",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-292205994",
+      "title": "La Luna y Tú",
+      "artist": "Ráfaga",
+      "region": "latin_spain",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 292205994,
+        "store_url": "https://music.apple.com/mx/album/la-luna-y-t%C3%BA/292205980?i=292205994&uo=4",
+        "provider_title": "La Luna y Tú",
+        "provider_artist": "Ráfaga",
+        "provider_release_date": "1999-01-01T12:00:00Z",
+        "album": "Ráfaga: 20 Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537381961",
+      "title": "D-tecnoLife",
+      "artist": "UVERworld",
+      "region": "japan",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537381961,
+        "store_url": "https://music.apple.com/mx/album/d-tecnolife/1537381960?i=1537381961&uo=4",
+        "provider_title": "D-tecnoLife",
+        "provider_artist": "UVERworld",
+        "provider_release_date": "2005-04-01T12:00:00Z",
+        "album": "D-tecnoLife - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537433534",
+      "title": "CORE PRIDE",
+      "artist": "UVERworld",
+      "region": "japan",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537433534,
+        "store_url": "https://music.apple.com/mx/album/core-pride/1537433531?i=1537433534&uo=4",
+        "provider_title": "CORE PRIDE",
+        "provider_artist": "UVERworld",
+        "provider_release_date": "2011-05-11T12:00:00Z",
+        "album": "LIFE 6 SENSE",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537387889",
+      "title": "Colors of the Heart",
+      "artist": "UVERworld",
+      "region": "japan",
+      "year": 2006,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537387889,
+        "store_url": "https://music.apple.com/mx/album/colors-of-the-heart/1537387888?i=1537387889&uo=4",
+        "provider_title": "Colors of the Heart",
+        "provider_artist": "UVERworld",
+        "provider_release_date": "2006-05-17T12:00:00Z",
+        "album": "Colors of the Heart - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1512305883",
+      "title": "La Dosis Perfecta",
+      "artist": "Panteón Rococó",
+      "region": "mexico",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1512305883,
+        "store_url": "https://music.apple.com/mx/album/la-dosis-perfecta/1512305858?i=1512305883&uo=4",
+        "provider_title": "La Dosis Perfecta",
+        "provider_artist": "Panteón Rococó",
+        "provider_release_date": "1999-11-06T12:00:00Z",
+        "album": "A la Izquierda de la Tierra",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322077616",
+      "title": "La Carencia",
+      "artist": "Panteón Rococó",
+      "region": "mexico",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322077616,
+        "store_url": "https://music.apple.com/mx/album/la-carencia/322077545?i=322077616&uo=4",
+        "provider_title": "La Carencia",
+        "provider_artist": "Panteón Rococó",
+        "provider_release_date": "2002-04-17T12:00:00Z",
+        "album": "Compañeros Musicales",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322260030",
+      "title": "Vendedora de Caricias",
+      "artist": "Panteón Rococó",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322260030,
+        "store_url": "https://music.apple.com/mx/album/vendedora-de-caricias/322259480?i=322260030&uo=4",
+        "provider_title": "Vendedora de Caricias",
+        "provider_artist": "Panteón Rococó",
+        "provider_release_date": "2005-01-01T12:00:00Z",
+        "album": "Panteón Rococó",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-804145428",
+      "title": "Propuesta Indecente",
+      "artist": "Romeo Santos",
+      "region": "latin_spain",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 804145428,
+        "store_url": "https://music.apple.com/mx/album/propuesta-indecente/804145376?i=804145428&uo=4",
+        "provider_title": "Propuesta Indecente",
+        "provider_artist": "Romeo Santos",
+        "provider_release_date": "2013-07-29T07:00:00Z",
+        "album": "Fórmula, Vol. 2 (Deluxe Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-804145419",
+      "title": "Eres Mía",
+      "artist": "Romeo Santos",
+      "region": "latin_spain",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 804145419,
+        "store_url": "https://music.apple.com/mx/album/eres-m%C3%ADa/804145376?i=804145419&uo=4",
+        "provider_title": "Eres Mía",
+        "provider_artist": "Romeo Santos",
+        "provider_release_date": "2014-02-25T08:00:00Z",
+        "album": "Fórmula, Vol. 2 (Deluxe Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-471342532",
+      "title": "Promise (feat. Usher)",
+      "artist": "Romeo Santos",
+      "region": "latin_spain",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 471342532,
+        "store_url": "https://music.apple.com/mx/album/promise-feat-usher/471342193?i=471342532&uo=4",
+        "provider_title": "Promise (feat. Usher)",
+        "provider_artist": "Romeo Santos",
+        "provider_release_date": "2011-09-02T07:00:00Z",
+        "album": "Fórmula, Vol. 1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1529543135",
+      "title": "Gurenge",
+      "artist": "LiSA",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1529543135,
+        "store_url": "https://music.apple.com/mx/album/gurenge/1529543131?i=1529543135&uo=4",
+        "provider_title": "Gurenge",
+        "provider_artist": "LiSA",
+        "provider_release_date": "2019-04-21T12:00:00Z",
+        "album": "LEO-NiNE",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1531847485",
+      "title": "homura",
+      "artist": "LiSA",
+      "region": "japan",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1531847485,
+        "store_url": "https://music.apple.com/mx/album/homura/1531847478?i=1531847485&uo=4",
+        "provider_title": "homura",
+        "provider_artist": "LiSA",
+        "provider_release_date": "2020-10-12T07:00:00Z",
+        "album": "homura - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537785962",
+      "title": "crossing field",
+      "artist": "LiSA",
+      "region": "japan",
+      "year": 2012,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537785962,
+        "store_url": "https://music.apple.com/mx/album/crossing-field/1537785961?i=1537785962&uo=4",
+        "provider_title": "crossing field",
+        "provider_artist": "LiSA",
+        "provider_release_date": "2012-08-08T12:00:00Z",
+        "album": "crossing field - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-283078356",
+      "title": "Zapatillas",
+      "artist": "El Canto del Loco",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 283078356,
+        "store_url": "https://music.apple.com/mx/album/zapatillas/283078315?i=283078356&uo=4",
+        "provider_title": "Zapatillas",
+        "provider_artist": "El Canto del Loco",
+        "provider_release_date": "2005-01-01T12:00:00Z",
+        "album": "Zapatillas",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-276183556",
+      "title": "Peter Pan",
+      "artist": "El Canto del Loco",
+      "region": "latin_spain",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 276183556,
+        "store_url": "https://music.apple.com/mx/album/peter-pan/276183544?i=276183556&uo=4",
+        "provider_title": "Peter Pan",
+        "provider_artist": "El Canto del Loco",
+        "provider_release_date": "2008-04-01T07:00:00Z",
+        "album": "Personas",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-283078359",
+      "title": "Besos",
+      "artist": "El Canto del Loco",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 283078359,
+        "store_url": "https://music.apple.com/mx/album/besos/283078315?i=283078359&uo=4",
+        "provider_title": "Besos",
+        "provider_artist": "El Canto del Loco",
+        "provider_release_date": "2005-01-01T12:00:00Z",
+        "album": "Zapatillas",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322208555",
+      "title": "Todo Cambió",
+      "artist": "Camila",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322208555,
+        "store_url": "https://music.apple.com/mx/album/todo-cambi%C3%B3/322208544?i=322208555&uo=4",
+        "provider_title": "Todo Cambió",
+        "provider_artist": "Camila",
+        "provider_release_date": "2005-05-09T07:00:00Z",
+        "album": "Todo Cambió",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322208561",
+      "title": "Coleccionista de Canciones",
+      "artist": "Camila",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322208561,
+        "store_url": "https://music.apple.com/mx/album/coleccionista-de-canciones/322208544?i=322208561&uo=4",
+        "provider_title": "Coleccionista de Canciones",
+        "provider_artist": "Camila",
+        "provider_release_date": "2005-05-09T07:00:00Z",
+        "album": "Todo Cambió",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-273169347",
+      "title": "小さな恋のうた",
+      "artist": "MONGOL800",
+      "region": "japan",
+      "year": 2001,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 273169347,
+        "store_url": "https://music.apple.com/mx/album/%E5%B0%8F%E3%81%95%E3%81%AA%E6%81%8B%E3%81%AE%E3%81%86%E3%81%9F/273169161?i=273169347&uo=4",
+        "provider_title": "小さな恋のうた",
+        "provider_artist": "MONGOL800",
+        "provider_release_date": "2001-09-16T07:00:00Z",
+        "album": "MESSAGE",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-594418333",
+      "title": "あなたに",
+      "artist": "MONGOL800",
+      "region": "japan",
+      "year": 2001,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 594418333,
+        "store_url": "https://music.apple.com/mx/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB/594418291?i=594418333&uo=4",
+        "provider_title": "あなたに",
+        "provider_artist": "MONGOL800",
+        "provider_release_date": "2001-09-16T07:00:00Z",
+        "album": "800 Best - Simple Is the Best!!",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1821036274",
+      "title": "Mi Razón de Ser (REMASTERIZADO)",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "region": "mexico",
+      "year": 2025,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1821036274,
+        "store_url": "https://music.apple.com/mx/album/mi-razo-n-de-ser-remasterizado/1821036273?i=1821036274&uo=4",
+        "provider_title": "Mi Razón de Ser (REMASTERIZADO)",
+        "provider_artist": "Banda MS de Sergio Lizárraga",
+        "provider_release_date": "2025-06-26T12:00:00Z",
+        "album": "Mi Razón de Ser (REMASTERIZADO) - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-6767450398",
+      "title": "Hermosa Experiencia",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "region": "mexico",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 6767450398,
+        "store_url": "https://music.apple.com/mx/album/hermosa-experiencia/6767450396?i=6767450398&uo=4",
+        "provider_title": "Hermosa Experiencia",
+        "provider_artist": "Banda MS de Sergio Lizárraga",
+        "provider_release_date": "2013-08-19T12:00:00Z",
+        "album": "10º Aniversario",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1247181756",
+      "title": "A Lo Mejor",
+      "artist": "Banda MS de Sergio Lizárraga",
+      "region": "mexico",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1247181756,
+        "store_url": "https://music.apple.com/mx/album/a-lo-mejor/1247181744?i=1247181756&uo=4",
+        "provider_title": "A Lo Mejor",
+        "provider_artist": "Banda MS de Sergio Lizárraga",
+        "provider_release_date": "2014-06-24T12:00:00Z",
+        "album": "No Me Pidas Perdón",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1844008989",
+      "title": "El Gato De Chihuahua",
+      "artist": "Los Huracanes del Norte",
+      "region": "mexico",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1844008989,
+        "store_url": "https://music.apple.com/mx/album/el-gato-de-chihuahua/1844008808?i=1844008989&uo=4",
+        "provider_title": "El Gato De Chihuahua",
+        "provider_artist": "Los Huracanes del Norte",
+        "provider_release_date": "2003-01-01T08:00:00Z",
+        "album": "28 Huracanazos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1843984606",
+      "title": "Nomas Por Tu Culpa",
+      "artist": "Los Huracanes del Norte",
+      "region": "mexico",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1843984606,
+        "store_url": "https://music.apple.com/mx/album/nomas-por-tu-culpa/1843984592?i=1843984606&uo=4",
+        "provider_title": "Nomas Por Tu Culpa",
+        "provider_artist": "Los Huracanes del Norte",
+        "provider_release_date": "1996-03-05T12:00:00Z",
+        "album": "15 Super Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1451577755",
+      "title": "Christmas Song",
+      "artist": "back number",
+      "region": "japan",
+      "year": 2015,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1451577755,
+        "store_url": "https://music.apple.com/mx/album/christmas-song/1451577721?i=1451577755&uo=4",
+        "provider_title": "Christmas Song",
+        "provider_artist": "back number",
+        "provider_release_date": "2015-11-18T08:00:00Z",
+        "album": "Encore",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1452746756",
+      "title": "Happy Birthday",
+      "artist": "back number",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1452746756,
+        "store_url": "https://music.apple.com/mx/album/happy-birthday/1452746605?i=1452746756&uo=4",
+        "provider_title": "Happy Birthday",
+        "provider_artist": "back number",
+        "provider_release_date": "2019-02-19T12:00:00Z",
+        "album": "Happy Birthday - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1451566361",
+      "title": "Heroine",
+      "artist": "back number",
+      "region": "japan",
+      "year": 2015,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1451566361,
+        "store_url": "https://music.apple.com/mx/album/heroine/1451566360?i=1451566361&uo=4",
+        "provider_title": "Heroine",
+        "provider_artist": "back number",
+        "provider_release_date": "2015-01-21T12:00:00Z",
+        "album": "Heroine - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1838917472",
+      "title": "The Beginning",
+      "artist": "ONE OK ROCK",
+      "region": "japan",
+      "year": 2012,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1838917472,
+        "store_url": "https://music.apple.com/mx/album/the-beginning/1838917460?i=1838917472&uo=4",
+        "provider_title": "The Beginning",
+        "provider_artist": "ONE OK ROCK",
+        "provider_release_date": "2012-08-22T12:00:00Z",
+        "album": "Jinsei × Boku =",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1838917139",
+      "title": "Wherever you are",
+      "artist": "ONE OK ROCK",
+      "region": "japan",
+      "year": 2010,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1838917139,
+        "store_url": "https://music.apple.com/mx/album/wherever-you-are/1838917127?i=1838917139&uo=4",
+        "provider_title": "Wherever you are",
+        "provider_artist": "ONE OK ROCK",
+        "provider_release_date": "2010-06-09T12:00:00Z",
+        "album": "Niche Syndrome",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1838917473",
+      "title": "Clock Strikes",
+      "artist": "ONE OK ROCK",
+      "region": "japan",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1838917473,
+        "store_url": "https://music.apple.com/mx/album/clock-strikes/1838917460?i=1838917473&uo=4",
+        "provider_title": "Clock Strikes",
+        "provider_artist": "ONE OK ROCK",
+        "provider_release_date": "2013-03-06T12:00:00Z",
+        "album": "Jinsei × Boku =",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1523038457",
+      "title": "Zenzenzense",
+      "artist": "Radwimps",
+      "region": "japan",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1523038457,
+        "store_url": "https://music.apple.com/mx/album/zenzenzense/1523038202?i=1523038457&uo=4",
+        "provider_title": "Zenzenzense",
+        "provider_artist": "RADWIMPS",
+        "provider_release_date": "2016-11-23T12:00:00Z",
+        "album": "Human Bloom",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1523038689",
+      "title": "Sparkle",
+      "artist": "Radwimps",
+      "region": "japan",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1523038689,
+        "store_url": "https://music.apple.com/mx/album/sparkle/1523038202?i=1523038689&uo=4",
+        "provider_title": "Sparkle",
+        "provider_artist": "RADWIMPS",
+        "provider_release_date": "2016-11-23T12:00:00Z",
+        "album": "Human Bloom",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1434005771",
+      "title": "Dream Lantern",
+      "artist": "Radwimps",
+      "region": "japan",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1434005771,
+        "store_url": "https://music.apple.com/mx/album/dream-lantern/1434005560?i=1434005771&uo=4",
+        "provider_title": "Dream Lantern",
+        "provider_artist": "RADWIMPS",
+        "provider_release_date": "2016-08-24T12:00:00Z",
+        "album": "Your Name.",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1103995476",
+      "title": "PONPONPON",
+      "artist": "Kyary Pamyu Pamyu",
+      "region": "japan",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1103995476,
+        "store_url": "https://music.apple.com/mx/album/ponponpon/1103995070?i=1103995476&uo=4",
+        "provider_title": "PONPONPON",
+        "provider_artist": "Kyary Pamyu Pamyu",
+        "provider_release_date": "2011-07-20T07:00:00Z",
+        "album": "KPP BEST",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1103995478",
+      "title": "つけまつける",
+      "artist": "Kyary Pamyu Pamyu",
+      "region": "japan",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1103995478,
+        "store_url": "https://music.apple.com/mx/album/%E3%81%A4%E3%81%91%E3%81%BE%E3%81%A4%E3%81%91%E3%82%8B/1103995070?i=1103995478&uo=4",
+        "provider_title": "つけまつける",
+        "provider_artist": "Kyary Pamyu Pamyu",
+        "provider_release_date": "2011-12-07T08:00:00Z",
+        "album": "KPP BEST",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-609373409",
+      "title": "にんじゃりばんばん",
+      "artist": "Kyary Pamyu Pamyu",
+      "region": "japan",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 609373409,
+        "store_url": "https://music.apple.com/mx/album/%E3%81%AB%E3%82%93%E3%81%98%E3%82%83%E3%82%8A%E3%81%B0%E3%82%93%E3%81%B0%E3%82%93/609373187?i=609373409&uo=4",
+        "provider_title": "にんじゃりばんばん",
+        "provider_artist": "Kyary Pamyu Pamyu",
+        "provider_release_date": "2013-03-13T07:00:00Z",
+        "album": "にんじゃりばんばん - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1542294553",
+      "title": "September",
+      "artist": "Mariya Takeuchi",
+      "region": "japan",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1542294553,
+        "store_url": "https://music.apple.com/mx/album/september/1542294548?i=1542294553&uo=4",
+        "provider_title": "September",
+        "provider_artist": "Mariya Takeuchi",
+        "provider_release_date": "2008-10-01T07:00:00Z",
+        "album": "Expressions (RCA Version)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1621981912",
+      "title": "READY STEADY GO - Remastered 2022",
+      "artist": "L'Arc-en-Ciel",
+      "region": "japan",
+      "year": 2004,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1621981912,
+        "store_url": "https://music.apple.com/mx/album/ready-steady-go-remastered-2022/1621981908?i=1621981912&uo=4",
+        "provider_title": "READY STEADY GO - Remastered 2022",
+        "provider_artist": "L'Arc-en-Ciel",
+        "provider_release_date": "2004-02-04T08:00:00Z",
+        "album": "SMILE (Remastered 2022)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1536357551",
+      "title": "Driver's High",
+      "artist": "L'Arc-en-Ciel",
+      "region": "japan",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1536357551,
+        "store_url": "https://music.apple.com/mx/album/drivers-high/1536357548?i=1536357551&uo=4",
+        "provider_title": "Driver's High",
+        "provider_artist": "L'Arc-en-Ciel",
+        "provider_release_date": "1999-07-01T07:00:00Z",
+        "album": "ark",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1536474142",
+      "title": "Blurry Eyes",
+      "artist": "L'Arc-en-Ciel",
+      "region": "japan",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1536474142,
+        "store_url": "https://music.apple.com/mx/album/blurry-eyes/1536474137?i=1536474142&uo=4",
+        "provider_title": "Blurry Eyes",
+        "provider_artist": "L'Arc-en-Ciel",
+        "provider_release_date": "1994-07-14T12:00:00Z",
+        "album": "Tierra",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495489554",
+      "title": "Tatuajes",
+      "artist": "Joan Sebastian",
+      "region": "mexico",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495489554,
+        "store_url": "https://music.apple.com/mx/album/tatuajes/1495489441?i=1495489554&uo=4",
+        "provider_title": "Tatuajes",
+        "provider_artist": "Joan Sebastian",
+        "provider_release_date": "1995-01-01T12:00:00Z",
+        "album": "Lo Mejor de Joan Sebastian",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495433417",
+      "title": "Secreto De Amor",
+      "artist": "Joan Sebastian",
+      "region": "mexico",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495433417,
+        "store_url": "https://music.apple.com/mx/album/secreto-de-amor/1495433414?i=1495433417&uo=4",
+        "provider_title": "Secreto De Amor",
+        "provider_artist": "Joan Sebastian",
+        "provider_release_date": "2000-04-01T12:00:00Z",
+        "album": "Antología: El Poeta Del Pueblo, Vol. 3 – Sus Grandes Baladas",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495487673",
+      "title": "Eso y Más",
+      "artist": "Joan Sebastian",
+      "region": "mexico",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495487673,
+        "store_url": "https://music.apple.com/mx/album/eso-y-m%C3%A1s/1495487227?i=1495487673&uo=4",
+        "provider_title": "Eso y Más",
+        "provider_artist": "Joan Sebastian",
+        "provider_release_date": "2000-06-13T12:00:00Z",
+        "album": "Más Allá del Sol",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-724202038",
+      "title": "¿Y Todo Para Qué?",
+      "artist": "Intocable",
+      "region": "mexico",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 724202038,
+        "store_url": "https://music.apple.com/mx/album/y-todo-para-qu%C3%A9/724201981?i=724202038&uo=4",
+        "provider_title": "¿Y Todo Para Qué?",
+        "provider_artist": "Intocable",
+        "provider_release_date": "1996-01-01T12:00:00Z",
+        "album": "Llévame Contigo",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-724341062",
+      "title": "Fuerte No Soy",
+      "artist": "Intocable",
+      "region": "mexico",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 724341062,
+        "store_url": "https://music.apple.com/mx/album/fuerte-no-soy/724340460?i=724341062&uo=4",
+        "provider_title": "Fuerte No Soy",
+        "provider_artist": "Intocable",
+        "provider_release_date": "1999-01-01T12:00:00Z",
+        "album": "Intocable: 14 Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-714168683",
+      "title": "Sueña",
+      "artist": "Intocable",
+      "region": "mexico",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 714168683,
+        "store_url": "https://music.apple.com/mx/album/sue%C3%B1a/714168549?i=714168683&uo=4",
+        "provider_title": "Sueña",
+        "provider_artist": "Intocable",
+        "provider_release_date": "2002-01-01T12:00:00Z",
+        "album": "Super #1's: Intocable",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1022568899",
+      "title": "Tu Última Canción",
+      "artist": "Los Temerarios",
+      "region": "mexico",
+      "year": 1993,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1022568899,
+        "store_url": "https://music.apple.com/mx/album/tu-%C3%BAltima-canci%C3%B3n/1022568340?i=1022568899&uo=4",
+        "provider_title": "Tu Última Canción",
+        "provider_artist": "Los Temerarios",
+        "provider_release_date": "1993-01-01T12:00:00Z",
+        "album": "Tu Última Canción",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1022532223",
+      "title": "Mi Vida Eres Tú",
+      "artist": "Los Temerarios",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1022532223,
+        "store_url": "https://music.apple.com/mx/album/mi-vida-eres-t%C3%BA/1022531424?i=1022532223&uo=4",
+        "provider_title": "Mi Vida Eres Tú",
+        "provider_artist": "Los Temerarios",
+        "provider_release_date": "1992-06-01T12:00:00Z",
+        "album": "Mi Vida Eres Tú",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1403577336",
+      "title": "Ven Porque Te Necesito",
+      "artist": "Los Temerarios",
+      "region": "mexico",
+      "year": 1990,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1403577336,
+        "store_url": "https://music.apple.com/mx/album/ven-porque-te-necesito/1403575409?i=1403577336&uo=4",
+        "provider_title": "Ven Porque Te Necesito",
+        "provider_artist": "Los Temerarios",
+        "provider_release_date": "1990-01-01T12:00:00Z",
+        "album": "Oro Grupero",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-909483936",
+      "title": "Antes Que al Mío",
+      "artist": "Los Claxons",
+      "region": "mexico",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 909483936,
+        "store_url": "https://music.apple.com/mx/album/antes-que-al-m%C3%ADo/909483916?i=909483936&uo=4",
+        "provider_title": "Antes Que al Mío",
+        "provider_artist": "Los Claxons",
+        "provider_release_date": "2011-09-01T12:00:00Z",
+        "album": "Camino a Encontrarte",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-909483938",
+      "title": "Flores en Febrero",
+      "artist": "Los Claxons",
+      "region": "mexico",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 909483938,
+        "store_url": "https://music.apple.com/mx/album/flores-en-febrero/909483916?i=909483938&uo=4",
+        "provider_title": "Flores en Febrero",
+        "provider_artist": "Los Claxons",
+        "provider_release_date": "2011-09-01T12:00:00Z",
+        "album": "Camino a Encontrarte",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-415238309",
+      "title": "Triste Canción",
+      "artist": "El Tri",
+      "region": "mexico",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 415238309,
+        "store_url": "https://music.apple.com/mx/album/triste-canci%C3%B3n/415238262?i=415238309&uo=4",
+        "provider_title": "Triste Canción",
+        "provider_artist": "El Tri",
+        "provider_release_date": "1985-01-01T08:00:00Z",
+        "album": "El Tri - 20 Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-415238263",
+      "title": "Las Piedras Rodantes",
+      "artist": "El Tri",
+      "region": "mexico",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 415238263,
+        "store_url": "https://music.apple.com/mx/album/las-piedras-rodantes/415238262?i=415238263&uo=4",
+        "provider_title": "Las Piedras Rodantes",
+        "provider_artist": "El Tri",
+        "provider_release_date": "1996-01-01T08:00:00Z",
+        "album": "El Tri - 20 Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-42229745",
+      "title": "Pobre Soñador",
+      "artist": "El Tri",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 42229745,
+        "store_url": "https://music.apple.com/mx/album/pobre-so%C3%B1ador/42229731?i=42229745&uo=4",
+        "provider_title": "Pobre Soñador",
+        "provider_artist": "El Tri",
+        "provider_release_date": "1992-01-01T08:00:00Z",
+        "album": "25 Años",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-381940284",
+      "title": "Noviembre Sin Ti",
+      "artist": "Reik",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 381940284,
+        "store_url": "https://music.apple.com/mx/album/noviembre-sin-ti/381940270?i=381940284&uo=4",
+        "provider_title": "Noviembre Sin Ti",
+        "provider_artist": "Reik",
+        "provider_release_date": "2005-05-24T12:00:00Z",
+        "album": "Reik",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-381940283",
+      "title": "Yo Quisiera",
+      "artist": "Reik",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 381940283,
+        "store_url": "https://music.apple.com/mx/album/yo-quisiera/381940270?i=381940283&uo=4",
+        "provider_title": "Yo Quisiera",
+        "provider_artist": "Reik",
+        "provider_release_date": "2005-05-24T12:00:00Z",
+        "album": "Reik",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-450171012",
+      "title": "Creo en Ti",
+      "artist": "Reik",
+      "region": "mexico",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 450171012,
+        "store_url": "https://music.apple.com/mx/album/creo-en-ti/450170952?i=450171012&uo=4",
+        "provider_title": "Creo en Ti",
+        "provider_artist": "Reik",
+        "provider_release_date": "2011-07-05T12:00:00Z",
+        "album": "Peligro",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1496583119",
+      "title": "揺れる想い",
+      "artist": "ZARD",
+      "region": "japan",
+      "year": 1993,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1496583119,
+        "store_url": "https://music.apple.com/mx/album/%E6%8F%BA%E3%82%8C%E3%82%8B%E6%83%B3%E3%81%84/1496583101?i=1496583119&uo=4",
+        "provider_title": "揺れる想い",
+        "provider_artist": "ZARD",
+        "provider_release_date": "1993-05-19T12:00:00Z",
+        "album": "ZARD Forever Best ~25th Anniversary~",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1496583118",
+      "title": "心を開いて",
+      "artist": "ZARD",
+      "region": "japan",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1496583118,
+        "store_url": "https://music.apple.com/mx/album/%E5%BF%83%E3%82%92%E9%96%8B%E3%81%84%E3%81%A6/1496583101?i=1496583118&uo=4",
+        "provider_title": "心を開いて",
+        "provider_artist": "ZARD",
+        "provider_release_date": "1996-05-06T12:00:00Z",
+        "album": "ZARD Forever Best ~25th Anniversary~",
+        "preview_available": true
+      }
     }
   ],
   "artist_groups_checked": [
@@ -3669,32 +4847,58 @@
     "japan|Hironobu Kageyama",
     "japan|BABYMETAL",
     "japan|Ikimono Gakari",
-    "mexico|La Lupita"
+    "mexico|La Lupita",
+    "latin_spain|Ráfaga",
+    "japan|UVERworld",
+    "mexico|Panteón Rococó",
+    "latin_spain|Romeo Santos",
+    "japan|LiSA",
+    "latin_spain|El Canto del Loco",
+    "japan|The Blue Hearts",
+    "mexico|Camila",
+    "japan|MONGOL800",
+    "mexico|Banda MS de Sergio Lizárraga",
+    "mexico|Los Huracanes del Norte",
+    "japan|back number",
+    "japan|ONE OK ROCK",
+    "japan|Radwimps",
+    "japan|Kyary Pamyu Pamyu",
+    "japan|Mariya Takeuchi",
+    "japan|L'Arc-en-Ciel",
+    "mexico|Joan Sebastian",
+    "mexico|Intocable",
+    "mexico|Los Temerarios",
+    "mexico|Los Claxons",
+    "mexico|El Tri",
+    "japan|fripSide",
+    "japan|Yoko Takahashi",
+    "mexico|Reik",
+    "japan|ZARD"
   ],
   "track_queries_checked": [],
-  "requests": 75,
+  "requests": 101,
   "exhausted": false,
-  "updated_at": "2026-12-23T00:49:11.238778+00:00",
+  "updated_at": "2026-12-23T00:50:39.566023+00:00",
   "summary": {
     "original_playable": 749,
-    "replacements": 189,
-    "total_playable": 938,
-    "remaining": 62,
+    "replacements": 251,
+    "total_playable": 1000,
+    "remaining": 0,
     "by_region": {
       "mexico": {
-        "available": 273,
+        "available": 300,
         "target": 300,
-        "remaining": 27
+        "remaining": 0
       },
       "japan": {
-        "available": 174,
+        "available": 200,
         "target": 200,
-        "remaining": 26
+        "remaining": 0
       },
       "latin_spain": {
-        "available": 191,
+        "available": 200,
         "target": 200,
-        "remaining": 9
+        "remaining": 0
       },
       "international": {
         "available": 300,
@@ -3702,6 +4906,6 @@
         "remaining": 0
       }
     },
-    "requests": 75
+    "requests": 101
   }
 }
