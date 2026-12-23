@@ -1,0 +1,3707 @@
+{
+  "schema_version": "1.0.0",
+  "storefront": "MX",
+  "replacements": [
+    {
+      "id": "itunes-1097862833",
+      "title": "High and Dry",
+      "artist": "Radiohead",
+      "region": "international",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1097862833,
+        "store_url": "https://music.apple.com/mx/album/high-and-dry/1097862703?i=1097862833&uo=4",
+        "provider_title": "High and Dry",
+        "provider_artist": "Radiohead",
+        "provider_release_date": "1995-02-27T08:00:00Z",
+        "album": "The Bends",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-180119301",
+      "title": "Supe Perder",
+      "artist": "Los Caminantes",
+      "region": "mexico",
+      "year": 1900,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 180119301,
+        "store_url": "https://music.apple.com/mx/album/supe-perder/180119270?i=180119301&uo=4",
+        "provider_title": "Supe Perder",
+        "provider_artist": "Los Caminantes",
+        "provider_release_date": "1900-08-30T12:00:00Z",
+        "album": "15 Exitos, Vol. I",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-321313538",
+      "title": "Para Que Quieres Volver",
+      "artist": "Los Caminantes",
+      "region": "mexico",
+      "year": 1983,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 321313538,
+        "store_url": "https://music.apple.com/mx/album/para-que-quieres-volver/321313498?i=321313538&uo=4",
+        "provider_title": "Para Que Quieres Volver",
+        "provider_artist": "Los Caminantes",
+        "provider_release_date": "1983-01-01T08:00:00Z",
+        "album": "Mis 30 Mejores Canciones",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-340167356",
+      "title": "México Lindo y Querido",
+      "artist": "Jorge Negrete",
+      "region": "mexico",
+      "year": 1947,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 340167356,
+        "store_url": "https://music.apple.com/mx/album/m%C3%A9xico-lindo-y-querido/340167256?i=340167356&uo=4",
+        "provider_title": "México Lindo y Querido",
+        "provider_artist": "Jorge Negrete",
+        "provider_release_date": "1947-05-06T12:00:00Z",
+        "album": "Jorge Negrete. Sus 40 Grandes Canciones (1911-1953)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-340167333",
+      "title": "Ay, Jalisco No Te Rajes",
+      "artist": "Jorge Negrete",
+      "region": "mexico",
+      "year": 1947,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 340167333,
+        "store_url": "https://music.apple.com/mx/album/ay-jalisco-no-te-rajes/340167256?i=340167333&uo=4",
+        "provider_title": "Ay, Jalisco No Te Rajes",
+        "provider_artist": "Jorge Negrete",
+        "provider_release_date": "1947-05-06T12:00:00Z",
+        "album": "Jorge Negrete. Sus 40 Grandes Canciones (1911-1953)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1622793368",
+      "title": "Ella",
+      "artist": "Jorge Negrete",
+      "region": "mexico",
+      "year": 1947,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1622793368,
+        "store_url": "https://music.apple.com/mx/album/ella/1622790323?i=1622793368&uo=4",
+        "provider_title": "Ella",
+        "provider_artist": "Jorge Negrete",
+        "provider_release_date": "1947-05-06T12:00:00Z",
+        "album": "Las Canciones de Jorge Negrete",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-497493349",
+      "title": "No Me Arrepiento de Este Amor",
+      "artist": "Gilda",
+      "region": "latin_spain",
+      "year": 1997,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 497493349,
+        "store_url": "https://music.apple.com/mx/album/no-me-arrepiento-de-este-amor/497493224?i=497493349&uo=4",
+        "provider_title": "No Me Arrepiento de Este Amor",
+        "provider_artist": "Gilda",
+        "provider_release_date": "1997-01-01T12:00:00Z",
+        "album": "No Me Arrepiento de Este Amor",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-292168221",
+      "title": "Fuiste",
+      "artist": "Gilda",
+      "region": "latin_spain",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 292168221,
+        "store_url": "https://music.apple.com/mx/album/fuiste/292168213?i=292168221&uo=4",
+        "provider_title": "Fuiste",
+        "provider_artist": "Gilda",
+        "provider_release_date": "1995-07-06T12:00:00Z",
+        "album": "Corazón Valiente",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-292168248",
+      "title": "Corazón Valiente",
+      "artist": "Gilda",
+      "region": "latin_spain",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 292168248,
+        "store_url": "https://music.apple.com/mx/album/coraz%C3%B3n-valiente/292168213?i=292168248&uo=4",
+        "provider_title": "Corazón Valiente",
+        "provider_artist": "Gilda",
+        "provider_release_date": "1995-07-06T12:00:00Z",
+        "album": "Corazón Valiente",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322077972",
+      "title": "Volver Volver",
+      "artist": "Vicente Fernández",
+      "region": "mexico",
+      "year": 1967,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322077972,
+        "store_url": "https://music.apple.com/mx/album/volver-volver/322077828?i=322077972&uo=4",
+        "provider_title": "Volver Volver",
+        "provider_artist": "Vicente Fernández",
+        "provider_release_date": "1967-01-01T12:00:00Z",
+        "album": "Arriba Huentitán",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322076425",
+      "title": "El Rey",
+      "artist": "Vicente Fernández",
+      "region": "mexico",
+      "year": 1973,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322076425,
+        "store_url": "https://music.apple.com/mx/album/el-rey/322076374?i=322076425&uo=4",
+        "provider_title": "El Rey",
+        "provider_artist": "Vicente Fernández",
+        "provider_release_date": "1973-01-01T12:00:00Z",
+        "album": "El Ídolo de México",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322105681",
+      "title": "Mujeres Divinas",
+      "artist": "Vicente Fernández",
+      "region": "mexico",
+      "year": 1988,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322105681,
+        "store_url": "https://music.apple.com/mx/album/mujeres-divinas/322105562?i=322105681&uo=4",
+        "provider_title": "Mujeres Divinas",
+        "provider_artist": "Vicente Fernández",
+        "provider_release_date": "1988-01-01T12:00:00Z",
+        "album": "La Historia de un Ídolo, Vol. 1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-850571371",
+      "title": "Feel Good Inc. (feat. David Jolicoeur, Kelvin Mercer & Vincent Mason)",
+      "artist": "Gorillaz",
+      "region": "international",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 850571371,
+        "store_url": "https://music.apple.com/mx/album/feel-good-inc-feat-david-jolicoeur-kelvin-mercer-vincent/850571319?i=850571371&uo=4",
+        "provider_title": "Feel Good Inc. (feat. David Jolicoeur, Kelvin Mercer & Vincent Mason)",
+        "provider_artist": "Gorillaz & De La Soul",
+        "provider_release_date": "2005-05-09T07:00:00Z",
+        "album": "Demon Days",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-850571388",
+      "title": "DARE (feat. Shaun Ryder & Roses Gabor)",
+      "artist": "Gorillaz",
+      "region": "international",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 850571388,
+        "store_url": "https://music.apple.com/mx/album/dare-feat-shaun-ryder-roses-gabor/850571319?i=850571388&uo=4",
+        "provider_title": "DARE (feat. Shaun Ryder & Roses Gabor)",
+        "provider_artist": "Gorillaz",
+        "provider_release_date": "2005-05-11T07:00:00Z",
+        "album": "Demon Days",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-734841743",
+      "title": "On Melancholy Hill",
+      "artist": "Gorillaz",
+      "region": "international",
+      "year": 2010,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 734841743,
+        "store_url": "https://music.apple.com/mx/album/on-melancholy-hill/734841728?i=734841743&uo=4",
+        "provider_title": "On Melancholy Hill",
+        "provider_artist": "Gorillaz",
+        "provider_release_date": "2010-03-03T08:00:00Z",
+        "album": "On Melancholy Hill - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440834224",
+      "title": "Hey Jude",
+      "artist": "The Beatles",
+      "region": "international",
+      "year": 1968,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440834224,
+        "store_url": "https://music.apple.com/mx/album/hey-jude/1440833098?i=1440834224&uo=4",
+        "provider_title": "Hey Jude",
+        "provider_artist": "The Beatles",
+        "provider_release_date": "1968-08-26T12:00:00Z",
+        "album": "1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1441164805",
+      "title": "Yesterday",
+      "artist": "The Beatles",
+      "region": "international",
+      "year": 1965,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1441164805,
+        "store_url": "https://music.apple.com/mx/album/yesterday/1441164524?i=1441164805&uo=4",
+        "provider_title": "Yesterday",
+        "provider_artist": "The Beatles",
+        "provider_release_date": "1965-08-06T12:00:00Z",
+        "album": "Help!",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440834249",
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "region": "international",
+      "year": 1970,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440834249,
+        "store_url": "https://music.apple.com/mx/album/let-it-be/1440833098?i=1440834249&uo=4",
+        "provider_title": "Let It Be",
+        "provider_artist": "The Beatles",
+        "provider_release_date": "1970-03-06T12:00:00Z",
+        "album": "1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1776311924",
+      "title": "Llueve Sobre La Ciudad",
+      "artist": "Los Bunkers",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1776311924,
+        "store_url": "https://music.apple.com/mx/album/llueve-sobre-la-ciudad/1776311914?i=1776311924&uo=4",
+        "provider_title": "Llueve Sobre La Ciudad",
+        "provider_artist": "Los Bunkers",
+        "provider_release_date": "2005-09-08T12:00:00Z",
+        "album": "Vida De Perros",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1398638466",
+      "title": "Bailando Solo",
+      "artist": "Los Bunkers",
+      "region": "latin_spain",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1398638466,
+        "store_url": "https://music.apple.com/mx/album/bailando-solo/1398637829?i=1398638466&uo=4",
+        "provider_title": "Bailando Solo",
+        "provider_artist": "Los Bunkers",
+        "provider_release_date": "2013-02-05T12:00:00Z",
+        "album": "La Velocidad de la Luz",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-578030948",
+      "title": "Miño",
+      "artist": "Los Bunkers",
+      "region": "latin_spain",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 578030948,
+        "store_url": "https://music.apple.com/mx/album/mi%C3%B1o/578030715?i=578030948&uo=4",
+        "provider_title": "Miño",
+        "provider_artist": "Los Bunkers",
+        "provider_release_date": "2002-06-06T12:00:00Z",
+        "album": "Canción de Lejos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443206483",
+      "title": "Bailando (feat. Sean Paul, Descemer Bueno & Gente de Zona)",
+      "artist": "Enrique Iglesias",
+      "region": "latin_spain",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443206483,
+        "store_url": "https://music.apple.com/mx/album/bailando-feat-sean-paul-descemer-bueno-gente-de-zona/1443206473?i=1443206483&uo=4",
+        "provider_title": "Bailando (feat. Sean Paul, Descemer Bueno & Gente de Zona)",
+        "provider_artist": "Enrique Iglesias",
+        "provider_release_date": "2014-03-14T07:00:00Z",
+        "album": "SEX and LOVE (Bonus Track Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1521763338",
+      "title": "Nunca Te Olvidaré",
+      "artist": "Enrique Iglesias",
+      "region": "latin_spain",
+      "year": 1998,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1521763338,
+        "store_url": "https://music.apple.com/mx/album/nunca-te-olvidar%C3%A9/1521763334?i=1521763338&uo=4",
+        "provider_title": "Nunca Te Olvidaré",
+        "provider_artist": "Enrique Iglesias",
+        "provider_release_date": "1998-09-22T12:00:00Z",
+        "album": "Cosas Del Amor",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1102851197",
+      "title": "DUELE EL CORAZÓN (feat. Wisin)",
+      "artist": "Enrique Iglesias",
+      "region": "latin_spain",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1102851197,
+        "store_url": "https://music.apple.com/mx/album/duele-el-coraz%C3%B3n-feat-wisin/1102851057?i=1102851197&uo=4",
+        "provider_title": "DUELE EL CORAZÓN (feat. Wisin)",
+        "provider_artist": "Enrique Iglesias",
+        "provider_release_date": "2016-04-17T07:00:00Z",
+        "album": "DUELE EL CORAZÓN (feat. Wisin) - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-483407368",
+      "title": "Ya Te Olvidé",
+      "artist": "Yuridia",
+      "region": "mexico",
+      "year": 2011,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 483407368,
+        "store_url": "https://music.apple.com/mx/album/ya-te-olvid%C3%A9/483407366?i=483407368&uo=4",
+        "provider_title": "Ya Te Olvidé",
+        "provider_artist": "Yuridia",
+        "provider_release_date": "2011-11-15T12:00:00Z",
+        "album": "Para Mí",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1640762454",
+      "title": "Qué Agonía",
+      "artist": "Yuridia",
+      "region": "mexico",
+      "year": 2022,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1640762454,
+        "store_url": "https://music.apple.com/mx/album/qu%C3%A9-agon%C3%ADa/1640761614?i=1640762454&uo=4",
+        "provider_title": "Qué Agonía",
+        "provider_artist": "Yuridia & Ángela Aguilar",
+        "provider_release_date": "2022-08-23T12:00:00Z",
+        "album": "Pa' Luego Es Tarde",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-31740483",
+      "title": "Amiga Mía",
+      "artist": "Alejandro Sanz",
+      "region": "latin_spain",
+      "year": 1997,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 31740483,
+        "store_url": "https://music.apple.com/mx/album/amiga-m%C3%ADa/31740473?i=31740483&uo=4",
+        "provider_title": "Amiga Mía",
+        "provider_artist": "Alejandro Sanz",
+        "provider_release_date": "1997-09-09T07:00:00Z",
+        "album": "Alejandro Sanz: Grandes Éxitos 1997-2004",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-367483361",
+      "title": "Mi Soledad y Yo",
+      "artist": "Alejandro Sanz",
+      "region": "latin_spain",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 367483361,
+        "store_url": "https://music.apple.com/mx/album/mi-soledad-y-yo/367483358?i=367483361&uo=4",
+        "provider_title": "Mi Soledad y Yo",
+        "provider_artist": "Alejandro Sanz",
+        "provider_release_date": "1995-06-13T07:00:00Z",
+        "album": "Alejandro Sanz: Grandes Éxitos 1991-2004 (Deluxe Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-193410828",
+      "title": "Y, ¿Si Fuera Ella?",
+      "artist": "Alejandro Sanz",
+      "region": "latin_spain",
+      "year": 1997,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 193410828,
+        "store_url": "https://music.apple.com/mx/album/y-si-fuera-ella/193410821?i=193410828&uo=4",
+        "provider_title": "Y, ¿Si Fuera Ella?",
+        "provider_artist": "Alejandro Sanz",
+        "provider_release_date": "1997-08-04T07:00:00Z",
+        "album": "Más (Bonus Version)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1459216694",
+      "title": "Pretender",
+      "artist": "Official HIGE DANdism",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1459216694,
+        "store_url": "https://music.apple.com/mx/album/pretender/1459216693?i=1459216694&uo=4",
+        "provider_title": "Pretender",
+        "provider_artist": "OFFICIAL HIGE DANDISM",
+        "provider_release_date": "2019-04-17T07:00:00Z",
+        "album": "Pretender - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1492963535",
+      "title": "I LOVE...",
+      "artist": "Official HIGE DANdism",
+      "region": "japan",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1492963535,
+        "store_url": "https://music.apple.com/mx/album/i-love/1492963534?i=1492963535&uo=4",
+        "provider_title": "I LOVE...",
+        "provider_artist": "OFFICIAL HIGE DANDISM",
+        "provider_release_date": "2020-02-12T12:00:00Z",
+        "album": "I LOVE... - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1563683060",
+      "title": "Cry Baby",
+      "artist": "Official HIGE DANdism",
+      "region": "japan",
+      "year": 2021,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1563683060,
+        "store_url": "https://music.apple.com/mx/album/cry-baby/1563683059?i=1563683060&uo=4",
+        "provider_title": "Cry Baby",
+        "provider_artist": "OFFICIAL HIGE DANDISM",
+        "provider_release_date": "2021-05-07T12:00:00Z",
+        "album": "Cry Baby - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-988859187",
+      "title": "Espiral",
+      "artist": "Porter",
+      "region": "mexico",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 988859187,
+        "store_url": "https://music.apple.com/mx/album/espiral/988858863?i=988859187&uo=4",
+        "provider_title": "Espiral",
+        "provider_artist": "Porter",
+        "provider_release_date": "2005-01-01T12:00:00Z",
+        "album": "Donde los Ponys Pastan",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-995385361",
+      "title": "Host of a Ghost",
+      "artist": "Porter",
+      "region": "mexico",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 995385361,
+        "store_url": "https://music.apple.com/mx/album/host-of-a-ghost/995385357?i=995385361&uo=4",
+        "provider_title": "Host of a Ghost",
+        "provider_artist": "Porter",
+        "provider_release_date": "2007-01-01T12:00:00Z",
+        "album": "Atemahawke",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1783173868",
+      "title": "Huitzil",
+      "artist": "Porter",
+      "region": "mexico",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1783173868,
+        "store_url": "https://music.apple.com/mx/album/huitzil/1783173865?i=1783173868&uo=4",
+        "provider_title": "Huitzil",
+        "provider_artist": "Porter",
+        "provider_release_date": "2014-01-01T08:00:00Z",
+        "album": "Moctezuma",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1444184596",
+      "title": "Eres",
+      "artist": "Café Tacvba",
+      "region": "mexico",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1444184596,
+        "store_url": "https://music.apple.com/mx/album/eres/1444184083?i=1444184596&uo=4",
+        "provider_title": "Eres",
+        "provider_artist": "Café Tacvba",
+        "provider_release_date": "2003-01-01T12:00:00Z",
+        "album": "Cuatro Caminos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-36401148",
+      "title": "La Ingrata",
+      "artist": "Café Tacvba",
+      "region": "mexico",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 36401148,
+        "store_url": "https://music.apple.com/mx/album/la-ingrata/36401122?i=36401148&uo=4",
+        "provider_title": "La Ingrata",
+        "provider_artist": "Café Tacvba",
+        "provider_release_date": "1994-07-22T07:00:00Z",
+        "album": "Re",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-36401177",
+      "title": "Las Flores",
+      "artist": "Café Tacvba",
+      "region": "mexico",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 36401177,
+        "store_url": "https://music.apple.com/mx/album/las-flores/36401122?i=36401177&uo=4",
+        "provider_title": "Las Flores",
+        "provider_artist": "Café Tacvba",
+        "provider_release_date": "1994-07-22T07:00:00Z",
+        "album": "Re",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1467933609",
+      "title": "Rakata",
+      "artist": "Wisin & Yandel",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1467933609,
+        "store_url": "https://music.apple.com/mx/album/rakata/1467933401?i=1467933609&uo=4",
+        "provider_title": "Rakata",
+        "provider_artist": "Wisin & Yandel",
+        "provider_release_date": "2005-01-01T12:00:00Z",
+        "album": "Pa'l Mundo",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443612762",
+      "title": "Pam Pam",
+      "artist": "Wisin & Yandel",
+      "region": "latin_spain",
+      "year": 2006,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443612762,
+        "store_url": "https://music.apple.com/mx/album/pam-pam/1443611917?i=1443612762&uo=4",
+        "provider_title": "Pam Pam",
+        "provider_artist": "Wisin & Yandel",
+        "provider_release_date": "2006-01-01T12:00:00Z",
+        "album": "La Historia de el Dúo, Vol. 1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1442227075",
+      "title": "Abusadora",
+      "artist": "Wisin & Yandel",
+      "region": "latin_spain",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1442227075,
+        "store_url": "https://music.apple.com/mx/album/abusadora/1442226373?i=1442227075&uo=4",
+        "provider_title": "Abusadora",
+        "provider_artist": "Wisin & Yandel",
+        "provider_release_date": "2002-01-01T12:00:00Z",
+        "album": "La Revolución (Deluxe)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440743544",
+      "title": "(I Can't Get No) Satisfaction",
+      "artist": "The Rolling Stones",
+      "region": "international",
+      "year": 1965,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440743544,
+        "store_url": "https://music.apple.com/mx/album/i-cant-get-no-satisfaction/1440743344?i=1440743544&uo=4",
+        "provider_title": "(I Can't Get No) Satisfaction",
+        "provider_artist": "The Rolling Stones",
+        "provider_release_date": "1965-06-06T12:00:00Z",
+        "album": "Out of Our Heads",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440853240",
+      "title": "Angie",
+      "artist": "The Rolling Stones",
+      "region": "international",
+      "year": 1973,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440853240,
+        "store_url": "https://music.apple.com/mx/album/angie/1440852826?i=1440853240&uo=4",
+        "provider_title": "Angie",
+        "provider_artist": "The Rolling Stones",
+        "provider_release_date": "1973-08-20T12:00:00Z",
+        "album": "Goats Head Soup (2009 Remaster)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440812153",
+      "title": "Start Me Up",
+      "artist": "The Rolling Stones",
+      "region": "international",
+      "year": 1981,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440812153,
+        "store_url": "https://music.apple.com/mx/album/start-me-up/1440812141?i=1440812153&uo=4",
+        "provider_title": "Start Me Up",
+        "provider_artist": "The Rolling Stones",
+        "provider_release_date": "1981-08-14T07:00:00Z",
+        "album": "Tattoo You",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440735264",
+      "title": "Zombie",
+      "artist": "The Cranberries",
+      "region": "international",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440735264,
+        "store_url": "https://music.apple.com/mx/album/zombie/1440735255?i=1440735264&uo=4",
+        "provider_title": "Zombie",
+        "provider_artist": "The Cranberries",
+        "provider_release_date": "1994-09-13T12:00:00Z",
+        "album": "Stars: The Best Of The Cranberries 1992-2002",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440735263",
+      "title": "Linger",
+      "artist": "The Cranberries",
+      "region": "international",
+      "year": 1993,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440735263,
+        "store_url": "https://music.apple.com/mx/album/linger/1440735255?i=1440735263&uo=4",
+        "provider_title": "Linger",
+        "provider_artist": "The Cranberries",
+        "provider_release_date": "1993-01-01T12:00:00Z",
+        "album": "Stars: The Best Of The Cranberries 1992-2002",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440952474",
+      "title": "Dreams",
+      "artist": "The Cranberries",
+      "region": "international",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440952474,
+        "store_url": "https://music.apple.com/mx/album/dreams/1440952089?i=1440952474&uo=4",
+        "provider_title": "Dreams",
+        "provider_artist": "The Cranberries",
+        "provider_release_date": "1992-09-28T12:00:00Z",
+        "album": "Treasure Box for Boys and Girls: The Complete Sessions 1991–1999",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-268284600",
+      "title": "...Baby One More Time",
+      "artist": "Britney Spears",
+      "region": "international",
+      "year": 1998,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 268284600,
+        "store_url": "https://music.apple.com/mx/album/baby-one-more-time/268284599?i=268284600&uo=4",
+        "provider_title": "...Baby One More Time",
+        "provider_artist": "Britney Spears",
+        "provider_release_date": "1998-09-29T07:00:00Z",
+        "album": "...Baby One More Time",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-264025706",
+      "title": "Oops!...I Did It Again",
+      "artist": "Britney Spears",
+      "region": "international",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 264025706,
+        "store_url": "https://music.apple.com/mx/album/oops-i-did-it-again/264025392?i=264025706&uo=4",
+        "provider_title": "Oops!...I Did It Again",
+        "provider_artist": "Britney Spears",
+        "provider_release_date": "2000-03-27T12:00:00Z",
+        "album": "Greatest Hits: My Prerogative",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-337999857",
+      "title": "Gimme More (Remastered)",
+      "artist": "Britney Spears",
+      "region": "international",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 337999857,
+        "store_url": "https://music.apple.com/mx/album/gimme-more-remastered/337999549?i=337999857&uo=4",
+        "provider_title": "Gimme More (Remastered)",
+        "provider_artist": "Britney Spears",
+        "provider_release_date": "2007-09-20T12:00:00Z",
+        "album": "The Singles Collection (Deluxe Version)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1228739609",
+      "title": "New Rules",
+      "artist": "Dua Lipa",
+      "region": "international",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1228739609,
+        "store_url": "https://music.apple.com/mx/album/new-rules/1228739599?i=1228739609&uo=4",
+        "provider_title": "New Rules",
+        "provider_artist": "Dua Lipa",
+        "provider_release_date": "2017-07-07T12:00:00Z",
+        "album": "Dua Lipa (Deluxe)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1551179223",
+      "title": "Don't Start Now",
+      "artist": "Dua Lipa",
+      "region": "international",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1551179223,
+        "store_url": "https://music.apple.com/mx/album/dont-start-now/1551178998?i=1551179223&uo=4",
+        "provider_title": "Don't Start Now",
+        "provider_artist": "Dua Lipa",
+        "provider_release_date": "2019-10-31T07:00:00Z",
+        "album": "Future Nostalgia (The Moonlight Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1551179407",
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "region": "international",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1551179407,
+        "store_url": "https://music.apple.com/mx/album/levitating/1551178998?i=1551179407&uo=4",
+        "provider_title": "Levitating",
+        "provider_artist": "Dua Lipa",
+        "provider_release_date": "2020-03-27T07:00:00Z",
+        "album": "Future Nostalgia (The Moonlight Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1444899623",
+      "title": "Automatic",
+      "artist": "Hikaru Utada",
+      "region": "japan",
+      "year": 1998,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1444899623,
+        "store_url": "https://music.apple.com/mx/album/automatic/1444899395?i=1444899623&uo=4",
+        "provider_title": "Automatic",
+        "provider_artist": "Hikaru Utada",
+        "provider_release_date": "1998-12-09T08:00:00Z",
+        "album": "Automatic / Time Will Tell - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440747562",
+      "title": "Beautiful World",
+      "artist": "Hikaru Utada",
+      "region": "japan",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440747562,
+        "store_url": "https://music.apple.com/mx/album/beautiful-world/1440747007?i=1440747562&uo=4",
+        "provider_title": "Beautiful World",
+        "provider_artist": "Hikaru Utada",
+        "provider_release_date": "2007-08-29T12:00:00Z",
+        "album": "Utada Hikaru Single Collection Vol.2 (2014 Remastered)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1445042634",
+      "title": "Flavor of Life",
+      "artist": "Hikaru Utada",
+      "region": "japan",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1445042634,
+        "store_url": "https://music.apple.com/mx/album/flavor-of-life/1445042630?i=1445042634&uo=4",
+        "provider_title": "Flavor of Life",
+        "provider_artist": "Hikaru Utada",
+        "provider_release_date": "2007-02-28T08:00:00Z",
+        "album": "Flavor of Life - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-926949979",
+      "title": "Heroes (Single Version)",
+      "artist": "David Bowie",
+      "region": "international",
+      "year": 1977,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 926949979,
+        "store_url": "https://music.apple.com/mx/album/heroes-single-version/926949929?i=926949979&uo=4",
+        "provider_title": "Heroes (Single Version)",
+        "provider_artist": "David Bowie",
+        "provider_release_date": "1977-09-23T12:00:00Z",
+        "album": "Nothing Has Changed (The Best of David Bowie) [Deluxe Edition]",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-771778164",
+      "title": "Let's Dance (Single Version) [Remastered]",
+      "artist": "David Bowie",
+      "region": "international",
+      "year": 1983,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 771778164,
+        "store_url": "https://music.apple.com/mx/album/lets-dance-single-version-remastered/771778151?i=771778164&uo=4",
+        "provider_title": "Let's Dance (Single Version) [Remastered]",
+        "provider_artist": "David Bowie",
+        "provider_release_date": "1983-03-07T12:00:00Z",
+        "album": "Now! That's What I Call 80's",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443227571",
+      "title": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "region": "international",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443227571,
+        "store_url": "https://music.apple.com/mx/album/everybody-wants-to-rule-the-world/1443225973?i=1443227571&uo=4",
+        "provider_title": "Everybody Wants to Rule the World",
+        "provider_artist": "Tears for Fears",
+        "provider_release_date": "1985-02-17T12:00:00Z",
+        "album": "Songs from the Big Chair (Deluxe)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440813509",
+      "title": "Shout",
+      "artist": "Tears for Fears",
+      "region": "international",
+      "year": 1984,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440813509,
+        "store_url": "https://music.apple.com/mx/album/shout/1440813508?i=1440813509&uo=4",
+        "provider_title": "Shout",
+        "provider_artist": "Tears for Fears",
+        "provider_release_date": "1984-11-23T12:00:00Z",
+        "album": "Songs from the Big Chair",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440825700",
+      "title": "Head Over Heels",
+      "artist": "Tears for Fears",
+      "region": "international",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440825700,
+        "store_url": "https://music.apple.com/mx/album/head-over-heels/1440825207?i=1440825700&uo=4",
+        "provider_title": "Head Over Heels",
+        "provider_artist": "Tears for Fears",
+        "provider_release_date": "1985-02-17T12:00:00Z",
+        "album": "Songs From the Big Chair (Super Deluxe Version)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1471459432",
+      "title": "Inferno",
+      "artist": "Mrs. GREEN APPLE",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1471459432,
+        "store_url": "https://music.apple.com/mx/album/inferno/1471459431?i=1471459432&uo=4",
+        "provider_title": "Inferno",
+        "provider_artist": "Mrs. GREEN APPLE",
+        "provider_release_date": "2019-07-18T07:00:00Z",
+        "album": "Inferno - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1623304209",
+      "title": "Dance Hall",
+      "artist": "Mrs. GREEN APPLE",
+      "region": "japan",
+      "year": 2022,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1623304209,
+        "store_url": "https://music.apple.com/mx/album/dance-hall/1623304208?i=1623304209&uo=4",
+        "provider_title": "Dance Hall",
+        "provider_artist": "Mrs. GREEN APPLE",
+        "provider_release_date": "2022-05-24T12:00:00Z",
+        "album": "Dance Hall - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1408505264",
+      "title": "Ao To Natsu",
+      "artist": "Mrs. GREEN APPLE",
+      "region": "japan",
+      "year": 2018,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1408505264,
+        "store_url": "https://music.apple.com/mx/album/ao-to-natsu/1408505088?i=1408505264&uo=4",
+        "provider_title": "Ao To Natsu",
+        "provider_artist": "Mrs. GREEN APPLE",
+        "provider_release_date": "2018-07-12T07:00:00Z",
+        "album": "Ao To Natsu - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537403800",
+      "title": "again",
+      "artist": "YUI",
+      "region": "japan",
+      "year": 2009,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537403800,
+        "store_url": "https://music.apple.com/mx/album/again/1537403799?i=1537403800&uo=4",
+        "provider_title": "again",
+        "provider_artist": "YUI",
+        "provider_release_date": "2009-06-03T12:00:00Z",
+        "album": "again - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537445917",
+      "title": "Rolling star",
+      "artist": "YUI",
+      "region": "japan",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537445917,
+        "store_url": "https://music.apple.com/mx/album/rolling-star/1537445609?i=1537445917&uo=4",
+        "provider_title": "Rolling star",
+        "provider_artist": "YUI",
+        "provider_release_date": "2007-01-17T12:00:00Z",
+        "album": "GREEN GARDEN POP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537446007",
+      "title": "CHE.R.RY",
+      "artist": "YUI",
+      "region": "japan",
+      "year": 2007,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537446007,
+        "store_url": "https://music.apple.com/mx/album/che-r-ry/1537446006?i=1537446007&uo=4",
+        "provider_title": "CHE.R.RY",
+        "provider_artist": "YUI",
+        "provider_release_date": "2007-03-07T12:00:00Z",
+        "album": "ORANGE GARDEN POP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440821643",
+      "title": "Without Me",
+      "artist": "Eminem",
+      "region": "international",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440821643,
+        "store_url": "https://music.apple.com/mx/album/without-me/1440821542?i=1440821643&uo=4",
+        "provider_title": "Without Me",
+        "provider_artist": "Eminem",
+        "provider_release_date": "2002-05-14T07:00:00Z",
+        "album": "The Eminem Show",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440723552",
+      "title": "Stan (feat. Dido)",
+      "artist": "Eminem",
+      "region": "international",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440723552,
+        "store_url": "https://music.apple.com/mx/album/stan-feat-dido/1440723318?i=1440723552&uo=4",
+        "provider_title": "Stan (feat. Dido)",
+        "provider_artist": "Eminem",
+        "provider_release_date": "2000-05-23T12:00:00Z",
+        "album": "Curtain Call: The Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440723739",
+      "title": "The Real Slim Shady",
+      "artist": "Eminem",
+      "region": "international",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440723739,
+        "store_url": "https://music.apple.com/mx/album/the-real-slim-shady/1440723318?i=1440723739&uo=4",
+        "provider_title": "The Real Slim Shady",
+        "provider_artist": "Eminem",
+        "provider_release_date": "2000-04-15T12:00:00Z",
+        "album": "Curtain Call: The Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1551479993",
+      "title": "DDU-DU DDU-DU",
+      "artist": "BLACKPINK",
+      "region": "international",
+      "year": 2018,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1551479993,
+        "store_url": "https://music.apple.com/mx/album/ddu-du-ddu-du/1551479990?i=1551479993&uo=4",
+        "provider_title": "DDU-DU DDU-DU",
+        "provider_artist": "BLACKPINK",
+        "provider_release_date": "2018-06-15T12:00:00Z",
+        "album": "SQUARE UP - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1551479992",
+      "title": "Kill This Love",
+      "artist": "BLACKPINK",
+      "region": "international",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1551479992,
+        "store_url": "https://music.apple.com/mx/album/kill-this-love/1551479989?i=1551479992&uo=4",
+        "provider_title": "Kill This Love",
+        "provider_artist": "BLACKPINK",
+        "provider_release_date": "2019-04-04T12:00:00Z",
+        "album": "KILL THIS LOVE - EP",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1533894669",
+      "title": "How You Like That",
+      "artist": "BLACKPINK",
+      "region": "international",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1533894669,
+        "store_url": "https://music.apple.com/mx/album/how-you-like-that/1533894050?i=1533894669&uo=4",
+        "provider_title": "How You Like That",
+        "provider_artist": "BLACKPINK",
+        "provider_release_date": "2020-06-26T07:00:00Z",
+        "album": "THE ALBUM",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1536364102",
+      "title": "Re:Re:",
+      "artist": "Asian Kung-Fu Generation",
+      "region": "japan",
+      "year": 2004,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1536364102,
+        "store_url": "https://music.apple.com/mx/album/re-re/1536364094?i=1536364102&uo=4",
+        "provider_title": "Re:Re:",
+        "provider_artist": "Asian Kung-Fu Generation",
+        "provider_release_date": "2004-10-20T12:00:00Z",
+        "album": "ソルファ",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-903276600",
+      "title": "少女A",
+      "artist": "Akina Nakamori",
+      "region": "japan",
+      "year": 1982,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 903276600,
+        "store_url": "https://music.apple.com/mx/album/%E5%B0%91%E5%A5%B3a/903276583?i=903276600&uo=4",
+        "provider_title": "少女A",
+        "provider_artist": "Akina Nakamori",
+        "provider_release_date": "1982-07-28T12:00:00Z",
+        "album": "BEST AKINA メモワール",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-903279007",
+      "title": "スローモーション",
+      "artist": "Akina Nakamori",
+      "region": "japan",
+      "year": 1982,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 903279007,
+        "store_url": "https://music.apple.com/mx/album/%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/903278986?i=903279007&uo=4",
+        "provider_title": "スローモーション",
+        "provider_artist": "Akina Nakamori",
+        "provider_release_date": "1982-07-01T07:00:00Z",
+        "album": "プロローグ〈序幕〉",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-903275833",
+      "title": "北ウイング",
+      "artist": "Akina Nakamori",
+      "region": "japan",
+      "year": 1984,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 903275833,
+        "store_url": "https://music.apple.com/mx/album/%E5%8C%97%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%B0/903275787?i=903275833&uo=4",
+        "provider_title": "北ウイング",
+        "provider_artist": "Akina Nakamori",
+        "provider_release_date": "1984-01-01T08:00:00Z",
+        "album": "ANNIVERSARY FROM NEW YORK AND NASSAU",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1627575769",
+      "title": "Butter",
+      "artist": "BTS",
+      "region": "international",
+      "year": 2021,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1627575769,
+        "store_url": "https://music.apple.com/mx/album/butter/1627573936?i=1627575769&uo=4",
+        "provider_title": "Butter",
+        "provider_artist": "BTS",
+        "provider_release_date": "2021-05-21T12:00:00Z",
+        "album": "Proof",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1599172208",
+      "title": "Boy With Luv (feat. Halsey)",
+      "artist": "BTS",
+      "region": "international",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1599172208,
+        "store_url": "https://music.apple.com/mx/album/boy-with-luv-feat-halsey/1599171924?i=1599172208&uo=4",
+        "provider_title": "Boy With Luv (feat. Halsey)",
+        "provider_artist": "BTS",
+        "provider_release_date": "2019-04-12T12:00:00Z",
+        "album": "MAP OF THE SOUL : PERSONA",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1596529066",
+      "title": "DNA",
+      "artist": "BTS",
+      "region": "international",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1596529066,
+        "store_url": "https://music.apple.com/mx/album/dna/1596529064?i=1596529066&uo=4",
+        "provider_title": "DNA",
+        "provider_artist": "BTS",
+        "provider_release_date": "2017-09-18T12:00:00Z",
+        "album": "LOVE YOURSELF 承 'Her'",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-945575413",
+      "title": "Californication",
+      "artist": "Red Hot Chili Peppers",
+      "region": "international",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 945575413,
+        "store_url": "https://music.apple.com/mx/album/californication/945575406?i=945575413&uo=4",
+        "provider_title": "Californication",
+        "provider_artist": "Red Hot Chili Peppers",
+        "provider_release_date": "1999-06-08T07:00:00Z",
+        "album": "Californication (Remastered)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-945575411",
+      "title": "Otherside",
+      "artist": "Red Hot Chili Peppers",
+      "region": "international",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 945575411,
+        "store_url": "https://music.apple.com/mx/album/otherside/945575406?i=945575411&uo=4",
+        "provider_title": "Otherside",
+        "provider_artist": "Red Hot Chili Peppers",
+        "provider_release_date": "1999-06-08T07:00:00Z",
+        "album": "Californication (Remastered)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-945578427",
+      "title": "Can't Stop",
+      "artist": "Red Hot Chili Peppers",
+      "region": "international",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 945578427,
+        "store_url": "https://music.apple.com/mx/album/cant-stop/945578420?i=945578427&uo=4",
+        "provider_title": "Can't Stop",
+        "provider_artist": "Red Hot Chili Peppers",
+        "provider_release_date": "2002-07-09T07:00:00Z",
+        "album": "By the Way",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1802573542",
+      "title": "Usseewa",
+      "artist": "Ado",
+      "region": "japan",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1802573542,
+        "store_url": "https://music.apple.com/mx/album/usseewa/1802573171?i=1802573542&uo=4",
+        "provider_title": "Usseewa",
+        "provider_artist": "Ado",
+        "provider_release_date": "2020-10-23T07:00:00Z",
+        "album": "Ado's Best Adobum",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1603820299",
+      "title": "Odo",
+      "artist": "Ado",
+      "region": "japan",
+      "year": 2021,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1603820299,
+        "store_url": "https://music.apple.com/mx/album/odo/1603820296?i=1603820299&uo=4",
+        "provider_title": "Odo",
+        "provider_artist": "Ado",
+        "provider_release_date": "2021-04-27T07:00:00Z",
+        "album": "Kyougen",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1636446946",
+      "title": "New Genesis",
+      "artist": "Ado",
+      "region": "japan",
+      "year": 2022,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1636446946,
+        "store_url": "https://music.apple.com/mx/album/new-genesis/1636446787?i=1636446946&uo=4",
+        "provider_title": "New Genesis",
+        "provider_artist": "Ado",
+        "provider_release_date": "2022-06-08T07:00:00Z",
+        "album": "UTA'S SONGS ONE PIECE FILM RED",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1445039463",
+      "title": "Mi Gente (feat. Beyoncé)",
+      "artist": "J Balvin",
+      "region": "latin_spain",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1445039463,
+        "store_url": "https://music.apple.com/mx/album/mi-gente-feat-beyonc%C3%A9/1445039447?i=1445039463&uo=4",
+        "provider_title": "Mi Gente (feat. Beyoncé)",
+        "provider_artist": "J Balvin & Willy William",
+        "provider_release_date": "2017-01-01T12:00:00Z",
+        "album": "Mi Gente (feat. Beyoncé) - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440835180",
+      "title": "Ginza",
+      "artist": "J Balvin",
+      "region": "latin_spain",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440835180,
+        "store_url": "https://music.apple.com/mx/album/ginza/1440834941?i=1440835180&uo=4",
+        "provider_title": "Ginza",
+        "provider_artist": "J Balvin",
+        "provider_release_date": "2016-01-01T12:00:00Z",
+        "album": "Energía",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440817278",
+      "title": "Ay Vamos",
+      "artist": "J Balvin",
+      "region": "latin_spain",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440817278,
+        "store_url": "https://music.apple.com/mx/album/ay-vamos/1440817272?i=1440817278&uo=4",
+        "provider_title": "Ay Vamos",
+        "provider_artist": "J Balvin",
+        "provider_release_date": "2014-07-22T12:00:00Z",
+        "album": "La Familia B Sides",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-280862234",
+      "title": "Rosas",
+      "artist": "La Oreja de Van Gogh",
+      "region": "latin_spain",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 280862234,
+        "store_url": "https://music.apple.com/mx/album/rosas/280862182?i=280862234&uo=4",
+        "provider_title": "Rosas",
+        "provider_artist": "La Oreja de Van Gogh",
+        "provider_release_date": "2003-04-29T07:00:00Z",
+        "album": "Lo Que Te Conté Mientras Te Hacías la Dormida",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-269881005",
+      "title": "La Playa",
+      "artist": "La Oreja de Van Gogh",
+      "region": "latin_spain",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 269881005,
+        "store_url": "https://music.apple.com/mx/album/la-playa/269880919?i=269881005&uo=4",
+        "provider_title": "La Playa",
+        "provider_artist": "La Oreja de Van Gogh",
+        "provider_release_date": "2000-09-11T12:00:00Z",
+        "album": "París",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-280862222",
+      "title": "Puedes Contar Conmigo",
+      "artist": "La Oreja de Van Gogh",
+      "region": "latin_spain",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 280862222,
+        "store_url": "https://music.apple.com/mx/album/puedes-contar-conmigo/280862182?i=280862222&uo=4",
+        "provider_title": "Puedes Contar Conmigo",
+        "provider_artist": "La Oreja de Van Gogh",
+        "provider_release_date": "2003-03-01T08:00:00Z",
+        "album": "Lo Que Te Conté Mientras Te Hacías la Dormida",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-594061856",
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "region": "international",
+      "year": 1977,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 594061856,
+        "store_url": "https://music.apple.com/mx/album/dreams/594061854?i=594061856&uo=4",
+        "provider_title": "Dreams",
+        "provider_artist": "Fleetwood Mac",
+        "provider_release_date": "1977-02-04T08:00:00Z",
+        "album": "Rumours",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-594061859",
+      "title": "Go Your Own Way",
+      "artist": "Fleetwood Mac",
+      "region": "international",
+      "year": 1976,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 594061859,
+        "store_url": "https://music.apple.com/mx/album/go-your-own-way/594061854?i=594061859&uo=4",
+        "provider_title": "Go Your Own Way",
+        "provider_artist": "Fleetwood Mac",
+        "provider_release_date": "1976-12-01T08:00:00Z",
+        "album": "Rumours",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440790765",
+      "title": "The Chain",
+      "artist": "Fleetwood Mac",
+      "region": "international",
+      "year": 1977,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440790765,
+        "store_url": "https://music.apple.com/mx/album/the-chain/1440790419?i=1440790765&uo=4",
+        "provider_title": "The Chain",
+        "provider_artist": "Fleetwood Mac",
+        "provider_release_date": "1977-02-01T12:00:00Z",
+        "album": "Guardians of the Galaxy, Vol. 2: Awesome Mix, Vol. 2 (Original Motion Picture Soundtrack)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1464635122",
+      "title": "Ray",
+      "artist": "BUMP OF CHICKEN",
+      "region": "japan",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1464635122,
+        "store_url": "https://music.apple.com/mx/album/ray/1464635119?i=1464635122&uo=4",
+        "provider_title": "Ray",
+        "provider_artist": "BUMP OF CHICKEN",
+        "provider_release_date": "2014-03-12T12:00:00Z",
+        "album": "Ray",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1762949834",
+      "title": "アカシア",
+      "artist": "BUMP OF CHICKEN",
+      "region": "japan",
+      "year": 2020,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1762949834,
+        "store_url": "https://music.apple.com/mx/album/%E3%82%A2%E3%82%AB%E3%82%B7%E3%82%A2/1762949565?i=1762949834&uo=4",
+        "provider_title": "アカシア",
+        "provider_artist": "BUMP OF CHICKEN",
+        "provider_release_date": "2020-09-30T12:00:00Z",
+        "album": "Iris",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440898421",
+      "title": "Cómo Te Voy A Olvidar",
+      "artist": "Los Ángeles Azules",
+      "region": "mexico",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440898421,
+        "store_url": "https://music.apple.com/mx/album/c%C3%B3mo-te-voy-a-olvidar/1440897849?i=1440898421&uo=4",
+        "provider_title": "Cómo Te Voy A Olvidar",
+        "provider_artist": "Los Ángeles Azules",
+        "provider_release_date": "1996-01-01T12:00:00Z",
+        "album": "Singles",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440898447",
+      "title": "El Listón De Tu Pelo",
+      "artist": "Los Ángeles Azules",
+      "region": "mexico",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440898447,
+        "store_url": "https://music.apple.com/mx/album/el-list%C3%B3n-de-tu-pelo/1440897849?i=1440898447&uo=4",
+        "provider_title": "El Listón De Tu Pelo",
+        "provider_artist": "Los Ángeles Azules",
+        "provider_release_date": "1999-01-01T12:00:00Z",
+        "album": "Singles",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440927485",
+      "title": "17 Años",
+      "artist": "Los Ángeles Azules",
+      "region": "mexico",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440927485,
+        "store_url": "https://music.apple.com/mx/album/17-a%C3%B1os/1440927113?i=1440927485&uo=4",
+        "provider_title": "17 Años",
+        "provider_artist": "Los Ángeles Azules",
+        "provider_release_date": "1999-01-01T12:00:00Z",
+        "album": "Grandes Éxitos Remezclados y Remasterizados: los Ángeles Azules",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1785999526",
+      "title": "Gasolina",
+      "artist": "Daddy Yankee",
+      "region": "latin_spain",
+      "year": 2004,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1785999526,
+        "store_url": "https://music.apple.com/mx/album/gasolina/1785999523?i=1785999526&uo=4",
+        "provider_title": "Gasolina",
+        "provider_artist": "Daddy Yankee",
+        "provider_release_date": "2004-01-01T12:00:00Z",
+        "album": "Gasolina - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1786000220",
+      "title": "Lo Que Pasó, Pasó",
+      "artist": "Daddy Yankee",
+      "region": "latin_spain",
+      "year": 2004,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1786000220,
+        "store_url": "https://music.apple.com/mx/album/lo-que-pas%C3%B3-pas%C3%B3/1785999696?i=1786000220&uo=4",
+        "provider_title": "Lo Que Pasó, Pasó",
+        "provider_artist": "Daddy Yankee",
+        "provider_release_date": "2004-05-16T12:00:00Z",
+        "album": "Barrio Fino (Deluxe Version)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-715685003",
+      "title": "Limbo",
+      "artist": "Daddy Yankee",
+      "region": "latin_spain",
+      "year": 2012,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 715685003,
+        "store_url": "https://music.apple.com/mx/album/limbo/715683380?i=715685003&uo=4",
+        "provider_title": "Limbo",
+        "provider_artist": "Daddy Yankee",
+        "provider_release_date": "2012-09-11T07:00:00Z",
+        "album": "Prestige",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322115454",
+      "title": "Camino de Guanajuato",
+      "artist": "José Alfredo Jiménez",
+      "region": "mexico",
+      "year": 1951,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322115454,
+        "store_url": "https://music.apple.com/mx/album/camino-de-guanajuato/322115415?i=322115454&uo=4",
+        "provider_title": "Camino de Guanajuato",
+        "provider_artist": "José Alfredo Jiménez",
+        "provider_release_date": "1951-01-01T12:00:00Z",
+        "album": "15 Autenticos Exitos De: José Alfredo Jimenez",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-304752536",
+      "title": "Si Nos Dejan",
+      "artist": "José Alfredo Jiménez",
+      "region": "mexico",
+      "year": 1968,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 304752536,
+        "store_url": "https://music.apple.com/mx/album/si-nos-dejan/304752534?i=304752536&uo=4",
+        "provider_title": "Si Nos Dejan",
+        "provider_artist": "José Alfredo Jiménez",
+        "provider_release_date": "1968-01-01T12:00:00Z",
+        "album": "Si Nos Dejan",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-201871230",
+      "title": "El Rey",
+      "artist": "José Alfredo Jiménez",
+      "region": "mexico",
+      "year": 1971,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 201871230,
+        "store_url": "https://music.apple.com/mx/album/el-rey/201871145?i=201871230&uo=4",
+        "provider_title": "El Rey",
+        "provider_artist": "José Alfredo Jiménez",
+        "provider_release_date": "1971-01-01T08:00:00Z",
+        "album": "Las 100 Clásicas, Vol. 2",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1374950946",
+      "title": "Tomorrow Never Knows",
+      "artist": "Mr.Children",
+      "region": "japan",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1374950946,
+        "store_url": "https://music.apple.com/mx/album/tomorrow-never-knows/1374950945?i=1374950946&uo=4",
+        "provider_title": "Tomorrow Never Knows",
+        "provider_artist": "Mr.Children",
+        "provider_release_date": "1994-11-10T12:00:00Z",
+        "album": "Tomorrow Never Knows - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1375203242",
+      "title": "Innocent World",
+      "artist": "Mr.Children",
+      "region": "japan",
+      "year": 1994,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1375203242,
+        "store_url": "https://music.apple.com/mx/album/innocent-world/1375203234?i=1375203242&uo=4",
+        "provider_title": "Innocent World",
+        "provider_artist": "Mr.Children",
+        "provider_release_date": "1994-06-01T12:00:00Z",
+        "album": "Mr.Children 1992-1995",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1375002610",
+      "title": "Hanabi",
+      "artist": "Mr.Children",
+      "region": "japan",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1375002610,
+        "store_url": "https://music.apple.com/mx/album/hanabi/1375002608?i=1375002610&uo=4",
+        "provider_title": "Hanabi",
+        "provider_artist": "Mr.Children",
+        "provider_release_date": "2008-09-03T12:00:00Z",
+        "album": "Hanabi - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-159602268",
+      "title": "Atrévete-Te-Te",
+      "artist": "Calle 13",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 159602268,
+        "store_url": "https://music.apple.com/mx/album/atr%C3%A9vete-te-te/159601836?i=159602268&uo=4",
+        "provider_title": "Atrévete-Te-Te",
+        "provider_artist": "Calle 13",
+        "provider_release_date": "2005-11-29T08:00:00Z",
+        "album": "Calle 13",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-401208560",
+      "title": "Latinoamérica (feat. Totó la Momposina, Susana Baca & María Rita)",
+      "artist": "Calle 13",
+      "region": "latin_spain",
+      "year": 2010,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 401208560,
+        "store_url": "https://music.apple.com/mx/album/latinoam%C3%A9rica-feat-tot%C3%B3-la-momposina-susana-baca-mar%C3%ADa/401203649?i=401208560&uo=4",
+        "provider_title": "Latinoamérica (feat. Totó la Momposina, Susana Baca & María Rita)",
+        "provider_artist": "Calle 13",
+        "provider_release_date": "2010-11-19T12:00:00Z",
+        "album": "Entren los Que Quieran",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-401206816",
+      "title": "La Vuelta al Mundo",
+      "artist": "Calle 13",
+      "region": "latin_spain",
+      "year": 2010,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 401206816,
+        "store_url": "https://music.apple.com/mx/album/la-vuelta-al-mundo/401203649?i=401206816&uo=4",
+        "provider_title": "La Vuelta al Mundo",
+        "provider_artist": "Calle 13",
+        "provider_release_date": "2010-11-19T12:00:00Z",
+        "album": "Entren los Que Quieran",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440799252",
+      "title": "No Me Doy Por Vencido",
+      "artist": "Luis Fonsi",
+      "region": "latin_spain",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440799252,
+        "store_url": "https://music.apple.com/mx/album/no-me-doy-por-vencido/1440798997?i=1440799252&uo=4",
+        "provider_title": "No Me Doy Por Vencido",
+        "provider_artist": "Luis Fonsi",
+        "provider_release_date": "2008-01-01T12:00:00Z",
+        "album": "Palabras del Silencio",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440799481",
+      "title": "Aquí Estoy Yo (feat. Noel Schajris & David Bisbal)",
+      "artist": "Luis Fonsi",
+      "region": "latin_spain",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440799481,
+        "store_url": "https://music.apple.com/mx/album/aqu%C3%AD-estoy-yo-feat-noel-schajris-david-bisbal/1440798997?i=1440799481&uo=4",
+        "provider_title": "Aquí Estoy Yo (feat. Noel Schajris & David Bisbal)",
+        "provider_artist": "Luis Fonsi",
+        "provider_release_date": "2008-08-26T07:00:00Z",
+        "album": "Palabras del Silencio",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443644747",
+      "title": "Imagíname Sin Ti",
+      "artist": "Luis Fonsi",
+      "region": "latin_spain",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443644747,
+        "store_url": "https://music.apple.com/mx/album/imag%C3%ADname-sin-ti/1443644599?i=1443644747&uo=4",
+        "provider_title": "Imagíname Sin Ti",
+        "provider_artist": "Luis Fonsi",
+        "provider_release_date": "2000-06-20T07:00:00Z",
+        "album": "Eterno",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-162308851",
+      "title": "Torero",
+      "artist": "Chayanne",
+      "region": "latin_spain",
+      "year": 2002,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 162308851,
+        "store_url": "https://music.apple.com/mx/album/torero/162308470?i=162308851&uo=4",
+        "provider_title": "Torero",
+        "provider_artist": "Chayanne",
+        "provider_release_date": "2002-01-01T12:00:00Z",
+        "album": "Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-162309674",
+      "title": "Tiempo de Vals",
+      "artist": "Chayanne",
+      "region": "latin_spain",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 162309674,
+        "store_url": "https://music.apple.com/mx/album/tiempo-de-vals/162308470?i=162309674&uo=4",
+        "provider_title": "Tiempo de Vals",
+        "provider_artist": "Chayanne",
+        "provider_release_date": "1985-12-31T12:00:00Z",
+        "album": "Grandes Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-352213611",
+      "title": "Dejaría Todo",
+      "artist": "Chayanne",
+      "region": "latin_spain",
+      "year": 1998,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 352213611,
+        "store_url": "https://music.apple.com/mx/album/dejar%C3%ADa-todo/352213484?i=352213611&uo=4",
+        "provider_title": "Dejaría Todo",
+        "provider_artist": "Chayanne",
+        "provider_release_date": "1998-09-29T07:00:00Z",
+        "album": "Lo Esencial de Amor del Bueno",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-293824889",
+      "title": "Olvídala",
+      "artist": "Los Palmeras",
+      "region": "latin_spain",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 293824889,
+        "store_url": "https://music.apple.com/mx/album/olv%C3%ADdala/293824857?i=293824889&uo=4",
+        "provider_title": "Olvídala",
+        "provider_artist": "Los Palmeras",
+        "provider_release_date": "1999-03-15T12:00:00Z",
+        "album": "Voló la Paloma / Un Toque Diferente",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-724352963",
+      "title": "Fruta Fresca",
+      "artist": "Carlos Vives",
+      "region": "latin_spain",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 724352963,
+        "store_url": "https://music.apple.com/mx/album/fruta-fresca/724352599?i=724352963&uo=4",
+        "provider_title": "Fruta Fresca",
+        "provider_artist": "Carlos Vives",
+        "provider_release_date": "1999-08-22T12:00:00Z",
+        "album": "El Amor de Mi Tierra",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-724363093",
+      "title": "Carito",
+      "artist": "Carlos Vives",
+      "region": "latin_spain",
+      "year": 2001,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 724363093,
+        "store_url": "https://music.apple.com/mx/album/carito/724362884?i=724363093&uo=4",
+        "provider_title": "Carito",
+        "provider_artist": "Carlos Vives",
+        "provider_release_date": "2001-01-01T12:00:00Z",
+        "album": "Déjame Entrar",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1543817006",
+      "title": "Pa' Mayte",
+      "artist": "Carlos Vives",
+      "region": "latin_spain",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1543817006,
+        "store_url": "https://music.apple.com/mx/album/pa-mayte/1543817001?i=1543817006&uo=4",
+        "provider_title": "Pa' Mayte",
+        "provider_artist": "Carlos Vives",
+        "provider_release_date": "1995-07-25T12:00:00Z",
+        "album": "La Tierra del Olvido",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537460612",
+      "title": "Lemon",
+      "artist": "Kenshi Yonezu",
+      "region": "japan",
+      "year": 2018,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537460612,
+        "store_url": "https://music.apple.com/mx/album/lemon/1537460610?i=1537460612&uo=4",
+        "provider_title": "Lemon",
+        "provider_artist": "Kenshi Yonezu",
+        "provider_release_date": "2018-02-12T12:00:00Z",
+        "album": "Lemon - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1653922188",
+      "title": "KICK BACK",
+      "artist": "Kenshi Yonezu",
+      "region": "japan",
+      "year": 2022,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1653922188,
+        "store_url": "https://music.apple.com/mx/album/kick-back/1653922186?i=1653922188&uo=4",
+        "provider_title": "KICK BACK",
+        "provider_artist": "Kenshi Yonezu",
+        "provider_release_date": "2022-10-12T07:00:00Z",
+        "album": "KICK BACK - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1537279545",
+      "title": "LOSER",
+      "artist": "Kenshi Yonezu",
+      "region": "japan",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1537279545,
+        "store_url": "https://music.apple.com/mx/album/loser/1537279544?i=1537279545&uo=4",
+        "provider_title": "LOSER",
+        "provider_artist": "Kenshi Yonezu",
+        "provider_release_date": "2016-09-26T12:00:00Z",
+        "album": "LOSER / ナンバーナイン - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-693490632",
+      "title": "Yo Soy Aquel",
+      "artist": "Raphael",
+      "region": "latin_spain",
+      "year": 1967,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 693490632,
+        "store_url": "https://music.apple.com/mx/album/yo-soy-aquel/693490631?i=693490632&uo=4",
+        "provider_title": "Yo Soy Aquel",
+        "provider_artist": "Raphael",
+        "provider_release_date": "1967-12-23T12:00:00Z",
+        "album": "Raphael: 30 Éxitos Insuperables",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-693490637",
+      "title": "Mi Gran Noche",
+      "artist": "Raphael",
+      "region": "latin_spain",
+      "year": 1967,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 693490637,
+        "store_url": "https://music.apple.com/mx/album/mi-gran-noche/693490631?i=693490637&uo=4",
+        "provider_title": "Mi Gran Noche",
+        "provider_artist": "Raphael",
+        "provider_release_date": "1967-12-30T12:00:00Z",
+        "album": "Raphael: 30 Éxitos Insuperables",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-693490647",
+      "title": "Como Yo Te Amo",
+      "artist": "Raphael",
+      "region": "latin_spain",
+      "year": 1980,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 693490647,
+        "store_url": "https://music.apple.com/mx/album/como-yo-te-amo/693490631?i=693490647&uo=4",
+        "provider_title": "Como Yo Te Amo",
+        "provider_artist": "Raphael",
+        "provider_release_date": "1980-01-01T12:00:00Z",
+        "album": "Raphael: 30 Éxitos Insuperables",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1538116461",
+      "title": "Teenager Forever",
+      "artist": "King Gnu",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1538116461,
+        "store_url": "https://music.apple.com/mx/album/teenager-forever/1538116458?i=1538116461&uo=4",
+        "provider_title": "Teenager Forever",
+        "provider_artist": "King Gnu",
+        "provider_release_date": "2019-12-20T12:00:00Z",
+        "album": "CEREMONY",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1702823583",
+      "title": "SPECIALZ",
+      "artist": "King Gnu",
+      "region": "japan",
+      "year": 2023,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1702823583,
+        "store_url": "https://music.apple.com/mx/album/specialz/1702823577?i=1702823583&uo=4",
+        "provider_title": "SPECIALZ",
+        "provider_artist": "King Gnu",
+        "provider_release_date": "2023-09-01T12:00:00Z",
+        "album": "SPECIALZ - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-368555810",
+      "title": "Take On Me",
+      "artist": "a-ha",
+      "region": "international",
+      "year": 1984,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 368555810,
+        "store_url": "https://music.apple.com/mx/album/take-on-me/368555809?i=368555810&uo=4",
+        "provider_title": "Take On Me",
+        "provider_artist": "a-ha",
+        "provider_release_date": "1984-10-19T07:00:00Z",
+        "album": "The Singles 1984-2004 (Remastered)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-368555811",
+      "title": "The Sun Always Shines On TV",
+      "artist": "a-ha",
+      "region": "international",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 368555811,
+        "store_url": "https://music.apple.com/mx/album/the-sun-always-shines-on-tv/368555809?i=368555811&uo=4",
+        "provider_title": "The Sun Always Shines On TV",
+        "provider_artist": "a-ha",
+        "provider_release_date": "1985-06-01T07:00:00Z",
+        "album": "The Singles 1984-2004 (Remastered)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-880130803",
+      "title": "Jailhouse Rock",
+      "artist": "Elvis Presley",
+      "region": "international",
+      "year": 1957,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 880130803,
+        "store_url": "https://music.apple.com/mx/album/jailhouse-rock/880130653?i=880130803&uo=4",
+        "provider_title": "Jailhouse Rock",
+        "provider_artist": "Elvis Presley",
+        "provider_release_date": "1957-01-01T12:00:00Z",
+        "album": "Bossa Nova Baby: The Ultimate Elvis Party Album (Deluxe Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-388128266",
+      "title": "Can't Help Falling In Love",
+      "artist": "Elvis Presley",
+      "region": "international",
+      "year": 1961,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 388128266,
+        "store_url": "https://music.apple.com/mx/album/cant-help-falling-in-love/388127843?i=388128266&uo=4",
+        "provider_title": "Can't Help Falling In Love",
+        "provider_artist": "Elvis Presley",
+        "provider_release_date": "1961-10-01T08:00:00Z",
+        "album": "Elv1s: 30 #1 Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-217633921",
+      "title": "Hound Dog",
+      "artist": "Elvis Presley",
+      "region": "international",
+      "year": 1956,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 217633921,
+        "store_url": "https://music.apple.com/mx/album/hound-dog/217633715?i=217633921&uo=4",
+        "provider_title": "Hound Dog",
+        "provider_artist": "Elvis Presley",
+        "provider_release_date": "1956-07-13T07:00:00Z",
+        "album": "The Essential Elvis Presley",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-666788983",
+      "title": "紅蓮の弓矢",
+      "artist": "Linked Horizon",
+      "region": "japan",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 666788983,
+        "store_url": "https://music.apple.com/mx/album/%E7%B4%85%E8%93%AE%E3%81%AE%E5%BC%93%E7%9F%A2/666788971?i=666788983&uo=4",
+        "provider_title": "紅蓮の弓矢",
+        "provider_artist": "Linked Horizon",
+        "provider_release_date": "2013-07-10T12:00:00Z",
+        "album": "自由への進撃 - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1229977150",
+      "title": "心臓を捧げよ!",
+      "artist": "Linked Horizon",
+      "region": "japan",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1229977150,
+        "store_url": "https://music.apple.com/mx/album/%E5%BF%83%E8%87%93%E3%82%92%E6%8D%A7%E3%81%92%E3%82%88/1229977139?i=1229977150&uo=4",
+        "provider_title": "心臓を捧げよ!",
+        "provider_artist": "Linked Horizon",
+        "provider_release_date": "2017-05-17T12:00:00Z",
+        "album": "進撃の軌跡",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-666788984",
+      "title": "自由の翼",
+      "artist": "Linked Horizon",
+      "region": "japan",
+      "year": 2013,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 666788984,
+        "store_url": "https://music.apple.com/mx/album/%E8%87%AA%E7%94%B1%E3%81%AE%E7%BF%BC/666788971?i=666788984&uo=4",
+        "provider_title": "自由の翼",
+        "provider_artist": "Linked Horizon",
+        "provider_release_date": "2013-07-10T12:00:00Z",
+        "album": "自由への進撃 - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-388151901",
+      "title": "I Will Always Love You",
+      "artist": "Whitney Houston",
+      "region": "international",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 388151901,
+        "store_url": "https://music.apple.com/mx/album/i-will-always-love-you/388151892?i=388151901&uo=4",
+        "provider_title": "I Will Always Love You",
+        "provider_artist": "Whitney Houston",
+        "provider_release_date": "1992-11-03T08:00:00Z",
+        "album": "The Bodyguard (Original Soundtrack Album)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-349286433",
+      "title": "How Will I Know",
+      "artist": "Whitney Houston",
+      "region": "international",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 349286433,
+        "store_url": "https://music.apple.com/mx/album/how-will-i-know/349286415?i=349286433&uo=4",
+        "provider_title": "How Will I Know",
+        "provider_artist": "Whitney Houston",
+        "provider_release_date": "1985-02-14T08:00:00Z",
+        "album": "Whitney Houston (The Deluxe Anniversary Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-349286436",
+      "title": "Greatest Love of All",
+      "artist": "Whitney Houston",
+      "region": "international",
+      "year": 1985,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 349286436,
+        "store_url": "https://music.apple.com/mx/album/greatest-love-of-all/349286415?i=349286436&uo=4",
+        "provider_title": "Greatest Love of All",
+        "provider_artist": "Whitney Houston",
+        "provider_release_date": "1985-02-14T08:00:00Z",
+        "album": "Whitney Houston (The Deluxe Anniversary Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-157364342",
+      "title": "Crimen",
+      "artist": "Gustavo Cerati",
+      "region": "latin_spain",
+      "year": 2006,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 157364342,
+        "store_url": "https://music.apple.com/mx/album/crimen/157363880?i=157364342&uo=4",
+        "provider_title": "Crimen",
+        "provider_artist": "Gustavo Cerati",
+        "provider_release_date": "2006-03-28T12:00:00Z",
+        "album": "Ahí Vamos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-304793008",
+      "title": "Puente",
+      "artist": "Gustavo Cerati",
+      "region": "latin_spain",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 304793008,
+        "store_url": "https://music.apple.com/mx/album/puente/304792998?i=304793008&uo=4",
+        "provider_title": "Puente",
+        "provider_artist": "Gustavo Cerati",
+        "provider_release_date": "1999-06-28T07:00:00Z",
+        "album": "Bocanada",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-157364223",
+      "title": "Adiós",
+      "artist": "Gustavo Cerati",
+      "region": "latin_spain",
+      "year": 2006,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 157364223,
+        "store_url": "https://music.apple.com/mx/album/adi%C3%B3s/157363880?i=157364223&uo=4",
+        "provider_title": "Adiós",
+        "provider_artist": "Gustavo Cerati",
+        "provider_release_date": "2006-04-04T12:00:00Z",
+        "album": "Ahí Vamos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-927546750",
+      "title": "Frijolero",
+      "artist": "Molotov",
+      "region": "mexico",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 927546750,
+        "store_url": "https://music.apple.com/mx/album/frijolero/927546349?i=927546750&uo=4",
+        "provider_title": "Frijolero",
+        "provider_artist": "Molotov",
+        "provider_release_date": "2003-01-01T12:00:00Z",
+        "album": "Festimad '03",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443173823",
+      "title": "Voto Latino",
+      "artist": "Molotov",
+      "region": "mexico",
+      "year": 1997,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443173823,
+        "store_url": "https://music.apple.com/mx/album/voto-latino/1443173513?i=1443173823&uo=4",
+        "provider_title": "Voto Latino",
+        "provider_artist": "Molotov",
+        "provider_release_date": "1997-01-01T12:00:00Z",
+        "album": "2En1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-193662184",
+      "title": "Antología",
+      "artist": "Shakira",
+      "region": "latin_spain",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 193662184,
+        "store_url": "https://music.apple.com/mx/album/antolog%C3%ADa/193662156?i=193662184&uo=4",
+        "provider_title": "Antología",
+        "provider_artist": "Shakira",
+        "provider_release_date": "1995-10-06T07:00:00Z",
+        "album": "Pies Descalzos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1817217348",
+      "title": "Las de la Intuición",
+      "artist": "Shakira",
+      "region": "latin_spain",
+      "year": 2005,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1817217348,
+        "store_url": "https://music.apple.com/mx/album/las-de-la-intuici%C3%B3n/1817217210?i=1817217348&uo=4",
+        "provider_title": "Las de la Intuición",
+        "provider_artist": "Shakira",
+        "provider_release_date": "2005-06-03T12:00:00Z",
+        "album": "Fijación Oral Volumen 1 (Expanded Edition)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440827112",
+      "title": "Tu Falta de Querer",
+      "artist": "Mon Laferte",
+      "region": "latin_spain",
+      "year": 2014,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440827112,
+        "store_url": "https://music.apple.com/mx/album/tu-falta-de-querer/1440826904?i=1440827112&uo=4",
+        "provider_title": "Tu Falta de Querer",
+        "provider_artist": "Mon Laferte",
+        "provider_release_date": "2014-08-30T12:00:00Z",
+        "album": "Mon Laferte, Vol. 1",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440881194",
+      "title": "Amárrame (feat. Juanes)",
+      "artist": "Mon Laferte",
+      "region": "latin_spain",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440881194,
+        "store_url": "https://music.apple.com/mx/album/am%C3%A1rrame-feat-juanes/1440880818?i=1440881194&uo=4",
+        "provider_title": "Amárrame (feat. Juanes)",
+        "provider_artist": "Mon Laferte",
+        "provider_release_date": "2017-01-01T12:00:00Z",
+        "album": "La Trenza",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440881140",
+      "title": "Mi Buen Amor (feat. Bunbury)",
+      "artist": "Mon Laferte",
+      "region": "latin_spain",
+      "year": 2017,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440881140,
+        "store_url": "https://music.apple.com/mx/album/mi-buen-amor-feat-bunbury/1440880818?i=1440881140&uo=4",
+        "provider_title": "Mi Buen Amor (feat. Bunbury)",
+        "provider_artist": "Mon Laferte",
+        "provider_release_date": "2017-01-01T12:00:00Z",
+        "album": "La Trenza",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-283000191",
+      "title": "ultra soul",
+      "artist": "B'z",
+      "region": "japan",
+      "year": 2001,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 283000191,
+        "store_url": "https://music.apple.com/mx/album/ultra-soul/283000073?i=283000191&uo=4",
+        "provider_title": "ultra soul",
+        "provider_artist": "B'z",
+        "provider_release_date": "2001-03-14T08:00:00Z",
+        "album": "B'z The Best “ULTRA Pleasure”",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-75355679",
+      "title": "LOVE PHANTOM",
+      "artist": "B'z",
+      "region": "japan",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 75355679,
+        "store_url": "https://music.apple.com/mx/album/love-phantom/75356318?i=75355679&uo=4",
+        "provider_title": "LOVE PHANTOM",
+        "provider_artist": "B'z",
+        "provider_release_date": "1995-10-11T12:00:00Z",
+        "album": "LOOSE",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-75353680",
+      "title": "いつかのメリークリスマス",
+      "artist": "B'z",
+      "region": "japan",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 75353680,
+        "store_url": "https://music.apple.com/mx/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AE%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/75354662?i=75353680&uo=4",
+        "provider_title": "いつかのメリークリスマス",
+        "provider_artist": "B'z",
+        "provider_release_date": "1992-12-09T12:00:00Z",
+        "album": "FRIENDS",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1738481628",
+      "title": "Primera Cita",
+      "artist": "Carín León",
+      "region": "mexico",
+      "year": 2022,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1738481628,
+        "store_url": "https://music.apple.com/mx/album/primera-cita/1738481352?i=1738481628&uo=4",
+        "provider_title": "Primera Cita",
+        "provider_artist": "Carin leon",
+        "provider_release_date": "2022-04-20T12:00:00Z",
+        "album": "Primera Cita - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1422648513",
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "region": "international",
+      "year": 1976,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1422648513,
+        "store_url": "https://music.apple.com/mx/album/dancing-queen/1422648512?i=1422648513&uo=4",
+        "provider_title": "Dancing Queen",
+        "provider_artist": "ABBA",
+        "provider_release_date": "1976-01-01T12:00:00Z",
+        "album": "ABBA Gold: Greatest Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1422648970",
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "artist": "ABBA",
+      "region": "international",
+      "year": 1979,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1422648970,
+        "store_url": "https://music.apple.com/mx/album/gimme-gimme-gimme-a-man-after-midnight/1422648512?i=1422648970&uo=4",
+        "provider_title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "provider_artist": "ABBA",
+        "provider_release_date": "1979-04-23T12:00:00Z",
+        "album": "ABBA Gold: Greatest Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1422648844",
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "region": "international",
+      "year": 1980,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1422648844,
+        "store_url": "https://music.apple.com/mx/album/the-winner-takes-it-all/1422648512?i=1422648844&uo=4",
+        "provider_title": "The Winner Takes It All",
+        "provider_artist": "ABBA",
+        "provider_release_date": "1980-07-21T12:00:00Z",
+        "album": "ABBA Gold: Greatest Hits",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1690083928",
+      "title": "Amorcito corazón",
+      "artist": "Pedro Infante",
+      "region": "mexico",
+      "year": 1952,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1690083928,
+        "store_url": "https://music.apple.com/mx/album/amorcito-coraz%C3%B3n/1690083669?i=1690083928&uo=4",
+        "provider_title": "Amorcito corazón",
+        "provider_artist": "Pedro Infante",
+        "provider_release_date": "1952-01-01T08:00:00Z",
+        "album": "Pedro Infante",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1690083670",
+      "title": "Cien años",
+      "artist": "Pedro Infante",
+      "region": "mexico",
+      "year": 1957,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1690083670,
+        "store_url": "https://music.apple.com/mx/album/cien-a%C3%B1os/1690083669?i=1690083670&uo=4",
+        "provider_title": "Cien años",
+        "provider_artist": "Pedro Infante",
+        "provider_release_date": "1957-01-01T08:00:00Z",
+        "album": "Pedro Infante",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1808153545",
+      "title": "No Volveré",
+      "artist": "Pedro Infante",
+      "region": "mexico",
+      "year": 1990,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1808153545,
+        "store_url": "https://music.apple.com/mx/album/no-volver%C3%A9/1808153413?i=1808153545&uo=4",
+        "provider_title": "No Volveré",
+        "provider_artist": "Pedro Infante & Cuco Sánchez",
+        "provider_release_date": "1990-10-25T12:00:00Z",
+        "album": "Pedro Infante y Cuco Sánchez",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-283567164",
+      "title": "I Want It That Way",
+      "artist": "Backstreet Boys",
+      "region": "international",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 283567164,
+        "store_url": "https://music.apple.com/mx/album/i-want-it-that-way/283567119?i=283567164&uo=4",
+        "provider_title": "I Want It That Way",
+        "provider_artist": "Backstreet Boys",
+        "provider_release_date": "1999-04-12T07:00:00Z",
+        "album": "Millennium",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-533020726",
+      "title": "As Long as You Love Me",
+      "artist": "Backstreet Boys",
+      "region": "international",
+      "year": 1996,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 533020726,
+        "store_url": "https://music.apple.com/mx/album/as-long-as-you-love-me/533020724?i=533020726&uo=4",
+        "provider_title": "As Long as You Love Me",
+        "provider_artist": "Backstreet Boys",
+        "provider_release_date": "1996-05-06T12:00:00Z",
+        "album": "Backstreet's Back",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-283567163",
+      "title": "Larger Than Life",
+      "artist": "Backstreet Boys",
+      "region": "international",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 283567163,
+        "store_url": "https://music.apple.com/mx/album/larger-than-life/283567119?i=283567163&uo=4",
+        "provider_title": "Larger Than Life",
+        "provider_artist": "Backstreet Boys",
+        "provider_release_date": "1999-05-18T07:00:00Z",
+        "album": "Millennium",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-289394993",
+      "title": "Seasons",
+      "artist": "Ayumi Hamasaki",
+      "region": "japan",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 289394993,
+        "store_url": "https://music.apple.com/mx/album/seasons/289394939?i=289394993&uo=4",
+        "provider_title": "Seasons",
+        "provider_artist": "Ayumi Hamasaki",
+        "provider_release_date": "2000-06-07T07:00:00Z",
+        "album": "A Complete - All Singles",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-289403701",
+      "title": "M",
+      "artist": "Ayumi Hamasaki",
+      "region": "japan",
+      "year": 2000,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 289403701,
+        "store_url": "https://music.apple.com/mx/album/m/289394939?i=289403701&uo=4",
+        "provider_title": "M",
+        "provider_artist": "Ayumi Hamasaki",
+        "provider_release_date": "2000-12-13T08:00:00Z",
+        "album": "A Complete - All Singles",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-289409009",
+      "title": "Boys & Girls",
+      "artist": "Ayumi Hamasaki",
+      "region": "japan",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 289409009,
+        "store_url": "https://music.apple.com/mx/album/boys-girls/289394939?i=289409009&uo=4",
+        "provider_title": "Boys & Girls",
+        "provider_artist": "Ayumi Hamasaki",
+        "provider_release_date": "1999-07-14T07:00:00Z",
+        "album": "A Complete - All Singles",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-257171414",
+      "title": "Marta Tiene un Marcapasos",
+      "artist": "Hombres G",
+      "region": "latin_spain",
+      "year": 1983,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 257171414,
+        "store_url": "https://music.apple.com/mx/album/marta-tiene-un-marcapasos/257170897?i=257171414&uo=4",
+        "provider_title": "Marta Tiene un Marcapasos",
+        "provider_artist": "Hombres G",
+        "provider_release_date": "1983-01-01T08:00:00Z",
+        "album": "Lo Mejor de los Hombres G",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-79581013",
+      "title": "Te Quiero",
+      "artist": "Hombres G",
+      "region": "latin_spain",
+      "year": 1986,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 79581013,
+        "store_url": "https://music.apple.com/mx/album/te-quiero/79581028?i=79581013&uo=4",
+        "provider_title": "Te Quiero",
+        "provider_artist": "Hombres G",
+        "provider_release_date": "1986-01-01T08:00:00Z",
+        "album": "La Cagaste... Burt Lancaster",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1442443569",
+      "title": "Un Beso y una Flor",
+      "artist": "Nino Bravo",
+      "region": "latin_spain",
+      "year": 1970,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1442443569,
+        "store_url": "https://music.apple.com/mx/album/un-beso-y-una-flor/1442443431?i=1442443569&uo=4",
+        "provider_title": "Un Beso y una Flor",
+        "provider_artist": "Nino Bravo",
+        "provider_release_date": "1970-01-01T12:00:00Z",
+        "album": "Lo Mejor de Nino Bravo",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440771654",
+      "title": "Libre",
+      "artist": "Nino Bravo",
+      "region": "latin_spain",
+      "year": 1972,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440771654,
+        "store_url": "https://music.apple.com/mx/album/libre/1440771374?i=1440771654&uo=4",
+        "provider_title": "Libre",
+        "provider_artist": "Nino Bravo & Juan Carlos Calderón",
+        "provider_release_date": "1972-01-01T12:00:00Z",
+        "album": "N1NO",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1440771647",
+      "title": "Te Quiero Te Quiero",
+      "artist": "Nino Bravo",
+      "region": "latin_spain",
+      "year": 1976,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1440771647,
+        "store_url": "https://music.apple.com/mx/album/te-quiero-te-quiero/1440771374?i=1440771647&uo=4",
+        "provider_title": "Te Quiero Te Quiero",
+        "provider_artist": "Nino Bravo & José Torregrosa",
+        "provider_release_date": "1976-01-01T12:00:00Z",
+        "album": "N1NO",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-322153218",
+      "title": "No Discutamos",
+      "artist": "Lucha Villa",
+      "region": "mexico",
+      "year": 1990,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 322153218,
+        "store_url": "https://music.apple.com/mx/album/no-discutamos/322153203?i=322153218&uo=4",
+        "provider_title": "No Discutamos",
+        "provider_artist": "Lucha Villa & Mariachi Arriba Juárez",
+        "provider_release_date": "1990-07-26T12:00:00Z",
+        "album": "Interpreta a Juan Gabriel",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-382885686",
+      "title": "Amanecí en Tus Brazos",
+      "artist": "Lucha Villa",
+      "region": "mexico",
+      "year": 1984,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 382885686,
+        "store_url": "https://music.apple.com/mx/album/amanec%C3%AD-en-tus-brazos/382885457?i=382885686&uo=4",
+        "provider_title": "Amanecí en Tus Brazos",
+        "provider_artist": "Lucha Villa",
+        "provider_release_date": "1984-01-01T12:00:00Z",
+        "album": "Mexicanísimo-Bicentenario: Lucha Villa",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-382886016",
+      "title": "La Llorona",
+      "artist": "Lucha Villa",
+      "region": "mexico",
+      "year": 2003,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 382886016,
+        "store_url": "https://music.apple.com/mx/album/la-llorona/382885457?i=382886016&uo=4",
+        "provider_title": "La Llorona",
+        "provider_artist": "Lucha Villa",
+        "provider_release_date": "2003-06-04T12:00:00Z",
+        "album": "Mexicanísimo-Bicentenario: Lucha Villa",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1443765696",
+      "title": "El Columpio",
+      "artist": "Los Rieleros del Norte",
+      "region": "mexico",
+      "year": 1995,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1443765696,
+        "store_url": "https://music.apple.com/mx/album/el-columpio/1443765399?i=1443765696&uo=4",
+        "provider_title": "El Columpio",
+        "provider_artist": "Los Rieleros del Norte",
+        "provider_release_date": "1995-04-16T12:00:00Z",
+        "album": "20 Kilates: Los Rieleros del Norte - 20 Éxitos",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1641819720",
+      "title": "Te Quiero Mucho (Remasterizado 2022)",
+      "artist": "Los Rieleros del Norte",
+      "region": "mexico",
+      "year": 1999,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1641819720,
+        "store_url": "https://music.apple.com/mx/album/te-quiero-mucho-remasterizado-2022/1641819117?i=1641819720&uo=4",
+        "provider_title": "Te Quiero Mucho (Remasterizado 2022)",
+        "provider_artist": "Los Rieleros del Norte",
+        "provider_release_date": "1999-01-01T08:00:00Z",
+        "album": "De Corazón Norteño (Remasterizado 2022)",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495513643",
+      "title": "Rata De Dos Patas",
+      "artist": "Paquita la del Barrio",
+      "region": "mexico",
+      "year": 2004,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495513643,
+        "store_url": "https://music.apple.com/mx/album/rata-de-dos-patas/1495513347?i=1495513643&uo=4",
+        "provider_title": "Rata De Dos Patas",
+        "provider_artist": "Paquita la del Barrio",
+        "provider_release_date": "2004-11-05T12:00:00Z",
+        "album": "Taco Placero",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495460810",
+      "title": "Tres Veces Te Engañé",
+      "artist": "Paquita la del Barrio",
+      "region": "mexico",
+      "year": 1993,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495460810,
+        "store_url": "https://music.apple.com/mx/album/tres-veces-te-enga%C3%B1%C3%A9/1495460804?i=1495460810&uo=4",
+        "provider_title": "Tres Veces Te Engañé",
+        "provider_artist": "Paquita la del Barrio",
+        "provider_release_date": "1993-09-02T12:00:00Z",
+        "album": "Tres Veces Te Engañé",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1495507931",
+      "title": "Cheque En Blanco",
+      "artist": "Paquita la del Barrio",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1495507931,
+        "store_url": "https://music.apple.com/mx/album/cheque-en-blanco/1495507505?i=1495507931&uo=4",
+        "provider_title": "Cheque En Blanco",
+        "provider_artist": "Paquita la del Barrio",
+        "provider_release_date": "1992-12-07T12:00:00Z",
+        "album": "Desquítate Conmigo",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1830273490",
+      "title": "Gimme Chocolate!!",
+      "artist": "BABYMETAL",
+      "region": "japan",
+      "year": 2015,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1830273490,
+        "store_url": "https://music.apple.com/mx/album/gimme-chocolate/1830273487?i=1830273490&uo=4",
+        "provider_title": "Gimme Chocolate!!",
+        "provider_artist": "BABYMETAL",
+        "provider_release_date": "2015-05-31T12:00:00Z",
+        "album": "BABYMETAL",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1830273197",
+      "title": "KARATE",
+      "artist": "BABYMETAL",
+      "region": "japan",
+      "year": 2016,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1830273197,
+        "store_url": "https://music.apple.com/mx/album/karate/1830273195?i=1830273197&uo=4",
+        "provider_title": "KARATE",
+        "provider_artist": "BABYMETAL",
+        "provider_release_date": "2016-02-26T12:00:00Z",
+        "album": "METAL RESISTANCE",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1830275080",
+      "title": "PA PA YA!! (feat. F.HERO)",
+      "artist": "BABYMETAL",
+      "region": "japan",
+      "year": 2019,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1830275080,
+        "store_url": "https://music.apple.com/mx/album/pa-pa-ya-feat-f-hero/1830274818?i=1830275080&uo=4",
+        "provider_title": "PA PA YA!! (feat. F.HERO)",
+        "provider_artist": "BABYMETAL",
+        "provider_release_date": "2019-06-28T12:00:00Z",
+        "album": "10 BABYMETAL YEARS",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1536309390",
+      "title": "ブルーバード",
+      "artist": "Ikimono Gakari",
+      "region": "japan",
+      "year": 2008,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1536309390,
+        "store_url": "https://music.apple.com/mx/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%83%90%E3%83%BC%E3%83%89/1536309389?i=1536309390&uo=4",
+        "provider_title": "ブルーバード",
+        "provider_artist": "Ikimonogakari",
+        "provider_release_date": "2008-07-09T07:00:00Z",
+        "album": "ブルーバード - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1536261286",
+      "title": "ありがとう",
+      "artist": "Ikimono Gakari",
+      "region": "japan",
+      "year": 2010,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1536261286,
+        "store_url": "https://music.apple.com/mx/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/1536261285?i=1536261286&uo=4",
+        "provider_title": "ありがとう",
+        "provider_artist": "Ikimonogakari",
+        "provider_release_date": "2010-05-05T12:00:00Z",
+        "album": "ありがとう - Single",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-1089186527",
+      "title": "Yell",
+      "artist": "Ikimono Gakari",
+      "region": "japan",
+      "year": 2009,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 1089186527,
+        "store_url": "https://music.apple.com/mx/album/yell/1089186106?i=1089186527&uo=4",
+        "provider_title": "Yell",
+        "provider_artist": "Ikimonogakari",
+        "provider_release_date": "2009-09-23T12:00:00Z",
+        "album": "Chou Ikimonobakari Tennen Kinen Members Best Selection",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-394716883",
+      "title": "Paquita Disco",
+      "artist": "La Lupita",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 394716883,
+        "store_url": "https://music.apple.com/mx/album/paquita-disco/394716572?i=394716883&uo=4",
+        "provider_title": "Paquita Disco",
+        "provider_artist": "La Lupita",
+        "provider_release_date": "1992-10-05T12:00:00Z",
+        "album": "Lo Mas Culebra",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-394716676",
+      "title": "Contrabando y Traición",
+      "artist": "La Lupita",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 394716676,
+        "store_url": "https://music.apple.com/mx/album/contrabando-y-traici%C3%B3n/394716572?i=394716676&uo=4",
+        "provider_title": "Contrabando y Traición",
+        "provider_artist": "La Lupita",
+        "provider_release_date": "1992-10-05T12:00:00Z",
+        "album": "Lo Mas Culebra",
+        "preview_available": true
+      }
+    },
+    {
+      "id": "itunes-404370552",
+      "title": "Supersonico",
+      "artist": "La Lupita",
+      "region": "mexico",
+      "year": 1992,
+      "verifiedYear": false,
+      "year_source": "provider_release_date_unverified",
+      "provider": {
+        "name": "iTunes",
+        "track_id": 404370552,
+        "store_url": "https://music.apple.com/mx/album/supersonico/404370536?i=404370552&uo=4",
+        "provider_title": "Supersonico",
+        "provider_artist": "La Lupita",
+        "provider_release_date": "1992-01-01T12:00:00Z",
+        "album": "Caramelo Macizo",
+        "preview_available": true
+      }
+    }
+  ],
+  "artist_groups_checked": [
+    "international|Radiohead",
+    "mexico|Los Caminantes",
+    "mexico|Jorge Negrete",
+    "latin_spain|Gilda",
+    "mexico|Vicente Fernández",
+    "international|Gorillaz",
+    "international|The Beatles",
+    "latin_spain|Los Bunkers",
+    "latin_spain|Enrique Iglesias",
+    "mexico|Yuridia",
+    "latin_spain|Alejandro Sanz",
+    "japan|Official HIGE DANdism",
+    "mexico|Porter",
+    "mexico|Café Tacvba",
+    "latin_spain|Wisin & Yandel",
+    "international|The Rolling Stones",
+    "international|The Cranberries",
+    "international|Britney Spears",
+    "international|Dua Lipa",
+    "japan|Hikaru Utada",
+    "international|David Bowie",
+    "international|Tears for Fears",
+    "japan|Mrs. GREEN APPLE",
+    "mexico|Danna Paola",
+    "japan|YUI",
+    "japan|Miki Matsubara",
+    "international|Eminem",
+    "international|BLACKPINK",
+    "japan|Asian Kung-Fu Generation",
+    "japan|Akina Nakamori",
+    "international|BTS",
+    "international|Red Hot Chili Peppers",
+    "japan|Ado",
+    "latin_spain|J Balvin",
+    "latin_spain|La Oreja de Van Gogh",
+    "international|Fleetwood Mac",
+    "japan|BUMP OF CHICKEN",
+    "japan|Spitz",
+    "mexico|Los Ángeles Azules",
+    "latin_spain|Daddy Yankee",
+    "mexico|José Alfredo Jiménez",
+    "japan|Mr.Children",
+    "latin_spain|Calle 13",
+    "latin_spain|Luis Fonsi",
+    "latin_spain|Chayanne",
+    "latin_spain|Los Palmeras",
+    "latin_spain|Carlos Vives",
+    "japan|Kenshi Yonezu",
+    "latin_spain|Raphael",
+    "japan|King Gnu",
+    "international|a-ha",
+    "international|Elvis Presley",
+    "japan|Linked Horizon",
+    "international|Whitney Houston",
+    "latin_spain|Gustavo Cerati",
+    "mexico|Molotov",
+    "latin_spain|Shakira",
+    "latin_spain|Mon Laferte",
+    "japan|B'z",
+    "mexico|Carín León",
+    "international|ABBA",
+    "mexico|Pedro Infante",
+    "international|Backstreet Boys",
+    "japan|Perfume",
+    "japan|Ayumi Hamasaki",
+    "latin_spain|Hombres G",
+    "latin_spain|Nino Bravo",
+    "mexico|Lucha Villa",
+    "mexico|Los Rieleros del Norte",
+    "mexico|Paquita la del Barrio",
+    "japan|Yumi Matsutoya",
+    "japan|Hironobu Kageyama",
+    "japan|BABYMETAL",
+    "japan|Ikimono Gakari",
+    "mexico|La Lupita"
+  ],
+  "track_queries_checked": [],
+  "requests": 75,
+  "exhausted": false,
+  "updated_at": "2026-12-23T00:49:11.238778+00:00",
+  "summary": {
+    "original_playable": 749,
+    "replacements": 189,
+    "total_playable": 938,
+    "remaining": 62,
+    "by_region": {
+      "mexico": {
+        "available": 273,
+        "target": 300,
+        "remaining": 27
+      },
+      "japan": {
+        "available": 174,
+        "target": 200,
+        "remaining": 26
+      },
+      "latin_spain": {
+        "available": 191,
+        "target": 200,
+        "remaining": 9
+      },
+      "international": {
+        "available": 300,
+        "target": 300,
+        "remaining": 0
+      }
+    },
+    "requests": 75
+  }
+}
