@@ -1,8 +1,7 @@
 // iTunes metadata/preview resolver. URLs are ephemeral and never persisted.
 // Search API previews are promotional content, not an authorization to use them in games.
 const LOOKUP='https://itunes.apple.com/lookup';
-const SEARCH='https://itunes.apple.com/search';
-const CHUNK_SIZE=50;
+const CHUNK_SIZE=20;
 const REQUEST_TIMEOUT=15000;
 const MIN_INTERVAL=3100;
 const TTL=10*60*1000;
@@ -76,60 +75,3 @@ export async function resolveItunesPreviews(tracks,{country='MX'}={}){
   return {sources:results,errors};
 }
 
-// Remember only validated numeric IDs, never streaming URLs or audio.
-const ID_KEY='rokola-itunes-ids-v1';
-const ID_TTL=30*24*60*60*1000;
-let remembered={};
-try{remembered=JSON.parse(localStorage.getItem(ID_KEY)||'{}')||{};}catch{}
-export function knownProviderId(track){
-  const id=Number(track.provider?.track_id);
-  if(Number.isSafeInteger(id)&&id>0)return id;
-  const record=remembered[track.id];
-  return record&&record.expires>Date.now()&&Number.isSafeInteger(record.id)&&record.id>0?record.id:null;
-}
-function remember(track,id){
-  remembered[track.id]={id,expires:Date.now()+ID_TTL};
-  try{localStorage.setItem(ID_KEY,JSON.stringify(remembered));}catch{}
-}
-function normalize(value){
-  return String(value||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-}
-function titleCore(value){
-  return String(value||'').replace(/\s*[([](?:feat\.?|ft\.?|with|remaster(?:ed)?|single version|album version)[^\])]*[\])]/gi,'').replace(/\s+-\s+(?:\d{4}\s+)?remaster(?:ed)?.*$/i,'');
-}
-function artistMatches(expected,actual){
-  const e=normalize(expected),a=normalize(actual);
-  if(!e||!a)return false;
-  return e===a||String(actual||'').split(/,| & | and | feat\.? | featuring | with /i).some(x=>normalize(x)===e);
-}
-export function matchesTrack(t,s){
-  const titles=[t.title,t.localized?.title_ja].filter(Boolean).map(x=>normalize(titleCore(x)));
-  const title=normalize(titleCore(s.title));
-  const artists=[t.artist,t.localized?.artist_ja].filter(Boolean);
-  return !!title&&titles.includes(title)&&artists.some(a=>artistMatches(a,s.artist))&&!/karaoke|tribute|backing track/i.test(s.album||'');
-}
-function sourceFrom(r,country){
-  const n=Number(r.trackId),preview=validAudio(r.previewUrl),store=safeUrl(r.trackViewUrl);
-  if(r.kind!=='song'||!Number.isSafeInteger(n)||n<=0||!preview||!store)return null;
-  return {provider:'itunes',provider_track_id:n,url:preview,store_url:store,title:r.trackName,artist:r.artistName,album:r.collectionName,artwork_url:validArtwork(r.artworkUrl100||r.artworkUrl60),release_date:r.releaseDate||null,country};
-}
-const searchMemo=new Map();
-export async function findItunesPreview(t,{country='MX'}={}){
-  const key=country+':search:'+t.id, memo=searchMemo.get(key);
-  if(memo&&memo.expires>Date.now())return memo.value;
-  const terms=[t.region==='japan'&&t.localized?.title_ja&&t.localized?.artist_ja?t.localized.title_ja+' '+t.localized.artist_ja:null,t.title+' '+t.artist].filter(Boolean);
-  for(const term of new Set(terms)){
-    const url=new URL(SEARCH);url.searchParams.set('country',country);url.searchParams.set('term',term);url.searchParams.set('media','music');url.searchParams.set('entity','song');url.searchParams.set('limit','20');
-    const records=await request(url);
-    const candidates=records.map(r=>sourceFrom(r,country)).filter(s=>s&&matchesTrack(t,s));
-    // Prefer an exact edition year, then the closest date. Never overwrite the catalog year.
-    candidates.sort((a,b)=>Math.abs((Number(a.release_date?.slice(0,4))||9999)-t.year)-Math.abs((Number(b.release_date?.slice(0,4))||9999)-t.year));
-    if(candidates.length){
-      const value={...candidates[0],track_id:t.id};
-      remember(t,value.provider_track_id);
-      cache.set(country+':'+value.provider_track_id,{value,expires:Date.now()+TTL});
-      searchMemo.set(key,{value,expires:Date.now()+TTL});return value;
-    }
-  }
-  searchMemo.set(key,{value:null,expires:Date.now()+TTL});return null;
-}
