@@ -1,7 +1,9 @@
 import React,{useCallback,useEffect,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2,SkipForward,ExternalLink,RefreshCw} from 'lucide-react';
+import {AudioLines,Play,Pause,RotateCcw,Smartphone,Disc3,Check,Volume2,SkipForward,ExternalLink,RefreshCw,Menu,Shuffle} from 'lucide-react';
 import useSongSession from './useSongSession.js';
+import MixMenu from './MixMenu.jsx';
+import {readMix,saveMix,normalizeMix} from './musicMix.js';
 import './styles.css';
 
 const DURATIONS=[10,20,30];
@@ -9,7 +11,9 @@ const bars=[16,28,44,24,57,38,70,48,78,58,39,66,88,56,74,40,62,28,46,68,50,31,42
 const time=s=>'0:'+String(Math.floor(Math.max(0,s||0))).padStart(2,'0');
 
 function App(){
-  const {queue,sources,index,advance:advanceSession,restart:restartSession,retry,done,loading,loadError}=useSongSession();
+  const [mix,setMix]=useState(readMix);
+  const [menuOpen,setMenuOpen]=useState(false);
+  const {queue,sources,index,advance:advanceSession,restart:restartSession,retry,done,loading,loadError}=useSongSession(mix);
   const [duration,setDuration]=useState(30);
   const [elapsed,setElapsed]=useState(0);
   const [playing,setPlaying]=useState(false);
@@ -76,7 +80,8 @@ function App(){
     else monitor();
   }
   function advance(){reset();advanceSession();}
-  function restart(){reset();restartSession();}
+  function restart(nextMix=mix){reset();restartSession(nextMix);}
+  function applyMix(value){const next=normalizeMix(value);setMix(next);saveMix(next);setMenuOpen(false);restart(next);}
   async function enableFlip(){
     if(motion==='active'){setMotion('idle');setPose('unknown');setMessage('Flip Mode off');return;}
     if(permissionPending)return;
@@ -129,15 +134,15 @@ function App(){
   const store=source?.store_url||track?.provider?.store_url;
   const year=track?.year;
   return <div className="shell">
-    <header><div className="brand"><span className="brand-mark"><AudioLines size={23}/></span>la<span>rokola.</span></div><div className="demo"><span/> Pilot</div></header>
+    <header><div className="brand"><span className="brand-mark"><AudioLines size={23}/></span>la<span>rokola.</span></div><div className="header-actions"><button className="new-game" onClick={()=>restart()} aria-label="Start new game"><Shuffle size={17}/><span>New game</span></button><button className="icon-button menu-button" onClick={()=>setMenuOpen(true)} aria-label="Open music mix menu" aria-haspopup="dialog"><Menu size={23}/></button></div></header>
     <main>
       <audio ref={audio} preload="metadata" playsInline onTimeUpdate={monitor} onPlaying={()=>{if(!priming.current){pending.current=false;setPlaying(true);setMessage('Playing preview');}}} onPause={()=>{if(!priming.current)setPlaying(false);}} onEnded={complete} onError={()=>{if(audio.current?.getAttribute('src')){pending.current=false;priming.current=false;setPlaying(false);setMessage('Preview unavailable. Try Next.');}}}/>
-      {done?<section className="player finished-panel"><Disc3 size={48}/><h1>Session complete</h1><button className="session-button" onClick={restart}><RefreshCw size={18}/> New session</button></section>:<>
+      {done?<section className="player finished-panel"><Disc3 size={48}/><h1>Session complete</h1><button className="session-button" onClick={()=>restart()}><RefreshCw size={18}/> New session</button></section>:<>
       <section className="player" aria-label="Music player">
         <div className="player-top"><span><Volume2 size={17}/> {revealed?'Now revealed':'Mystery song'}</span></div>
-        <div className="stage"><div className="glow"/>
+        <div className={'stage '+(revealed?'stage-revealed':'')}><div className="glow"/>
           <div className={'record '+(revealed?'revealed':playing?'spinning':'')} aria-live="polite">
-            {revealed&&track?<>{artwork&&<img className="cover-art" src={artwork} alt={source?.album||'Album cover'} onError={e=>{e.currentTarget.hidden=true;}}/>}
+            {revealed&&track?<>{artwork&&<img key={track.id} className="cover-art" src={artwork} alt={source?.album||'Album cover'} onError={e=>{const img=e.currentTarget;if(source?.artwork_fallback&&img.src!==source.artwork_fallback){img.src=source.artwork_fallback;}else img.hidden=true;}}/>}
               <div className="record-info"><strong className="record-year">{year}{!track.yearConfirmed&&<small className="year-note"> {track.year_source==='provider_release_date_unverified'?'edition year':track.yearCorroborated?'catalog match':'unverified'}</small>}</strong><h1>{track.title}</h1><p>{track.artist}</p>{store&&<a href={store} target="_blank" rel="noopener noreferrer" aria-label="Open in Apple Music">Apple Music <ExternalLink size={11}/></a>}</div></>:<div className="label" aria-hidden="true"><Disc3 size={42} strokeWidth={1.5}/></div>}
           </div>
         </div>
@@ -148,12 +153,13 @@ function App(){
         <div className="controls"><button className="reset" onClick={reset} disabled={loading||!source} aria-label="Reset preview"><RotateCcw size={23}/></button><button className="play" onClick={manual} aria-label={loadError?'Retry':playing?'Pause':'Play'}>{loading?<RefreshCw className="spinner" size={30}/>:loadError?<RefreshCw size={30}/>:playing?<Pause size={32} fill="currentColor"/>:<Play size={32} fill="currentColor"/>}</button><button className="reset" onClick={advance} disabled={loading||!source} aria-label="Next song"><SkipForward size={23}/></button></div>
         <p className="status" role="status">{loading?'Loading next preview…':loadError?'Preview lookup paused. Tap Retry.':message}</p>
       </section>
-      <button className={'flip '+(motion==='active'?'enabled':'')} onClick={enableFlip} disabled={permissionPending} aria-pressed={motion==='active'}>
-        <span className="phone-icon"><Smartphone size={24}/></span><span className="flip-text"><strong>{permissionPending?'Enabling Flip Mode…':motion==='active'?'Flip Mode on':'Enable Flip Mode'}</strong><small>{motion==='active'?(pose==='down'?'Screen-down detected':'Place phone screen-down'):'Automatically start playback'}</small></span><span className="switch" aria-hidden="true">{motion==='active'&&<Check size={15}/>}</span>
+      <button className={'flip '+(motion==='active'?'enabled':'')} onClick={enableFlip} disabled={permissionPending} role="switch" aria-checked={motion==='active'}>
+        <span className="phone-icon"><Smartphone size={24}/></span><span className="flip-text"><strong>{permissionPending?'Enabling Flip Mode…':motion==='active'?'Flip Mode on':'Enable Flip Mode'}</strong><small>{motion==='active'?(pose==='down'?'Screen-down detected':'Place phone screen-down'):'Automatically start playback'}</small></span><span className="switch" aria-hidden="true"><span className="switch-thumb">{motion==='active'&&<Check size={13}/>}</span></span>
       </button>
       <p className="note">Previews provided courtesy of iTunes.</p>
       </>}
     </main>
+    {menuOpen&&<MixMenu mix={mix} onClose={()=>setMenuOpen(false)} onApply={applyMix}/>}
   </div>;
 }
 createRoot(document.getElementById('root')).render(<App/>);
